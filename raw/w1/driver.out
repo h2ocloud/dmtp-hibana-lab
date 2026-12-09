@@ -1,5 +1,5 @@
 2026-12-09 09:13:25 [w1] === W1 begin
-baseline ok {'active': 'active', 'main_pid': '1436156', 'guard_pid': '1451968', 'guard_is_live_guard': True, 'listen_39301': True, 'memavailable_gib': '24.4', 'gpu_temp_c': '51', 'baseline_prompt_identical_twice': True, 'spark_nano_backend_direct': {'status': 200, 'has_message': True}, 'triggered_files': [], 'current_cfg': '現役 unit'}
+baseline ok {'active': 'active', 'main_pid': '1436156', 'guard_pid': '1451968', 'guard_is_live_guard': True, 'listen_39301': True, 'memavailable_gib': '24.4', 'gpu_temp_c': '51', 'baseline_prompt_identical_twice': True, 'fallback_backend_direct': {'status': 200, 'has_message': True}, 'triggered_files': [], 'current_cfg': '現役 unit'}
 2026-12-09 09:13:28 [boot] === boot-restore-script begin (dry=1; uptime 1418743s; MemAvailable=24.4GiB MemFree=2.7GiB SwapFree=9.9GiB; soc/gpu 54 51)
 2026-12-09 09:13:28 [boot] 已有線上服務（現役 unit active, port 39301 listening），不動
 2026-12-09 09:13:29 [stop] STOP begin: guard pid=1451968 main pid=1436156 memavail=24.4 gpu=47

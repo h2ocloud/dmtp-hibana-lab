@@ -86,7 +86,7 @@
  "triggered_files": [],
  "current_cfg": "現役 unit",
  "gateway_liveliness": "\"I'm alive!\"",
- "spark_nano_backend_direct": {
+ "fallback_backend_direct": {
   "status": 200,
   "has_message": true
  },

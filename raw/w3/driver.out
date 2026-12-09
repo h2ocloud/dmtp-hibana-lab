@@ -1,6 +1,6 @@
 2026-12-09 11:34:02 [w3] === W3 begin (cap 5400 s from the guard TERM; no new cell after 4200 s, no new concurrency/extra pass after 4800 s, bench TERM at 5100 s)
 2026-12-09 11:34:02 [w3] source: commit=b95c6c7039e97e9ba713df20311df33c8fdd2774 source_tree_sha256=09680c1f543dfda3def14985ba50e4a7b9052eb302ce48e9d029b0879bcd7f94 
-baseline ok {'active': 'active', 'main_pid': '3109456', 'guard_pid': '3110733', 'guard_is_live_guard': True, 'listen_39301': True, 'memavailable_gib': '28.0', 'gpu_temp_c': '48', 'baseline_prompt_identical_twice': True, 'spark_nano_backend_direct': {'status': 200, 'has_message': True}, 'triggered_files': [], 'current_cfg': '現役 unit'}
+baseline ok {'active': 'active', 'main_pid': '3109456', 'guard_pid': '3110733', 'guard_is_live_guard': True, 'listen_39301': True, 'memavailable_gib': '28.0', 'gpu_temp_c': '48', 'baseline_prompt_identical_twice': True, 'fallback_backend_direct': {'status': 200, 'has_message': True}, 'triggered_files': [], 'current_cfg': '現役 unit'}
 2026-12-09 11:34:07 [boot] === boot-restore-script begin (dry=1; uptime 1427182s; MemAvailable=28.0GiB MemFree=5.8GiB SwapFree=8.6GiB; soc/gpu 48 45)
 2026-12-09 11:34:07 [boot] 已有線上服務（現役 unit active, port 39301 listening），不動
 2026-12-09 11:34:08 [stop] STOP begin: guard pid=3110733 main pid=3109456 memavail=28.0 gpu=45
