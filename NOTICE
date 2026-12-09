@@ -1,0 +1,13 @@
+dmtp-hibana-lab
+Copyright 2026 h2ocloud
+
+This repository holds the plan, logs, notes, measurement tools and raw results of a Hibana DMTP experiment.
+The proposer itself lives in the fork h2ocloud/hibana-dmtp (branch dmtp-proposer).
+
+Third-party works this project relies on (see THIRD_PARTY_NOTICES.md in the fork for the exact commits and licenses):
+- Hibana, https://github.com/sharar-project/hibana (Apache License 2.0)
+- sglang-dmtp, https://github.com/Sylvan820/sglang-dmtp, a fork of SGLang (Apache License 2.0)
+- Piggy12/Qwen4-35B-A3B-dmtp weights (Apache-2.0 per the model card; not redistributed here)
+- Qwen/Qwen4-35B-A3B (Apache-2.0; only small tensor samples were read for notes/mtp-vintage.md and not redistributed)
+- DMTP, arXiv 2611.37561 (the method)
+No source code of unlicensed projects was copied; vendor-notes/ holds our own reading notes only.

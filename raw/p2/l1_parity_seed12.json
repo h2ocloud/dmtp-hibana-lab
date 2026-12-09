@@ -1,0 +1,125 @@
+{
+ "torch": "2.13.0",
+ "runs": [
+  {
+   "dtype": "torch.float32",
+   "lengths": [
+    3,
+    2048,
+    2049,
+    2300
+   ],
+   "hidden_rel_l2_per_row_max": 0.0011225647758692503,
+   "hidden_rel_l2_per_row_mean": 0.0004314211546443403,
+   "hidden_max_abs": 0.027232646942138672,
+   "hidden_ref_rms": 2.4367692470550537,
+   "seconds": {
+    "hibana": 0.4,
+    "oracle": 1.8
+   },
+   "reference_output_change_under_bf16_input_rounding": 1.0028221607208252,
+   "reference_output_change_under_6e-8_input_jitter": 0.0013701948337256908,
+   "selector_same_input": {
+    "top16_sets_identical": true,
+    "scores_max_abs": 4.673004150390625e-05,
+    "greedy_path_identical": true,
+    "tokens": [
+     [
+      201,
+      7028,
+      3479,
+      4435,
+      3954,
+      1152
+     ],
+     [
+      102,
+      5154,
+      7970,
+      6868,
+      6631,
+      5704
+     ],
+     [
+      2483,
+      6795,
+      2144,
+      4649,
+      1677,
+      6930
+     ],
+     [
+      5293,
+      8,
+      6694,
+      3670,
+      6200,
+      2957
+     ]
+    ]
+   },
+   "t2_t7_top1_agreement_vs_reference_hidden": 1.0,
+   "top16_overlap_vs_reference_hidden": 1.0
+  },
+  {
+   "dtype": "torch.bfloat16",
+   "lengths": [
+    3,
+    2048,
+    2049,
+    2300
+   ],
+   "hidden_rel_l2_per_row_max": 1.277268409729004,
+   "hidden_rel_l2_per_row_mean": 0.7698546648025513,
+   "hidden_max_abs": 26.745975494384766,
+   "hidden_ref_rms": 2.4355056285858154,
+   "seconds": {
+    "hibana": 0.5,
+    "oracle": 2.7
+   },
+   "reference_output_change_under_bf16_input_rounding": 0.9358121156692505,
+   "reference_output_change_under_6e-8_input_jitter": 0.000992111163213849,
+   "selector_same_input": {
+    "top16_sets_identical": true,
+    "scores_max_abs": 2.6702880859375e-05,
+    "greedy_path_identical": true,
+    "tokens": [
+     [
+      201,
+      6777,
+      3830,
+      3835,
+      3954,
+      7729
+     ],
+     [
+      8149,
+      1216,
+      7698,
+      6454,
+      1052,
+      1567
+     ],
+     [
+      6331,
+      4701,
+      6324,
+      7432,
+      2145,
+      6069
+     ],
+     [
+      7858,
+      1638,
+      4177,
+      7984,
+      3730,
+      2913
+     ]
+    ]
+   },
+   "t2_t7_top1_agreement_vs_reference_hidden": 0.125,
+   "top16_overlap_vs_reference_hidden": 0.20833333333333334
+  }
+ ]
+}

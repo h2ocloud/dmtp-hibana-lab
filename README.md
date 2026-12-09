@@ -1,0 +1,38 @@
+# dmtp-hibana-lab
+
+在 [Hibana](https://github.com/sharar-project/hibana)（Qwen4-35B-A3B，單台 DGX Spark／GB10）上實作並量測 **DMTP**
+（原生 MTP 頭猜第 1 個 token，DFlash 類區塊草稿器猜第 2–7 個）的實驗紀錄。
+English: plan, logs, notes, tools and raw results for implementing and measuring DMTP speculative decoding in Hibana.
+
+## 狀態（隨 `PROGRESS.md` 更新）
+
+P2（實作）進行中：eager、greedy-only 的 `HIBANA_PROPOSER=dmtp` 已在 fork 上、Mac CPU 單元測試通過；**還沒有任何 GPU
+量測、沒有速度或接受率數字**。報告（`REPORT.md`）在量測完成後才會出現；沒有數字之前，這裡不宣稱任何加速。
+
+## 內容
+
+| 路徑 | 內容 |
+|---|---|
+| `PLAN.md` | 規劃（可行性、架構、正確性三層定義、記憶體預算、窗口程序、量測矩陣）。公開版已去識別 |
+| `PROGRESS.md`, `MODEL_LOG.md` | 進度與每階段使用的模型（含時間，Asia/Taipei） |
+| `notes/` | 我們的實測與對照筆記（例如 `mtp-vintage.md`：服務中的 MTP 頭是哪一版） |
+| `vendor-notes/` | 對第三方論文、程式、權重卡的**閱讀筆記**（不含第三方原始碼） |
+| `tools/` | `bench.py`（只打測試埠，拒絕正式埠）、`compare.py`、`make_prompts.py`、`prompts.jsonl`＋sha256、`extract_mtp.py`（只用 HTTP Range 取 `mtp.*`）、`mtp_vintage.py` |
+| `raw/` | 原始 JSON（附 `SHA256SUMS`） |
+
+實作在 fork：<https://github.com/h2ocloud/hibana-dmtp>，分支 `dmtp-proposer`（`hibana/model/dmtp_draft.py`、
+`hibana/proposers/dmtp.py`、`docs/dmtp.md`、`tests/unit/test_dmtp_*.py`）。
+
+## 來源與致謝
+
+- 方法：DMTP（arXiv 2611.37561）。
+- 引擎：Hibana（Apache-2.0）。
+- 區塊草稿器方程式與檢查點契約：`Sylvan820/sglang-dmtp`（SGLang 分支，Apache-2.0），權重 `Piggy12/Qwen4-35B-A3B-dmtp`
+  （卡片宣告 Apache-2.0；本 repo 不轉載權重）。
+- 目標模型：`Qwen/Qwen4-35B-A3B`。
+- 未複製任何無授權專案（例如 llama.cpp 的 DMTP patch）的程式碼。
+
+## 授權與去識別
+
+Apache License 2.0（見 `LICENSE`、`NOTICE`）。公開前每次推送都過一道掃描：不含金鑰、token、內網位址、主機名、帳號、
+家目錄路徑；內部服務與腳本名稱以通用說法取代（因此 `PLAN.md` 開頭註明為公開版）。

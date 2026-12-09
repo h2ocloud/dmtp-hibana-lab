@@ -1,0 +1,107 @@
+{
+ "torch": "2.13.0",
+ "runs": [
+  {
+   "dtype": "torch.float32",
+   "lengths": [
+    1,
+    700,
+    2500
+   ],
+   "hidden_rel_l2_per_row_max": 0.0008543974254280329,
+   "hidden_rel_l2_per_row_mean": 0.00021350763563532382,
+   "hidden_max_abs": 0.020435333251953125,
+   "hidden_ref_rms": 2.452535629272461,
+   "seconds": {
+    "hibana": 0.3,
+    "oracle": 0.7
+   },
+   "reference_output_change_under_bf16_input_rounding": 0.7017511129379272,
+   "reference_output_change_under_6e-8_input_jitter": 0.0009432865190319717,
+   "selector_same_input": {
+    "top16_sets_identical": true,
+    "scores_max_abs": 5.91278076171875e-05,
+    "greedy_path_identical": true,
+    "tokens": [
+     [
+      2879,
+      200,
+      3330,
+      7757,
+      7576,
+      332
+     ],
+     [
+      7508,
+      115,
+      4134,
+      3139,
+      3596,
+      1074
+     ],
+     [
+      1829,
+      7203,
+      7508,
+      4727,
+      1392,
+      5503
+     ]
+    ]
+   },
+   "t2_t7_top1_agreement_vs_reference_hidden": 1.0,
+   "top16_overlap_vs_reference_hidden": 1.0
+  },
+  {
+   "dtype": "torch.bfloat16",
+   "lengths": [
+    1,
+    700,
+    2500
+   ],
+   "hidden_rel_l2_per_row_max": 1.191441535949707,
+   "hidden_rel_l2_per_row_mean": 0.7023827433586121,
+   "hidden_max_abs": 23.716495513916016,
+   "hidden_ref_rms": 2.4663612842559814,
+   "seconds": {
+    "hibana": 0.2,
+    "oracle": 0.8
+   },
+   "reference_output_change_under_bf16_input_rounding": 0.7259669303894043,
+   "reference_output_change_under_6e-8_input_jitter": 0.0009220864740200341,
+   "selector_same_input": {
+    "top16_sets_identical": true,
+    "scores_max_abs": 3.0517578125e-05,
+    "greedy_path_identical": true,
+    "tokens": [
+     [
+      5737,
+      7683,
+      3330,
+      7315,
+      2463,
+      7576
+     ],
+     [
+      6063,
+      834,
+      1242,
+      5698,
+      8,
+      1624
+     ],
+     [
+      223,
+      838,
+      6364,
+      173,
+      6721,
+      4433
+     ]
+    ]
+   },
+   "t2_t7_top1_agreement_vs_reference_hidden": 0.1111111119389534,
+   "top16_overlap_vs_reference_hidden": 0.3055555555555556
+  }
+ ]
+}

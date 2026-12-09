@@ -1,0 +1,47 @@
+{
+ "torch": "2.13.0",
+ "runs": [
+  {
+   "dtype": "torch.float32",
+   "lengths": [
+    1,
+    40
+   ],
+   "hidden_rel_l2_per_row_max": 0.00010048833792097867,
+   "hidden_rel_l2_per_row_mean": 4.7321860620286316e-05,
+   "hidden_max_abs": 0.0017647743225097656,
+   "hidden_ref_rms": 2.327026128768921,
+   "seconds": {
+    "hibana": 0.2,
+    "oracle": 0.1
+   },
+   "reference_output_change_under_bf16_input_rounding": 0.38635849952697754,
+   "reference_output_change_under_6e-8_input_jitter": 0.00021610318799503148,
+   "selector_same_input": {
+    "top16_sets_identical": true,
+    "scores_max_abs": 4.1961669921875e-05,
+    "greedy_path_identical": true,
+    "tokens": [
+     [
+      2143,
+      6509,
+      6715,
+      7808,
+      3990,
+      4611
+     ],
+     [
+      3398,
+      550,
+      3566,
+      1970,
+      515,
+      4276
+     ]
+    ]
+   },
+   "t2_t7_top1_agreement_vs_reference_hidden": 1.0,
+   "top16_overlap_vs_reference_hidden": 1.0
+  }
+ ]
+}

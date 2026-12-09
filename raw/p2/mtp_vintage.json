@@ -1,0 +1,157 @@
+{
+ "reference": "local",
+ "sets": [
+  "849378c8",
+  "c93e56b8",
+  "e45bb952",
+  "local"
+ ],
+ "per_tensor": {
+  "mtp.fc_hidden.weight": {
+   "849378c8": {
+    "rel_l2": 0.011970517024749404,
+    "cosine": 0.9999195337295532,
+    "identical_values": 0.21330785751342773,
+    "max_abs": 0.004791259765625,
+    "n": 4194304
+   },
+   "c93e56b8": {
+    "rel_l2": 0.24376138141615952,
+    "cosine": 0.9713401198387146,
+    "identical_values": 0.001850128173828125,
+    "max_abs": 0.26171875,
+    "n": 4194304
+   },
+   "e45bb952": {
+    "rel_l2": 0.24376138141615952,
+    "cosine": 0.9713401198387146,
+    "identical_values": 0.001850128173828125,
+    "max_abs": 0.26171875,
+    "n": 4194304
+   }
+  },
+  "mtp.layers.0.mlp.shared_expert.down_proj.weight": {
+   "849378c8": {
+    "rel_l2": 0.007039403988496801,
+    "cosine": 0.9999724626541138,
+    "identical_values": 0.21264171600341797,
+    "max_abs": 0.00421142578125,
+    "n": 1048576
+   },
+   "c93e56b8": {
+    "rel_l2": 0.26829769148120014,
+    "cosine": 0.9633429646492004,
+    "identical_values": 0.0053882598876953125,
+    "max_abs": 0.18427276611328125,
+    "n": 1048576
+   },
+   "e45bb952": {
+    "rel_l2": 0.26829769148120014,
+    "cosine": 0.9633429646492004,
+    "identical_values": 0.0053882598876953125,
+    "max_abs": 0.18427276611328125,
+    "n": 1048576
+   }
+  },
+  "mtp.layers.0.self_attn.q_norm.weight": {
+   "849378c8": {
+    "rel_l2": 0.0,
+    "cosine": 1.0000001192092896,
+    "identical_values": 1.0,
+    "max_abs": 0.0,
+    "n": 256
+   },
+   "c93e56b8": {
+    "rel_l2": 0.03937552311815752,
+    "cosine": 0.9997478723526001,
+    "identical_values": 0.0078125,
+    "max_abs": 0.138916015625,
+    "n": 256
+   },
+   "e45bb952": {
+    "rel_l2": 0.03937552311815752,
+    "cosine": 0.9997478723526001,
+    "identical_values": 0.0078125,
+    "max_abs": 0.138916015625,
+    "n": 256
+   }
+  },
+  "mtp.pre_fc_norm_embedding.weight": {
+   "849378c8": {
+    "rel_l2": 0.0,
+    "cosine": 1.0000001192092896,
+    "identical_values": 1.0,
+    "max_abs": 0.0,
+    "n": 2048
+   },
+   "c93e56b8": {
+    "rel_l2": 0.009941380980624363,
+    "cosine": 0.9999665021896362,
+    "identical_values": 0.11181640625,
+    "max_abs": 0.05078125,
+    "n": 2048
+   },
+   "e45bb952": {
+    "rel_l2": 0.009941380980624363,
+    "cosine": 0.9999665021896362,
+    "identical_values": 0.11181640625,
+    "max_abs": 0.05078125,
+    "n": 2048
+   }
+  },
+  "mtp.pre_fc_norm_hidden.weight": {
+   "849378c8": {
+    "rel_l2": 0.0,
+    "cosine": 1.0,
+    "identical_values": 1.0,
+    "max_abs": 0.0,
+    "n": 8192
+   },
+   "c93e56b8": {
+    "rel_l2": 0.067643579568624,
+    "cosine": 0.997886061668396,
+    "identical_values": 0.0225830078125,
+    "max_abs": 0.19140625,
+    "n": 8192
+   },
+   "e45bb952": {
+    "rel_l2": 0.067643579568624,
+    "cosine": 0.997886061668396,
+    "identical_values": 0.0225830078125,
+    "max_abs": 0.19140625,
+    "n": 8192
+   }
+  },
+  "mtp.hyper_connection_mixer.hc_norm.weight": {
+   "849378c8": {
+    "rel_l2": 0.0,
+    "cosine": 0.9999999403953552,
+    "identical_values": 1.0,
+    "max_abs": 0.0,
+    "n": 8192
+   },
+   "c93e56b8": {
+    "rel_l2": 0.006645036950962248,
+    "cosine": 0.9999781250953674,
+    "identical_values": 0.2720947265625,
+    "max_abs": 0.109375,
+    "n": 8192
+   },
+   "e45bb952": {
+    "rel_l2": 0.006645036950962248,
+    "cosine": 0.9999781250953674,
+    "identical_values": 0.2720947265625,
+    "max_abs": 0.109375,
+    "n": 8192
+   }
+  }
+ },
+ "nearest_by_rel_l2": {
+  "mtp.fc_hidden.weight": "849378c8",
+  "mtp.layers.0.mlp.shared_expert.down_proj.weight": "849378c8",
+  "mtp.layers.0.self_attn.q_norm.weight": "849378c8",
+  "mtp.pre_fc_norm_embedding.weight": "849378c8",
+  "mtp.pre_fc_norm_hidden.weight": "849378c8",
+  "mtp.hyper_connection_mixer.hc_norm.weight": "849378c8"
+ }
+}
