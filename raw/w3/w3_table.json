@@ -1,0 +1,1644 @@
+{
+ "C0/c1": {
+  "passes": 2,
+  "agg_tps_median": 81.07242799416454,
+  "agg_tps_all": [
+   80.47462538448498,
+   81.67023060384409
+  ],
+  "per_request_p50": 65.67871706898725,
+  "per_request_p95": 180.73675108122507,
+  "ttft_p50": 0.06835378310643137,
+  "ttft_p95": 0.07650433456292376,
+  "zh_p50": 60.388101460720144,
+  "code_p50": 145.84088264706264
+ },
+ "C0/c4": {
+  "passes": 2,
+  "agg_tps_median": 188.99628640950033,
+  "agg_tps_all": [
+   189.27190952751826,
+   188.7206632914824
+  ],
+  "per_request_p50": 40.55212285744975,
+  "per_request_p95": 104.85760083886117,
+  "ttft_p50": 0.11720753693953156,
+  "ttft_p95": 0.13680049928370863,
+  "zh_p50": 36.31756597634029,
+  "code_p50": 84.51521934699406
+ },
+ "C0/c8": {
+  "passes": 3,
+  "agg_tps_median": 290.43894286155404,
+  "agg_tps_all": [
+   278.19717040060976,
+   293.8164054909372,
+   290.43894286155404
+  ],
+  "per_request_p50": 32.1859541274133,
+  "per_request_p95": 83.7481053503536,
+  "ttft_p50": 0.13240791601128876,
+  "ttft_p95": 0.23194727621739725,
+  "zh_p50": 27.42623776686098,
+  "code_p50": 67.49894794369919
+ },
+ "C0b/c1": {
+  "passes": 2,
+  "agg_tps_median": 80.57973025802526,
+  "agg_tps_all": [
+   79.22487171478281,
+   81.93458880126772
+  ],
+  "per_request_p50": 65.3882110817229,
+  "per_request_p95": 178.7716756187725,
+  "ttft_p50": 0.06806314107961953,
+  "ttft_p95": 0.07467396254651248,
+  "zh_p50": 59.67624605745269,
+  "code_p50": 145.35151396131522
+ },
+ "C0b/c4": {
+  "passes": 2,
+  "agg_tps_median": 188.7351177592867,
+  "agg_tps_all": [
+   189.5473869342343,
+   187.92284858433914
+  ],
+  "per_request_p50": 40.483321500899564,
+  "per_request_p95": 106.84043396177387,
+  "ttft_p50": 0.11401297245174646,
+  "ttft_p95": 0.1712725900579244,
+  "zh_p50": 36.35467520942385,
+  "code_p50": 85.61080834719814
+ },
+ "M-auto/c1": {
+  "passes": 2,
+  "agg_tps_median": 85.41134527716596,
+  "agg_tps_all": [
+   84.58113430092118,
+   86.24155625341074
+  ],
+  "per_request_p50": 84.66724668658952,
+  "per_request_p95": 102.09607238501707,
+  "ttft_p50": 0.06802182807587087,
+  "ttft_p95": 0.07487991162342951,
+  "zh_p50": 76.80412918153232,
+  "code_p50": 99.52810759122167
+ },
+ "M-auto/c4": {
+  "passes": 2,
+  "agg_tps_median": 191.98848385040066,
+  "agg_tps_all": [
+   193.19389208249152,
+   190.78307561830977
+  ],
+  "per_request_p50": 46.614340538216894,
+  "per_request_p95": 62.591847675586415,
+  "ttft_p50": 0.10418215091340244,
+  "ttft_p95": 0.1615709734032862,
+  "zh_p50": 42.480414998496386,
+  "code_p50": 59.59018868548826
+ },
+ "M-auto/c8": {
+  "passes": 2,
+  "agg_tps_median": 235.09971084756478,
+  "agg_tps_all": [
+   233.7610290730662,
+   236.43839262206333
+  ],
+  "per_request_p50": 28.864851076472583,
+  "per_request_p95": 48.04998247089563,
+  "ttft_p50": 0.13897296297363937,
+  "ttft_p95": 0.19451012456556782,
+  "zh_p50": 27.124112627338825,
+  "code_p50": 38.2992321485397
+ },
+ "M-n2/c1": {
+  "passes": 2,
+  "agg_tps_median": 84.8636991138824,
+  "agg_tps_all": [
+   83.63150006672443,
+   86.09589816104038
+  ],
+  "per_request_p50": 82.14613081923224,
+  "per_request_p95": 104.79869162923514,
+  "ttft_p50": 0.06473580759484321,
+  "ttft_p95": 0.07236015326343477,
+  "zh_p50": 76.37356996290595,
+  "code_p50": 98.16535978768312
+ },
+ "M-n2/c4": {
+  "passes": 2,
+  "agg_tps_median": 190.5122120188595,
+  "agg_tps_all": [
+   191.97482011188583,
+   189.0496039258331
+  ],
+  "per_request_p50": 48.65456370796346,
+  "per_request_p95": 60.14943244871637,
+  "ttft_p50": 0.09993278502952307,
+  "ttft_p95": 0.12745717854704708,
+  "zh_p50": 42.96558928769534,
+  "code_p50": 57.69148857476358
+ },
+ "M-n2/c8": {
+  "passes": 2,
+  "agg_tps_median": 280.39794712522166,
+  "agg_tps_all": [
+   280.3273575770261,
+   280.46853667341725
+  ],
+  "per_request_p50": 37.00118084654183,
+  "per_request_p95": 56.089060783697406,
+  "ttft_p50": 0.1207105980720371,
+  "ttft_p95": 0.19798865972552449,
+  "zh_p50": 33.65487191301648,
+  "code_p50": 45.89734418323546
+ },
+ "M-n3/c1": {
+  "passes": 2,
+  "agg_tps_median": 83.71914339020563,
+  "agg_tps_all": [
+   82.9266824107305,
+   84.51160436968075
+  ],
+  "per_request_p50": 80.72289397555816,
+  "per_request_p95": 104.9642379037421,
+  "ttft_p50": 0.0684977729106322,
+  "ttft_p95": 0.07752504263771696,
+  "zh_p50": 72.79253279870406,
+  "code_p50": 101.95283003713044
+ },
+ "M-n3/c4": {
+  "passes": 2,
+  "agg_tps_median": 192.97532627041235,
+  "agg_tps_all": [
+   193.3959814987578,
+   192.5546710420669
+  ],
+  "per_request_p50": 48.543243475069886,
+  "per_request_p95": 63.759291699169744,
+  "ttft_p50": 0.10138938901945949,
+  "ttft_p95": 0.16325174953090027,
+  "zh_p50": 42.556653528454206,
+  "code_p50": 59.8838755413968
+ },
+ "M-n3/c8": {
+  "passes": 2,
+  "agg_tps_median": 281.05225049727255,
+  "agg_tps_all": [
+   281.69347286739793,
+   280.4110281271471
+  ],
+  "per_request_p50": 36.16590581742628,
+  "per_request_p95": 53.31817635738335,
+  "ttft_p50": 0.12529032898601145,
+  "ttft_p95": 0.22244153724750504,
+  "zh_p50": 33.097950508400075,
+  "code_p50": 45.719864773813384
+ },
+ "M-n4/c1": {
+  "passes": 2,
+  "agg_tps_median": 75.38347625185682,
+  "agg_tps_all": [
+   74.88586644955741,
+   75.88108605415621
+  ],
+  "per_request_p50": 74.10606010361752,
+  "per_request_p95": 97.02928295392987,
+  "ttft_p50": 0.06544054509140551,
+  "ttft_p95": 0.07159511599456891,
+  "zh_p50": 64.90303658216274,
+  "code_p50": 93.55840025180008
+ },
+ "M-n4/c4": {
+  "passes": 2,
+  "agg_tps_median": 183.76633408331563,
+  "agg_tps_all": [
+   186.43561758765432,
+   181.09705057897693
+  ],
+  "per_request_p50": 44.723520598261366,
+  "per_request_p95": 61.367480074909686,
+  "ttft_p50": 0.10300667048431933,
+  "ttft_p95": 0.16957966069458053,
+  "zh_p50": 41.32839407544243,
+  "code_p50": 57.57652813484333
+ },
+ "M-n4/c8": {
+  "passes": 2,
+  "agg_tps_median": 270.1463301098943,
+  "agg_tps_all": [
+   267.96200337409977,
+   272.33065684568885
+  ],
+  "per_request_p50": 34.55864163479402,
+  "per_request_p95": 58.60172499925587,
+  "ttft_p50": 0.12806173006538302,
+  "ttft_p95": 0.19712557614548132,
+  "zh_p50": 32.172541458088475,
+  "code_p50": 45.828727972545195
+ },
+ "M-auto_vs_C0": {
+  "agg": [
+   1.0535190247825528,
+   1.0158320435694546
+  ],
+  "c8": 0.8094634573836461,
+  "p50": [
+   1.2891123710235874,
+   1.1494919933557428
+  ],
+  "verdict": "no claim",
+  "verdict_p50": "faster"
+ },
+ "M-n2_vs_C0": {
+  "agg": [
+   1.0467640011964456,
+   1.0080209280201124
+  ],
+  "c8": 0.9654282045052109,
+  "p50": [
+   1.2507267876890475,
+   1.1998031244626994
+  ],
+  "verdict": "flat",
+  "verdict_p50": "faster"
+ },
+ "M-n3_vs_C0": {
+  "agg": [
+   1.0326463072776308,
+   1.0210535346302552
+  ],
+  "c8": 0.9676810131871472,
+  "p50": [
+   1.2290571067453844,
+   1.1970580096561356
+  ],
+  "verdict": "flat",
+  "verdict_p50": "faster"
+ },
+ "M-n4_vs_C0": {
+  "agg": [
+   0.9298287730729219,
+   0.97232775084875
+  ],
+  "c8": 0.9301312263716205,
+  "p50": [
+   1.1283116268208833,
+   1.1028650893437826
+  ],
+  "verdict": "no claim",
+  "verdict_p50": "faster"
+ },
+ "M-n2_vs_M-auto": {
+  "agg": [
+   0.9935881332684036,
+   0.9923106230023073
+  ],
+  "c8": 1.1926766992368936,
+  "p50": [
+   0.9702232449262271,
+   1.0437681440129758
+  ],
+  "verdict": "flat",
+  "verdict_p50": "flat"
+ },
+ "M-n3_vs_M-auto": {
+  "agg": [
+   0.9801876216623329,
+   1.005140112574568
+  ],
+  "c8": 1.1954597880365014,
+  "p50": [
+   0.9534134761033146,
+   1.04138003272344
+  ],
+  "verdict": "flat",
+  "verdict_p50": "flat"
+ },
+ "M-n4_vs_M-auto": {
+  "agg": [
+   0.8825932434061542,
+   0.9571737345793521
+  ],
+  "c8": 1.149071298879875,
+  "p50": [
+   0.8752624303224827,
+   0.9594369475546837
+  ],
+  "verdict": "no claim",
+  "verdict_p50": "no claim"
+ },
+ "C0b_vs_C0": {
+  "agg": [
+   0.9939227460145299,
+   0.9986181281379902
+  ],
+  "c8": null,
+  "p50": [
+   0.9955768626393964,
+   0.99830338458995
+  ],
+  "verdict": "flat",
+  "verdict_p50": "flat"
+ },
+ "M-n3_vs_M-n2": {
+  "agg": [
+   0.9865130116218379,
+   1.0129289047953998
+  ],
+  "c8": 1.0023334813209552,
+  "p50": [
+   0.9826743289126301,
+   0.9977120289565898
+  ],
+  "verdict": "flat",
+  "verdict_p50": "flat"
+ },
+ "M-n4_vs_M-n2": {
+  "agg": [
+   0.8882888330226608,
+   0.96459083717491
+  ],
+  "c8": 0.9634390439714983,
+  "p50": [
+   0.9021247789100694,
+   0.9192050486096808
+  ],
+  "verdict": "no claim",
+  "verdict_p50": "slower"
+ },
+ "M-n4_vs_M-n3": {
+  "agg": [
+   0.900432961915327,
+   0.9522789137602371
+  ],
+  "c8": 0.961196110801169,
+  "p50": [
+   0.9180302694060481,
+   0.9213129860436665
+  ],
+  "verdict": "no claim",
+  "verdict_p50": "slower"
+ },
+ "C0/c1/traces": {
+  "requests": 28,
+  "requests_with_rounds": 28,
+  "rounds": 4400,
+  "reasons": {
+   "stop": 18,
+   "length": 10
+  },
+  "output_tokens": 11588,
+  "prompt_tokens": 1928,
+  "tokens_per_round": 2.6404545454545456,
+  "proposals_per_round": 9.0,
+  "accepted_over_proposed": 0.18227272727272728,
+  "relaxed_accepts": 0,
+  "accept_length_histogram": {
+   "0": 2066,
+   "1": 938,
+   "2": 422,
+   "3": 274,
+   "4": 168,
+   "5": 88,
+   "6": 90,
+   "7": 68,
+   "8": 88,
+   "9": 198
+  },
+  "positions": [
+   {
+    "position": 0,
+    "proposed_rounds": 4400,
+    "reached": 4400,
+    "accepted": 2334,
+    "q": 0.5304545454545454,
+    "survival": 0.5304545454545454,
+    "match_given_own_prefix": 0.5304545454545454
+   },
+   {
+    "position": 1,
+    "proposed_rounds": 4400,
+    "reached": 2334,
+    "accepted": 1396,
+    "q": 0.598114824335904,
+    "survival": 0.31727272727272726,
+    "match_given_own_prefix": 0.44227272727272726
+   },
+   {
+    "position": 2,
+    "proposed_rounds": 4400,
+    "reached": 1396,
+    "accepted": 974,
+    "q": 0.6977077363896849,
+    "survival": 0.22136363636363637,
+    "match_given_own_prefix": 0.4113636363636364
+   },
+   {
+    "position": 3,
+    "proposed_rounds": 4400,
+    "reached": 974,
+    "accepted": 700,
+    "q": 0.7186858316221766,
+    "survival": 0.1590909090909091,
+    "match_given_own_prefix": 0.3704545454545455
+   },
+   {
+    "position": 4,
+    "proposed_rounds": 4400,
+    "reached": 700,
+    "accepted": 532,
+    "q": 0.76,
+    "survival": 0.12090909090909091,
+    "match_given_own_prefix": 0.34454545454545454
+   },
+   {
+    "position": 5,
+    "proposed_rounds": 4400,
+    "reached": 532,
+    "accepted": 444,
+    "q": 0.8345864661654135,
+    "survival": 0.1009090909090909,
+    "match_given_own_prefix": 0.3409090909090909
+   },
+   {
+    "position": 6,
+    "proposed_rounds": 4400,
+    "reached": 444,
+    "accepted": 354,
+    "q": 0.7972972972972973,
+    "survival": 0.08045454545454546,
+    "match_given_own_prefix": 0.33045454545454545
+   },
+   {
+    "position": 7,
+    "proposed_rounds": 4400,
+    "reached": 354,
+    "accepted": 286,
+    "q": 0.807909604519774,
+    "survival": 0.065,
+    "match_given_own_prefix": 0.3327272727272727
+   },
+   {
+    "position": 8,
+    "proposed_rounds": 4400,
+    "reached": 286,
+    "accepted": 198,
+    "q": 0.6923076923076923,
+    "survival": 0.045,
+    "match_given_own_prefix": 0.3259090909090909
+   }
+  ]
+ },
+ "C0/c4/traces": {
+  "requests": 56,
+  "requests_with_rounds": 56,
+  "rounds": 8803,
+  "reasons": {
+   "stop": 35,
+   "length": 21
+  },
+  "output_tokens": 22881,
+  "prompt_tokens": 3856,
+  "tokens_per_round": 2.603885039191185,
+  "proposals_per_round": 7.008860615699193,
+  "accepted_over_proposed": 0.22883677207086014,
+  "relaxed_accepts": 0,
+  "accept_length_histogram": {
+   "0": 4082,
+   "1": 1784,
+   "2": 908,
+   "3": 479,
+   "4": 363,
+   "5": 247,
+   "6": 191,
+   "7": 745,
+   "8": 2,
+   "9": 2
+  },
+  "positions": [
+   {
+    "position": 0,
+    "proposed_rounds": 8803,
+    "reached": 8803,
+    "accepted": 4721,
+    "q": 0.5362944450755425,
+    "survival": 0.5362944450755425,
+    "match_given_own_prefix": 0.5362944450755425
+   },
+   {
+    "position": 1,
+    "proposed_rounds": 8803,
+    "reached": 4721,
+    "accepted": 2937,
+    "q": 0.6221139589070113,
+    "survival": 0.33363626036578437,
+    "match_given_own_prefix": 0.46143360218107465
+   },
+   {
+    "position": 2,
+    "proposed_rounds": 8803,
+    "reached": 2937,
+    "accepted": 2029,
+    "q": 0.6908409942117807,
+    "survival": 0.230489605816199,
+    "match_given_own_prefix": 0.4104282630921277
+   },
+   {
+    "position": 3,
+    "proposed_rounds": 8803,
+    "reached": 2029,
+    "accepted": 1550,
+    "q": 0.7639231148348941,
+    "survival": 0.17607633761217767,
+    "match_given_own_prefix": 0.38077927979098036
+   },
+   {
+    "position": 4,
+    "proposed_rounds": 8803,
+    "reached": 1550,
+    "accepted": 1187,
+    "q": 0.7658064516129032,
+    "survival": 0.13484039531977735,
+    "match_given_own_prefix": 0.3660115869589913
+   },
+   {
+    "position": 5,
+    "proposed_rounds": 8803,
+    "reached": 1187,
+    "accepted": 940,
+    "q": 0.7919123841617524,
+    "survival": 0.10678177893899807,
+    "match_given_own_prefix": 0.34817675792343517
+   },
+   {
+    "position": 6,
+    "proposed_rounds": 8803,
+    "reached": 940,
+    "accepted": 749,
+    "q": 0.7968085106382978,
+    "survival": 0.08508463023969101,
+    "match_given_own_prefix": 0.34556401226854483
+   },
+   {
+    "position": 7,
+    "proposed_rounds": 39,
+    "reached": 4,
+    "accepted": 4,
+    "q": 1.0,
+    "survival": 0.10256410256410256,
+    "match_given_own_prefix": 0.5641025641025641
+   },
+   {
+    "position": 8,
+    "proposed_rounds": 39,
+    "reached": 4,
+    "accepted": 2,
+    "q": 0.5,
+    "survival": 0.05128205128205128,
+    "match_given_own_prefix": 0.46153846153846156
+   }
+  ]
+ },
+ "C0/c8/traces": {
+  "requests": 84,
+  "requests_with_rounds": 84,
+  "rounds": 13643,
+  "reasons": {
+   "stop": 51,
+   "length": 33
+  },
+  "output_tokens": 35092,
+  "prompt_tokens": 5784,
+  "tokens_per_round": 2.57699919372572,
+  "proposals_per_round": 8.954702045004764,
+  "accepted_over_proposed": 0.17610850543100132,
+  "relaxed_accepts": 0,
+  "accept_length_histogram": {
+   "0": 6535,
+   "1": 2843,
+   "2": 1368,
+   "3": 801,
+   "4": 464,
+   "5": 345,
+   "6": 290,
+   "7": 286,
+   "8": 189,
+   "9": 522
+  },
+  "positions": [
+   {
+    "position": 0,
+    "proposed_rounds": 13643,
+    "reached": 13643,
+    "accepted": 7108,
+    "q": 0.5209997801070145,
+    "survival": 0.5209997801070145,
+    "match_given_own_prefix": 0.5209997801070145
+   },
+   {
+    "position": 1,
+    "proposed_rounds": 13643,
+    "reached": 7108,
+    "accepted": 4265,
+    "q": 0.6000281373100732,
+    "survival": 0.31261452759656966,
+    "match_given_own_prefix": 0.45144029905446015
+   },
+   {
+    "position": 2,
+    "proposed_rounds": 13643,
+    "reached": 4265,
+    "accepted": 2897,
+    "q": 0.6792497069167643,
+    "survival": 0.2123433262478927,
+    "match_given_own_prefix": 0.41229934765080994
+   },
+   {
+    "position": 3,
+    "proposed_rounds": 13643,
+    "reached": 2897,
+    "accepted": 2096,
+    "q": 0.7235070762858129,
+    "survival": 0.15363189914241734,
+    "match_given_own_prefix": 0.3761636003811478
+   },
+   {
+    "position": 4,
+    "proposed_rounds": 13643,
+    "reached": 2096,
+    "accepted": 1632,
+    "q": 0.7786259541984732,
+    "survival": 0.11962178406508832,
+    "match_given_own_prefix": 0.3606244960785751
+   },
+   {
+    "position": 5,
+    "proposed_rounds": 13643,
+    "reached": 1632,
+    "accepted": 1287,
+    "q": 0.7886029411764706,
+    "survival": 0.09433409074250532,
+    "match_given_own_prefix": 0.34178699699479587
+   },
+   {
+    "position": 6,
+    "proposed_rounds": 13643,
+    "reached": 1287,
+    "accepted": 997,
+    "q": 0.7746697746697747,
+    "survival": 0.07307776881917467,
+    "match_given_own_prefix": 0.33511690977057834
+   },
+   {
+    "position": 7,
+    "proposed_rounds": 13334,
+    "reached": 937,
+    "accepted": 711,
+    "q": 0.7588046958377801,
+    "survival": 0.05332233388330584,
+    "match_given_own_prefix": 0.3160341982900855
+   },
+   {
+    "position": 8,
+    "proposed_rounds": 13334,
+    "reached": 711,
+    "accepted": 522,
+    "q": 0.7341772151898734,
+    "survival": 0.03914804259787011,
+    "match_given_own_prefix": 0.31408429578521074
+   }
+  ]
+ },
+ "C0b/c1/traces": {
+  "requests": 28,
+  "requests_with_rounds": 28,
+  "rounds": 4400,
+  "reasons": {
+   "stop": 18,
+   "length": 10
+  },
+  "output_tokens": 11588,
+  "prompt_tokens": 1928,
+  "tokens_per_round": 2.6404545454545456,
+  "proposals_per_round": 9.0,
+  "accepted_over_proposed": 0.18227272727272728,
+  "relaxed_accepts": 0,
+  "accept_length_histogram": {
+   "0": 2066,
+   "1": 938,
+   "2": 422,
+   "3": 274,
+   "4": 168,
+   "5": 88,
+   "6": 90,
+   "7": 68,
+   "8": 88,
+   "9": 198
+  },
+  "positions": [
+   {
+    "position": 0,
+    "proposed_rounds": 4400,
+    "reached": 4400,
+    "accepted": 2334,
+    "q": 0.5304545454545454,
+    "survival": 0.5304545454545454,
+    "match_given_own_prefix": 0.5304545454545454
+   },
+   {
+    "position": 1,
+    "proposed_rounds": 4400,
+    "reached": 2334,
+    "accepted": 1396,
+    "q": 0.598114824335904,
+    "survival": 0.31727272727272726,
+    "match_given_own_prefix": 0.44227272727272726
+   },
+   {
+    "position": 2,
+    "proposed_rounds": 4400,
+    "reached": 1396,
+    "accepted": 974,
+    "q": 0.6977077363896849,
+    "survival": 0.22136363636363637,
+    "match_given_own_prefix": 0.4113636363636364
+   },
+   {
+    "position": 3,
+    "proposed_rounds": 4400,
+    "reached": 974,
+    "accepted": 700,
+    "q": 0.7186858316221766,
+    "survival": 0.1590909090909091,
+    "match_given_own_prefix": 0.3704545454545455
+   },
+   {
+    "position": 4,
+    "proposed_rounds": 4400,
+    "reached": 700,
+    "accepted": 532,
+    "q": 0.76,
+    "survival": 0.12090909090909091,
+    "match_given_own_prefix": 0.34454545454545454
+   },
+   {
+    "position": 5,
+    "proposed_rounds": 4400,
+    "reached": 532,
+    "accepted": 444,
+    "q": 0.8345864661654135,
+    "survival": 0.1009090909090909,
+    "match_given_own_prefix": 0.3409090909090909
+   },
+   {
+    "position": 6,
+    "proposed_rounds": 4400,
+    "reached": 444,
+    "accepted": 354,
+    "q": 0.7972972972972973,
+    "survival": 0.08045454545454546,
+    "match_given_own_prefix": 0.33045454545454545
+   },
+   {
+    "position": 7,
+    "proposed_rounds": 4400,
+    "reached": 354,
+    "accepted": 286,
+    "q": 0.807909604519774,
+    "survival": 0.065,
+    "match_given_own_prefix": 0.3327272727272727
+   },
+   {
+    "position": 8,
+    "proposed_rounds": 4400,
+    "reached": 286,
+    "accepted": 198,
+    "q": 0.6923076923076923,
+    "survival": 0.045,
+    "match_given_own_prefix": 0.3259090909090909
+   }
+  ]
+ },
+ "C0b/c4/traces": {
+  "requests": 56,
+  "requests_with_rounds": 56,
+  "rounds": 8794,
+  "reasons": {
+   "stop": 34,
+   "length": 22
+  },
+  "output_tokens": 22886,
+  "prompt_tokens": 3856,
+  "tokens_per_round": 2.6073459176711395,
+  "proposals_per_round": 7.017284512167387,
+  "accepted_over_proposed": 0.22905525846702318,
+  "relaxed_accepts": 0,
+  "accept_length_histogram": {
+   "0": 4038,
+   "1": 1802,
+   "2": 926,
+   "3": 515,
+   "4": 348,
+   "5": 228,
+   "6": 191,
+   "7": 727,
+   "8": 2,
+   "9": 17
+  },
+  "positions": [
+   {
+    "position": 0,
+    "proposed_rounds": 8794,
+    "reached": 8794,
+    "accepted": 4756,
+    "q": 0.5408232886058676,
+    "survival": 0.5408232886058676,
+    "match_given_own_prefix": 0.5408232886058676
+   },
+   {
+    "position": 1,
+    "proposed_rounds": 8794,
+    "reached": 4756,
+    "accepted": 2954,
+    "q": 0.6211101766190076,
+    "survival": 0.335910848305663,
+    "match_given_own_prefix": 0.46702297020695926
+   },
+   {
+    "position": 2,
+    "proposed_rounds": 8794,
+    "reached": 2954,
+    "accepted": 2028,
+    "q": 0.6865267433987813,
+    "survival": 0.23061178075960884,
+    "match_given_own_prefix": 0.4217648396634069
+   },
+   {
+    "position": 3,
+    "proposed_rounds": 8794,
+    "reached": 2028,
+    "accepted": 1513,
+    "q": 0.7460552268244576,
+    "survival": 0.17204912440300205,
+    "match_given_own_prefix": 0.3829884011826245
+   },
+   {
+    "position": 4,
+    "proposed_rounds": 8794,
+    "reached": 1513,
+    "accepted": 1165,
+    "q": 0.7699933906146729,
+    "survival": 0.1324766886513532,
+    "match_given_own_prefix": 0.3671821696611326
+   },
+   {
+    "position": 5,
+    "proposed_rounds": 8794,
+    "reached": 1165,
+    "accepted": 937,
+    "q": 0.8042918454935623,
+    "survival": 0.10654992040027292,
+    "match_given_own_prefix": 0.35376392995224015
+   },
+   {
+    "position": 6,
+    "proposed_rounds": 8794,
+    "reached": 937,
+    "accepted": 746,
+    "q": 0.7961579509071505,
+    "survival": 0.08483056629520128,
+    "match_given_own_prefix": 0.3389811234932909
+   },
+   {
+    "position": 7,
+    "proposed_rounds": 76,
+    "reached": 20,
+    "accepted": 19,
+    "q": 0.95,
+    "survival": 0.25,
+    "match_given_own_prefix": 0.618421052631579
+   },
+   {
+    "position": 8,
+    "proposed_rounds": 76,
+    "reached": 19,
+    "accepted": 17,
+    "q": 0.8947368421052632,
+    "survival": 0.2236842105263158,
+    "match_given_own_prefix": 0.5789473684210527
+   }
+  ]
+ },
+ "M-auto/c1/traces": {
+  "requests": 28,
+  "requests_with_rounds": 28,
+  "rounds": 4926,
+  "reasons": {
+   "stop": 16,
+   "length": 12
+  },
+  "output_tokens": 10974,
+  "prompt_tokens": 1928,
+  "tokens_per_round": 2.226958993097848,
+  "proposals_per_round": 2.502233049127081,
+  "accepted_over_proposed": 0.49034561090378065,
+  "relaxed_accepts": 0,
+  "accept_length_histogram": {
+   "0": 1230,
+   "1": 1900,
+   "2": 1288,
+   "3": 464,
+   "4": 44,
+   "5": 0,
+   "6": 0
+  },
+  "positions": [
+   {
+    "position": 0,
+    "proposed_rounds": 4926,
+    "reached": 4926,
+    "accepted": 3696,
+    "q": 0.7503045066991474,
+    "survival": 0.7503045066991474,
+    "match_given_own_prefix": 0.7503045066991474
+   },
+   {
+    "position": 1,
+    "proposed_rounds": 4494,
+    "reached": 3456,
+    "accepted": 1796,
+    "q": 0.5196759259259259,
+    "survival": 0.39964396973742766,
+    "match_given_own_prefix": 0.4779706275033378
+   },
+   {
+    "position": 2,
+    "proposed_rounds": 2430,
+    "reached": 1194,
+    "accepted": 508,
+    "q": 0.42546063651591287,
+    "survival": 0.20905349794238684,
+    "match_given_own_prefix": 0.33497942386831275
+   },
+   {
+    "position": 3,
+    "proposed_rounds": 466,
+    "reached": 114,
+    "accepted": 44,
+    "q": 0.38596491228070173,
+    "survival": 0.0944206008583691,
+    "match_given_own_prefix": 0.2446351931330472
+   },
+   {
+    "position": 4,
+    "proposed_rounds": 8,
+    "reached": 0,
+    "accepted": 0,
+    "q": null,
+    "survival": 0.0,
+    "match_given_own_prefix": 0.0
+   },
+   {
+    "position": 5,
+    "proposed_rounds": 2,
+    "reached": 0,
+    "accepted": 0,
+    "q": null,
+    "survival": 0.0,
+    "match_given_own_prefix": 0.0
+   }
+  ]
+ },
+ "M-auto/c4/traces": {
+  "requests": 56,
+  "requests_with_rounds": 56,
+  "rounds": 10284,
+  "reasons": {
+   "stop": 31,
+   "length": 25
+  },
+  "output_tokens": 23228,
+  "prompt_tokens": 3856,
+  "tokens_per_round": 2.2578763127187864,
+  "proposals_per_round": 3.0531894204589656,
+  "accepted_over_proposed": 0.41198764291856427,
+  "relaxed_accepts": 0,
+  "accept_length_histogram": {
+   "0": 2659,
+   "1": 3695,
+   "2": 2708,
+   "3": 1063,
+   "4": 159,
+   "5": 0,
+   "6": 0
+  },
+  "positions": [
+   {
+    "position": 0,
+    "proposed_rounds": 10284,
+    "reached": 10284,
+    "accepted": 7625,
+    "q": 0.7414430182808246,
+    "survival": 0.7414430182808246,
+    "match_given_own_prefix": 0.7414430182808246
+   },
+   {
+    "position": 1,
+    "proposed_rounds": 10284,
+    "reached": 7625,
+    "accepted": 3930,
+    "q": 0.5154098360655738,
+    "survival": 0.382147024504084,
+    "match_given_own_prefix": 0.46499416569428237
+   },
+   {
+    "position": 2,
+    "proposed_rounds": 8032,
+    "reached": 3355,
+    "accepted": 1222,
+    "q": 0.36423248882265274,
+    "survival": 0.1521414342629482,
+    "match_given_own_prefix": 0.27091633466135456
+   },
+   {
+    "position": 3,
+    "proposed_rounds": 2704,
+    "reached": 493,
+    "accepted": 159,
+    "q": 0.3225152129817444,
+    "survival": 0.058801775147928996,
+    "match_given_own_prefix": 0.1919378698224852
+   },
+   {
+    "position": 4,
+    "proposed_rounds": 87,
+    "reached": 2,
+    "accepted": 0,
+    "q": 0.0,
+    "survival": 0.0,
+    "match_given_own_prefix": 0.09195402298850575
+   },
+   {
+    "position": 5,
+    "proposed_rounds": 8,
+    "reached": 0,
+    "accepted": 0,
+    "q": null,
+    "survival": 0.0,
+    "match_given_own_prefix": 0.375
+   }
+  ]
+ },
+ "M-auto/c8/traces": {
+  "requests": 56,
+  "requests_with_rounds": 56,
+  "rounds": 10146,
+  "reasons": {
+   "stop": 32,
+   "length": 24
+  },
+  "output_tokens": 23128,
+  "prompt_tokens": 3856,
+  "tokens_per_round": 2.276956436033905,
+  "proposals_per_round": 7.752217622708456,
+  "accepted_over_proposed": 0.1647214381976759,
+  "relaxed_accepts": 0,
+  "accept_length_histogram": {
+   "0": 2734,
+   "1": 3700,
+   "2": 2390,
+   "3": 942,
+   "4": 274,
+   "5": 82,
+   "6": 24,
+   "7": 0,
+   "8": 0
+  },
+  "positions": [
+   {
+    "position": 0,
+    "proposed_rounds": 10146,
+    "reached": 10146,
+    "accepted": 7412,
+    "q": 0.7305342006702149,
+    "survival": 0.7305342006702149,
+    "match_given_own_prefix": 0.7305342006702149
+   },
+   {
+    "position": 1,
+    "proposed_rounds": 10146,
+    "reached": 7412,
+    "accepted": 3712,
+    "q": 0.500809498111171,
+    "survival": 0.36585846639069586,
+    "match_given_own_prefix": 0.45515474078454565
+   },
+   {
+    "position": 2,
+    "proposed_rounds": 10144,
+    "reached": 3710,
+    "accepted": 1322,
+    "q": 0.35633423180592994,
+    "survival": 0.13032334384858044,
+    "match_given_own_prefix": 0.24231072555205047
+   },
+   {
+    "position": 3,
+    "proposed_rounds": 9866,
+    "reached": 1252,
+    "accepted": 380,
+    "q": 0.3035143769968051,
+    "survival": 0.03851611595378066,
+    "match_given_own_prefix": 0.15345631461585243
+   },
+   {
+    "position": 4,
+    "proposed_rounds": 9594,
+    "reached": 354,
+    "accepted": 106,
+    "q": 0.2994350282485876,
+    "survival": 0.011048572024181781,
+    "match_given_own_prefix": 0.13049822805920366
+   },
+   {
+    "position": 5,
+    "proposed_rounds": 9586,
+    "reached": 106,
+    "accepted": 24,
+    "q": 0.22641509433962265,
+    "survival": 0.0025036511579386604,
+    "match_given_own_prefix": 0.12351345712497393
+   },
+   {
+    "position": 6,
+    "proposed_rounds": 9586,
+    "reached": 24,
+    "accepted": 0,
+    "q": 0.0,
+    "survival": 0.0,
+    "match_given_own_prefix": 0.14124765282703944
+   },
+   {
+    "position": 7,
+    "proposed_rounds": 9586,
+    "reached": 0,
+    "accepted": 0,
+    "q": null,
+    "survival": 0.0,
+    "match_given_own_prefix": 0.14583767994992697
+   }
+  ]
+ },
+ "M-n2/c1/traces": {
+  "requests": 28,
+  "requests_with_rounds": 28,
+  "rounds": 5470,
+  "reasons": {
+   "stop": 14,
+   "length": 14
+  },
+  "output_tokens": 11750,
+  "prompt_tokens": 1928,
+  "tokens_per_round": 2.1458866544789763,
+  "proposals_per_round": 2.0,
+  "accepted_over_proposed": 0.5729433272394882,
+  "relaxed_accepts": 0,
+  "accept_length_histogram": {
+   "0": 1354,
+   "1": 1964,
+   "2": 2152
+  },
+  "positions": [
+   {
+    "position": 0,
+    "proposed_rounds": 5470,
+    "reached": 5470,
+    "accepted": 4116,
+    "q": 0.7524680073126142,
+    "survival": 0.7524680073126142,
+    "match_given_own_prefix": 0.7524680073126142
+   },
+   {
+    "position": 1,
+    "proposed_rounds": 5470,
+    "reached": 4116,
+    "accepted": 2152,
+    "q": 0.5228377065111759,
+    "survival": 0.393418647166362,
+    "match_given_own_prefix": 0.47714808043875684
+   }
+  ]
+ },
+ "M-n2/c4/traces": {
+  "requests": 56,
+  "requests_with_rounds": 56,
+  "rounds": 10684,
+  "reasons": {
+   "stop": 32,
+   "length": 24
+  },
+  "output_tokens": 23026,
+  "prompt_tokens": 3856,
+  "tokens_per_round": 2.152938974166979,
+  "proposals_per_round": 2.0,
+  "accepted_over_proposed": 0.5764694870834893,
+  "relaxed_accepts": 0,
+  "accept_length_histogram": {
+   "0": 2618,
+   "1": 3814,
+   "2": 4252
+  },
+  "positions": [
+   {
+    "position": 0,
+    "proposed_rounds": 10684,
+    "reached": 10684,
+    "accepted": 8066,
+    "q": 0.7549606888805691,
+    "survival": 0.7549606888805691,
+    "match_given_own_prefix": 0.7549606888805691
+   },
+   {
+    "position": 1,
+    "proposed_rounds": 10684,
+    "reached": 8066,
+    "accepted": 4252,
+    "q": 0.5271510042152244,
+    "survival": 0.3979782852864096,
+    "match_given_own_prefix": 0.479314863347061
+   }
+  ]
+ },
+ "M-n2/c8/traces": {
+  "requests": 56,
+  "requests_with_rounds": 56,
+  "rounds": 11101,
+  "reasons": {
+   "stop": 30,
+   "length": 26
+  },
+  "output_tokens": 23785,
+  "prompt_tokens": 3856,
+  "tokens_per_round": 2.1406179623457344,
+  "proposals_per_round": 2.0,
+  "accepted_over_proposed": 0.5703089811728673,
+  "relaxed_accepts": 0,
+  "accept_length_histogram": {
+   "0": 2799,
+   "1": 3942,
+   "2": 4360
+  },
+  "positions": [
+   {
+    "position": 0,
+    "proposed_rounds": 11101,
+    "reached": 11101,
+    "accepted": 8302,
+    "q": 0.747860553103324,
+    "survival": 0.747860553103324,
+    "match_given_own_prefix": 0.747860553103324
+   },
+   {
+    "position": 1,
+    "proposed_rounds": 11101,
+    "reached": 8302,
+    "accepted": 4360,
+    "q": 0.5251746567092267,
+    "survival": 0.3927574092424106,
+    "match_given_own_prefix": 0.47644356364291507
+   }
+  ]
+ },
+ "M-n3/c1/traces": {
+  "requests": 28,
+  "requests_with_rounds": 28,
+  "rounds": 4980,
+  "reasons": {
+   "stop": 18,
+   "length": 10
+  },
+  "output_tokens": 11196,
+  "prompt_tokens": 1928,
+  "tokens_per_round": 2.2485943775100403,
+  "proposals_per_round": 3.0,
+  "accepted_over_proposed": 0.41619812583668003,
+  "relaxed_accepts": 0,
+  "accept_length_histogram": {
+   "0": 1290,
+   "1": 1838,
+   "2": 1176,
+   "3": 676
+  },
+  "positions": [
+   {
+    "position": 0,
+    "proposed_rounds": 4980,
+    "reached": 4980,
+    "accepted": 3690,
+    "q": 0.7409638554216867,
+    "survival": 0.7409638554216867,
+    "match_given_own_prefix": 0.7409638554216867
+   },
+   {
+    "position": 1,
+    "proposed_rounds": 4980,
+    "reached": 3690,
+    "accepted": 1852,
+    "q": 0.5018970189701897,
+    "survival": 0.3718875502008032,
+    "match_given_own_prefix": 0.4602409638554217
+   },
+   {
+    "position": 2,
+    "proposed_rounds": 4980,
+    "reached": 1852,
+    "accepted": 676,
+    "q": 0.3650107991360691,
+    "survival": 0.1357429718875502,
+    "match_given_own_prefix": 0.25582329317269076
+   }
+  ]
+ },
+ "M-n3/c4/traces": {
+  "requests": 56,
+  "requests_with_rounds": 56,
+  "rounds": 10239,
+  "reasons": {
+   "stop": 31,
+   "length": 25
+  },
+  "output_tokens": 23506,
+  "prompt_tokens": 3856,
+  "tokens_per_round": 2.2948530129895497,
+  "proposals_per_round": 3.0,
+  "accepted_over_proposed": 0.4316176709965166,
+  "relaxed_accepts": 0,
+  "accept_length_histogram": {
+   "0": 2483,
+   "1": 3736,
+   "2": 2538,
+   "3": 1482
+  },
+  "positions": [
+   {
+    "position": 0,
+    "proposed_rounds": 10239,
+    "reached": 10239,
+    "accepted": 7756,
+    "q": 0.7574958492040238,
+    "survival": 0.7574958492040238,
+    "match_given_own_prefix": 0.7574958492040238
+   },
+   {
+    "position": 1,
+    "proposed_rounds": 10239,
+    "reached": 7756,
+    "accepted": 4020,
+    "q": 0.518308406395049,
+    "survival": 0.3926164664518019,
+    "match_given_own_prefix": 0.47221408340658266
+   },
+   {
+    "position": 2,
+    "proposed_rounds": 10239,
+    "reached": 4020,
+    "accepted": 1482,
+    "q": 0.3686567164179104,
+    "survival": 0.144740697333724,
+    "match_given_own_prefix": 0.2564703584334408
+   }
+  ]
+ },
+ "M-n3/c8/traces": {
+  "requests": 56,
+  "requests_with_rounds": 56,
+  "rounds": 10372,
+  "reasons": {
+   "stop": 32,
+   "length": 24
+  },
+  "output_tokens": 23513,
+  "prompt_tokens": 3856,
+  "tokens_per_round": 2.26475125337447,
+  "proposals_per_round": 3.0,
+  "accepted_over_proposed": 0.42158375112482327,
+  "relaxed_accepts": 0,
+  "accept_length_histogram": {
+   "0": 2616,
+   "1": 3820,
+   "2": 2510,
+   "3": 1426
+  },
+  "positions": [
+   {
+    "position": 0,
+    "proposed_rounds": 10372,
+    "reached": 10372,
+    "accepted": 7756,
+    "q": 0.7477824913227922,
+    "survival": 0.7477824913227922,
+    "match_given_own_prefix": 0.7477824913227922
+   },
+   {
+    "position": 1,
+    "proposed_rounds": 10372,
+    "reached": 7756,
+    "accepted": 3936,
+    "q": 0.5074780814853017,
+    "survival": 0.3794832240647898,
+    "match_given_own_prefix": 0.46567682221365214
+   },
+   {
+    "position": 2,
+    "proposed_rounds": 10372,
+    "reached": 3936,
+    "accepted": 1426,
+    "q": 0.3622967479674797,
+    "survival": 0.13748553798688778,
+    "match_given_own_prefix": 0.25077130736598535
+   }
+  ]
+ },
+ "M-n4/c1/traces": {
+  "requests": 28,
+  "requests_with_rounds": 28,
+  "rounds": 4922,
+  "reasons": {
+   "stop": 18,
+   "length": 10
+  },
+  "output_tokens": 11246,
+  "prompt_tokens": 1928,
+  "tokens_per_round": 2.284030881755384,
+  "proposals_per_round": 4.0,
+  "accepted_over_proposed": 0.321007720438846,
+  "relaxed_accepts": 0,
+  "accept_length_histogram": {
+   "0": 1264,
+   "1": 1752,
+   "2": 1346,
+   "3": 364,
+   "4": 196
+  },
+  "positions": [
+   {
+    "position": 0,
+    "proposed_rounds": 4922,
+    "reached": 4922,
+    "accepted": 3658,
+    "q": 0.7431938236489232,
+    "survival": 0.7431938236489232,
+    "match_given_own_prefix": 0.7431938236489232
+   },
+   {
+    "position": 1,
+    "proposed_rounds": 4922,
+    "reached": 3658,
+    "accepted": 1906,
+    "q": 0.5210497539639147,
+    "survival": 0.38724095895977245,
+    "match_given_own_prefix": 0.4741974806989029
+   },
+   {
+    "position": 2,
+    "proposed_rounds": 4922,
+    "reached": 1906,
+    "accepted": 560,
+    "q": 0.2938090241343127,
+    "survival": 0.11377488825680618,
+    "match_given_own_prefix": 0.226330759853718
+   },
+   {
+    "position": 3,
+    "proposed_rounds": 4922,
+    "reached": 560,
+    "accepted": 196,
+    "q": 0.35,
+    "survival": 0.039821210889882164,
+    "match_given_own_prefix": 0.1702559934985778
+   }
+  ]
+ },
+ "M-n4/c4/traces": {
+  "requests": 56,
+  "requests_with_rounds": 56,
+  "rounds": 10168,
+  "reasons": {
+   "stop": 31,
+   "length": 25
+  },
+  "output_tokens": 23583,
+  "prompt_tokens": 3856,
+  "tokens_per_round": 2.317073170731707,
+  "proposals_per_round": 4.0,
+  "accepted_over_proposed": 0.32926829268292684,
+  "relaxed_accepts": 0,
+  "accept_length_histogram": {
+   "0": 2512,
+   "1": 3724,
+   "2": 2532,
+   "3": 996,
+   "4": 404
+  },
+  "positions": [
+   {
+    "position": 0,
+    "proposed_rounds": 10168,
+    "reached": 10168,
+    "accepted": 7656,
+    "q": 0.7529504327301337,
+    "survival": 0.7529504327301337,
+    "match_given_own_prefix": 0.7529504327301337
+   },
+   {
+    "position": 1,
+    "proposed_rounds": 10168,
+    "reached": 7656,
+    "accepted": 3932,
+    "q": 0.5135841170323929,
+    "survival": 0.3867033831628639,
+    "match_given_own_prefix": 0.46813532651455547
+   },
+   {
+    "position": 2,
+    "proposed_rounds": 10168,
+    "reached": 3932,
+    "accepted": 1400,
+    "q": 0.3560528992878942,
+    "survival": 0.13768686073957515,
+    "match_given_own_prefix": 0.2565892997639654
+   },
+   {
+    "position": 3,
+    "proposed_rounds": 10168,
+    "reached": 1400,
+    "accepted": 404,
+    "q": 0.2885714285714286,
+    "survival": 0.03973249409913454,
+    "match_given_own_prefix": 0.1658143194335169
+   }
+  ]
+ },
+ "M-n4/c8/traces": {
+  "requests": 56,
+  "requests_with_rounds": 56,
+  "rounds": 10342,
+  "reasons": {
+   "stop": 34,
+   "length": 22
+  },
+  "output_tokens": 23518,
+  "prompt_tokens": 3856,
+  "tokens_per_round": 2.270934055308451,
+  "proposals_per_round": 4.0,
+  "accepted_over_proposed": 0.31773351382711273,
+  "relaxed_accepts": 0,
+  "accept_length_histogram": {
+   "0": 2756,
+   "1": 3764,
+   "2": 2464,
+   "3": 980,
+   "4": 378
+  },
+  "positions": [
+   {
+    "position": 0,
+    "proposed_rounds": 10342,
+    "reached": 10342,
+    "accepted": 7586,
+    "q": 0.7335138271127442,
+    "survival": 0.7335138271127442,
+    "match_given_own_prefix": 0.7335138271127442
+   },
+   {
+    "position": 1,
+    "proposed_rounds": 10342,
+    "reached": 7586,
+    "accepted": 3822,
+    "q": 0.5038228315317691,
+    "survival": 0.36956101334364727,
+    "match_given_own_prefix": 0.4569715722297428
+   },
+   {
+    "position": 2,
+    "proposed_rounds": 10342,
+    "reached": 3822,
+    "accepted": 1358,
+    "q": 0.3553113553113553,
+    "survival": 0.13130922452136917,
+    "match_given_own_prefix": 0.25024173274028233
+   },
+   {
+    "position": 3,
+    "proposed_rounds": 10342,
+    "reached": 1358,
+    "accepted": 378,
+    "q": 0.27835051546391754,
+    "survival": 0.03654999033069039,
+    "match_given_own_prefix": 0.15857667762521757
+   }
+  ]
+ }
+}

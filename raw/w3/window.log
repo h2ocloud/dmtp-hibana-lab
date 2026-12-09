@@ -1,0 +1,102 @@
+2026-12-09 11:34:02 [w3] === W3 begin (cap 5400 s from the guard TERM; no new cell after 4200 s, no new concurrency/extra pass after 4800 s, bench TERM at 5100 s)
+2026-12-09 11:34:02 [w3] source: commit=b95c6c7039e97e9ba713df20311df33c8fdd2774 source_tree_sha256=09680c1f543dfda3def14985ba50e4a7b9052eb302ce48e9d029b0879bcd7f94 
+2026-12-09 11:34:08 [stop] STOP begin: guard pid=3110733 main pid=3109456 memavail=28.0 gpu=45
+2026-12-09 11:34:08 [stop] SIGNAL guard pid 3110733 cmdline[bash ~/hibana-qwen4-20261206/live/現役守衛腳本 ]: SIGTERM via stop_hguard at 2026-12-09 11:34:08
+2026-12-09 11:34:08 [stop] TERM hibana guard 3110733
+2026-12-09 11:34:18 [stop] guard 3110733 gone
+2026-12-09 11:34:18 [stop] STOP production unit via hlive_down (DryRun check, then systemctl --user stop): MainPID 3109456 at 2026-12-09 11:34:18
+2026-12-09 11:34:18 [stop] DryRun hlive_down: unit=現役 unit.service state=active pid=3109456 procs=1 cmd=/home/user/hibana-qwen4-20261206/src/.venv/bin/python -m hibana serve qwen4 --port 39301 --no-fetch --fast --max-batch
+2026-12-09 11:34:20 [stop] systemctl stop 現役 unit.service
+2026-12-09 11:34:20 [stop] hlive_down rc=0; unit=inactive; port 39301 listening=no; memavail=96.9
+2026-12-09 11:34:20 [stop] STOP done
+2026-12-09 11:34:20 [w3] production stopped at 2026-12-09 11:34:20 (elapsed 12 s): memavail=96.9 gpu=45
+2026-12-09 11:34:20 [w3] cool ok gpu=45 (<65)
+2026-12-09 11:34:20 [w3] cool-down before C0: waited 0 s, gpu 45 C, elapsed 12 s
+2026-12-09 11:34:20 [w3] inst_up C0/fast: proposer=dflash2 snapshot=qwen4-35b-a3b-uncensored-nvfp4 extra=[HIBANA_TRACES=/home/user/dmtp-hibana-test/results/w3/traces/C0] memavail=96.9 gpu=45
+2026-12-09 11:34:48 [w3] healthy after 28s; memavail=30.2 gpu=47
+2026-12-09 11:34:48 [w3] C0 config ok {"algorithm": "dflash2", "num_draft_tokens": 9, "depths_by_batch": {"1": 9, "2": 7, "4": 7, "8": 9}, "adaptive_step_cost": null, "draft_precision": "fp8"}
+2026-12-09 11:38:26 [w3] bench C0 c1 rc=0 (elapsed 258 s): c1 pass0=76.77876933211985 c1 pass1=80.47462538448498 c1 pass2=81.67023060384409 
+2026-12-09 11:41:30 [w3] bench C0 c4 rc=0 (elapsed 442 s): c4 pass0=186.7279018094234 c4 pass1=189.27190952751826 c4 pass2=188.7206632914824 
+2026-12-09 11:43:33 [w3] bench C0 c8 rc=0 (elapsed 565 s): c8 pass0=287.2184944381031 c8 pass1=278.19717040060976 c8 pass2=293.8164054909372 
+2026-12-09 11:43:33 [w3] 5% rule: C0 c8 measured passes differ by > 5 %: one more measured pass
+2026-12-09 11:44:13 [w3] extra pass C0 c8 rc=0 (elapsed 605 s)
+2026-12-09 11:44:13 [w3] cell C0 done (elapsed 605 s)
+2026-12-09 11:44:13 [w3] STOP test unit hibana-dmtptest: MainPID 3216584 cmdline[~/dmtp-hibana-test/src/.venv/bin/python -m hibana serve qwen4 --port 39321 --no-fetch --fast --max-batch 8 --c] signal: systemctl --user stop (SIGTERM to the unit's processes) at 2026-12-09 11:44:13
+2026-12-09 11:44:15 [w3]   result: inactive after 2 s
+2026-12-09 11:44:18 [w3] instance down: port free, memavail=96.9, gpu apps: 300531, 4774 MiB;3977255, 6057 MiB;1459598, 5706 MiB;3214814, 2152 MiB;
+2026-12-09 11:44:18 [w3] cool ok gpu=63 (<65)
+2026-12-09 11:44:18 [w3] cool-down before M-auto: waited 0 s, gpu 63 C, elapsed 610 s
+2026-12-09 11:44:18 [w3] inst_up C1/fast: proposer=mtp snapshot=qwen4-35b-a3b-uncensored-nvfp4 extra=[HIBANA_TRACES=/home/user/dmtp-hibana-test/results/w3/traces/M-auto] memavail=96.9 gpu=63
+2026-12-09 11:44:54 [w3] healthy after 36s; memavail=26.1 gpu=58
+2026-12-09 11:44:54 [w3] M-auto config ok {"algorithm": "mtp", "num_draft_tokens": 8, "depths_by_batch": {"1": 8, "2": 7, "4": 6, "8": 8}, "adaptive_step_cost": 0.14, "draft_precision": "bf16"}
+2026-12-09 11:48:17 [w3] bench M-auto c1 rc=0 (elapsed 849 s): c1 pass0=81.31565636792247 c1 pass1=84.58113430092118 c1 pass2=86.24155625341074 
+2026-12-09 11:51:19 [w3] bench M-auto c4 rc=0 (elapsed 1031 s): c4 pass0=189.97758643718203 c4 pass1=193.19389208249152 c4 pass2=190.78307561830977 
+2026-12-09 11:53:48 [w3] bench M-auto c8 rc=0 (elapsed 1180 s): c8 pass0=233.53693967979842 c8 pass1=233.7610290730662 c8 pass2=236.43839262206333 
+2026-12-09 11:53:48 [w3] cell M-auto done (elapsed 1180 s)
+2026-12-09 11:53:48 [w3] STOP test unit hibana-dmtptest: MainPID 3222673 cmdline[~/dmtp-hibana-test/src/.venv/bin/python -m hibana serve qwen4 --port 39321 --no-fetch --fast --max-batch 8 --c] signal: systemctl --user stop (SIGTERM to the unit's processes) at 2026-12-09 11:53:48
+2026-12-09 11:53:50 [w3]   result: inactive after 2 s
+2026-12-09 11:53:54 [w3] instance down: port free, memavail=96.9, gpu apps: 300531, 4774 MiB;3977255, 6057 MiB;1459598, 5706 MiB;3214814, 2152 MiB;
+2026-12-09 11:53:54 [w3] cool ok gpu=61 (<65)
+2026-12-09 11:53:54 [w3] cool-down before M-n2: waited 0 s, gpu 61 C, elapsed 1186 s
+2026-12-09 11:53:54 [w3] inst_up C1/fast: proposer=mtp snapshot=qwen4-35b-a3b-uncensored-nvfp4 extra=[HIBANA_TRACES=/home/user/dmtp-hibana-test/results/w3/traces/M-n2 HIBANA_SPEC=2 HIBANA_SPEC_DEPTHS=2:2,4:2,8:2 HIBANA_SPEC_STEP_COST=0] memavail=96.9 gpu=61
+2026-12-09 11:54:24 [w3] healthy after 30s; memavail=29.8 gpu=57
+2026-12-09 11:54:24 [w3] M-n2 config ok {"algorithm": "mtp", "num_draft_tokens": 2, "depths_by_batch": null, "adaptive_step_cost": null, "draft_precision": "bf16"}
+2026-12-09 11:57:52 [w3] bench M-n2 c1 rc=0 (elapsed 1424 s): c1 pass0=81.77241837583583 c1 pass1=83.63150006672443 c1 pass2=86.09589816104038 
+2026-12-09 12:00:55 [w3] bench M-n2 c4 rc=0 (elapsed 1607 s): c4 pass0=190.48445940423235 c4 pass1=191.97482011188583 c4 pass2=189.0496039258331 
+2026-12-09 12:03:03 [w3] bench M-n2 c8 rc=0 (elapsed 1735 s): c8 pass0=282.0312096320542 c8 pass1=280.3273575770261 c8 pass2=280.46853667341725 
+2026-12-09 12:03:03 [w3] cell M-n2 done (elapsed 1735 s)
+2026-12-09 12:03:03 [w3] STOP test unit hibana-dmtptest: MainPID 3228216 cmdline[~/dmtp-hibana-test/src/.venv/bin/python -m hibana serve qwen4 --port 39321 --no-fetch --fast --max-batch 8 --c] signal: systemctl --user stop (SIGTERM to the unit's processes) at 2026-12-09 12:03:03
+2026-12-09 12:03:05 [w3]   result: inactive after 2 s
+2026-12-09 12:03:08 [w3] instance down: port free, memavail=96.9, gpu apps: 300531, 4774 MiB;3977255, 6057 MiB;1459598, 5706 MiB;3214814, 2152 MiB;
+2026-12-09 12:03:08 [w3] cool ok gpu=60 (<65)
+2026-12-09 12:03:08 [w3] cool-down before M-n3: waited 0 s, gpu 60 C, elapsed 1740 s
+2026-12-09 12:03:08 [w3] inst_up C1/fast: proposer=mtp snapshot=qwen4-35b-a3b-uncensored-nvfp4 extra=[HIBANA_TRACES=/home/user/dmtp-hibana-test/results/w3/traces/M-n3 HIBANA_SPEC=3 HIBANA_SPEC_DEPTHS=2:3,4:3,8:3 HIBANA_SPEC_STEP_COST=0] memavail=96.9 gpu=59
+2026-12-09 12:03:38 [w3] healthy after 30s; memavail=29.8 gpu=56
+2026-12-09 12:03:38 [w3] M-n3 config ok {"algorithm": "mtp", "num_draft_tokens": 3, "depths_by_batch": null, "adaptive_step_cost": null, "draft_precision": "bf16"}
+2026-12-09 12:07:00 [w3] bench M-n3 c1 rc=0 (elapsed 1972 s): c1 pass0=80.73788705336227 c1 pass1=82.9266824107305 c1 pass2=84.51160436968075 
+2026-12-09 12:10:03 [w3] bench M-n3 c4 rc=0 (elapsed 2155 s): c4 pass0=191.59163403157655 c4 pass1=193.3959814987578 c4 pass2=192.5546710420669 
+2026-12-09 12:12:08 [w3] bench M-n3 c8 rc=0 (elapsed 2280 s): c8 pass0=278.65310470392706 c8 pass1=281.69347286739793 c8 pass2=280.4110281271471 
+2026-12-09 12:12:08 [w3] cell M-n3 done (elapsed 2280 s)
+2026-12-09 12:12:08 [w3] STOP test unit hibana-dmtptest: MainPID 3233837 cmdline[~/dmtp-hibana-test/src/.venv/bin/python -m hibana serve qwen4 --port 39321 --no-fetch --fast --max-batch 8 --c] signal: systemctl --user stop (SIGTERM to the unit's processes) at 2026-12-09 12:12:08
+2026-12-09 12:12:10 [w3]   result: inactive after 2 s
+2026-12-09 12:12:13 [w3] instance down: port free, memavail=99.3, gpu apps: 300531, 4774 MiB;3977255, 6057 MiB;1459598, 5706 MiB;
+2026-12-09 12:12:13 [w3] cool ok gpu=60 (<65)
+2026-12-09 12:12:13 [w3] cool-down before M-n4: waited 0 s, gpu 60 C, elapsed 2285 s
+2026-12-09 12:12:13 [w3] inst_up C1/fast: proposer=mtp snapshot=qwen4-35b-a3b-uncensored-nvfp4 extra=[HIBANA_TRACES=/home/user/dmtp-hibana-test/results/w3/traces/M-n4 HIBANA_SPEC=4 HIBANA_SPEC_DEPTHS=2:4,4:4,8:4 HIBANA_SPEC_STEP_COST=0] memavail=99.3 gpu=60
+2026-12-09 12:12:43 [w3] healthy after 30s; memavail=29.8 gpu=56
+2026-12-09 12:12:43 [w3] M-n4 config ok {"algorithm": "mtp", "num_draft_tokens": 4, "depths_by_batch": null, "adaptive_step_cost": null, "draft_precision": "bf16"}
+2026-12-09 12:16:32 [w3] bench M-n4 c1 rc=0 (elapsed 2544 s): c1 pass0=71.55404401803801 c1 pass1=74.88586644955741 c1 pass2=75.88108605415621 
+2026-12-09 12:19:43 [w3] bench M-n4 c4 rc=0 (elapsed 2735 s): c4 pass0=186.80453751863436 c4 pass1=186.43561758765432 c4 pass2=181.09705057897693 
+2026-12-09 12:21:54 [w3] bench M-n4 c8 rc=0 (elapsed 2866 s): c8 pass0=269.0920914941205 c8 pass1=267.96200337409977 c8 pass2=272.33065684568885 
+2026-12-09 12:21:54 [w3] cell M-n4 done (elapsed 2866 s)
+2026-12-09 12:21:54 [w3] STOP test unit hibana-dmtptest: MainPID 3287017 cmdline[~/dmtp-hibana-test/src/.venv/bin/python -m hibana serve qwen4 --port 39321 --no-fetch --fast --max-batch 8 --c] signal: systemctl --user stop (SIGTERM to the unit's processes) at 2026-12-09 12:21:54
+2026-12-09 12:21:56 [w3]   result: inactive after 2 s
+2026-12-09 12:21:59 [w3] instance down: port free, memavail=96.7, gpu apps: 300531, 4774 MiB;3977255, 6057 MiB;1459598, 5706 MiB;3291377, 2172 MiB;
+2026-12-09 12:22:00 [w3] GPU EXTRA (not in baseline; not ours to touch): 3291377, 2172 MiB | /usr/local/lib/ollama/llama-server --model /usr/share/ollama/.ollama/models/blobs/sha256-68c40b08b1242754a107b
+2026-12-09 12:22:00 [w3] cool ok gpu=59 (<65)
+2026-12-09 12:22:00 [w3] cool-down before C0b: waited 0 s, gpu 59 C, elapsed 2872 s
+2026-12-09 12:22:00 [w3] inst_up C0/fast: proposer=dflash2 snapshot=qwen4-35b-a3b-uncensored-nvfp4 extra=[HIBANA_TRACES=/home/user/dmtp-hibana-test/results/w3/traces/C0b] memavail=96.7 gpu=59
+2026-12-09 12:22:30 [w3] healthy after 30s; memavail=30.4 gpu=55
+2026-12-09 12:22:30 [w3] C0b config ok {"algorithm": "dflash2", "num_draft_tokens": 9, "depths_by_batch": {"1": 9, "2": 7, "4": 7, "8": 9}, "adaptive_step_cost": null, "draft_precision": "fp8"}
+2026-12-09 12:26:09 [w3] bench C0b c1 rc=0 (elapsed 3121 s): c1 pass0=76.55800771316801 c1 pass1=79.22487171478281 c1 pass2=81.93458880126772 
+2026-12-09 12:29:12 [w3] bench C0b c4 rc=0 (elapsed 3304 s): c4 pass0=187.47338723939833 c4 pass1=189.5473869342343 c4 pass2=187.92284858433914 
+2026-12-09 12:29:12 [w3] cell C0b done (elapsed 3304 s)
+2026-12-09 12:29:12 [w3] STOP test unit hibana-dmtptest: MainPID 3292738 cmdline[~/dmtp-hibana-test/src/.venv/bin/python -m hibana serve qwen4 --port 39321 --no-fetch --fast --max-batch 8 --c] signal: systemctl --user stop (SIGTERM to the unit's processes) at 2026-12-09 12:29:12
+2026-12-09 12:29:13 [w3]   result: inactive after 1 s
+2026-12-09 12:29:17 [w3] instance down: port free, memavail=96.7, gpu apps: 300531, 4774 MiB;3977255, 6057 MiB;1459598, 5706 MiB;3291377, 2172 MiB;
+2026-12-09 12:29:17 [w3] GPU EXTRA (not in baseline; not ours to touch): 3291377, 2172 MiB | /usr/local/lib/ollama/llama-server --model /usr/share/ollama/.ollama/models/blobs/sha256-68c40b08b1242754a107b
+2026-12-09 12:29:17 [w3] work finished at elapsed 3309 s; restoring
+2026-12-09 12:29:20 [w3] instance down: port free, memavail=96.7, gpu apps: 300531, 4774 MiB;3977255, 6057 MiB;1459598, 5706 MiB;3291377, 2172 MiB;
+2026-12-09 12:29:20 [w3] GPU EXTRA (not in baseline; not ours to touch): 3291377, 2172 MiB | /usr/local/lib/ollama/llama-server --model /usr/share/ollama/.ollama/models/blobs/sha256-68c40b08b1242754a107b
+2026-12-09 12:29:20 [w3] === restoring production + guard (window elapsed 3312 s)
+2026-12-09 12:29:20 [restore] RESTORE begin: memavail=96.7 gpu=57 gpu apps: 300531, 4774 MiB;3977255, 6057 MiB;1459598, 5706 MiB;3291377, 2172 MiB;
+2026-12-09 12:29:54 [restore] boot script rc=0
+alias_map_ok
+backend=hibana-uncensored-ok
+direct_chat 台北
+soc=60 MemAvailable=30.1GiB
+CHECK_LIVE_HIBANA PASS
+2026-12-09 12:29:54 [boot] === boot done: hibana live, check_live_hibana PASS
+2026-12-09 12:29:56 [w3] restore verified (try 1) at elapsed 3348 s
+2026-12-09 12:29:56 [w3] TERM watcher 3216310
+2026-12-09 12:29:56 [w3] W3 end rc=0 failed=[] skipped=[] elapsed 3348 s at 2026-12-09 12:29:56

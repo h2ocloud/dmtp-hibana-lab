@@ -1,0 +1,100 @@
+{
+ "cfg": "M-n3",
+ "base": "http://127.0.0.1:39321",
+ "model": "qwen4-35b-a3b-uncensored-nvfp4",
+ "thinking": false,
+ "prompts_sha256": "ab08e8b4f877d46b1e7e7083075ad70d564746a3b78d48b0d7c91146e25c4913",
+ "cells": [
+  {
+   "conc": 1,
+   "passes": [
+    {
+     "pass_idx": 0,
+     "warmup": true,
+     "wall_s": 68.2331455659587,
+     "t_start": 1796789018.4787927,
+     "t_end": 1796789086.7119403,
+     "total_completion_tokens": 5509,
+     "agg_tps": 80.73788705336227,
+     "spec_delta": {
+      "rounds": 2432,
+      "proposed": 7296,
+      "accepted": 3077,
+      "emitted": 5495
+     },
+     "acceptance": 0.4217379385964912,
+     "tokens_per_round": 2.2594572368421053,
+     "errors": [],
+     "min_avail_gib": 28.801048278808594,
+     "max_temp": 65.0,
+     "min_sm_clock": 2398.0,
+     "per_user_tps_median": 78.429845192111,
+     "ttft_median_s": 0.081234315992333,
+     "ttft_long_s": {},
+     "prompt_tokens_long": {},
+     "needle_ok": {}
+    },
+    {
+     "pass_idx": 1,
+     "warmup": false,
+     "wall_s": 67.50541366497055,
+     "t_start": 1796789086.714129,
+     "t_end": 1796789154.2195435,
+     "total_completion_tokens": 5598,
+     "agg_tps": 82.9266824107305,
+     "spec_delta": {
+      "rounds": 2490,
+      "proposed": 7470,
+      "accepted": 3109,
+      "emitted": 5584
+     },
+     "acceptance": 0.41619812583668003,
+     "tokens_per_round": 2.242570281124498,
+     "errors": [],
+     "min_avail_gib": 31.22366714477539,
+     "max_temp": 67.0,
+     "min_sm_clock": 2398.0,
+     "per_user_tps_median": 79.31139823329481,
+     "ttft_median_s": 0.06903667736332864,
+     "ttft_long_s": {},
+     "prompt_tokens_long": {},
+     "needle_ok": {}
+    },
+    {
+     "pass_idx": 2,
+     "warmup": false,
+     "wall_s": 66.23942406196147,
+     "t_start": 1796789154.2219079,
+     "t_end": 1796789220.461333,
+     "total_completion_tokens": 5598,
+     "agg_tps": 84.51160436968075,
+     "spec_delta": {
+      "rounds": 2490,
+      "proposed": 7470,
+      "accepted": 3109,
+      "emitted": 5584
+     },
+     "acceptance": 0.41619812583668003,
+     "tokens_per_round": 2.242570281124498,
+     "errors": [],
+     "min_avail_gib": 31.216522216796875,
+     "max_temp": 68.0,
+     "min_sm_clock": 2398.0,
+     "per_user_tps_median": 80.73907850331659,
+     "ttft_median_s": 0.06358219950925559,
+     "ttft_long_s": {},
+     "prompt_tokens_long": {},
+     "needle_ok": {}
+    }
+   ],
+   "median_agg_tps": 83.71914339020563,
+   "median_per_user_tps": 80.02523836830571,
+   "median_acceptance": 0.41619812583668003,
+   "median_tokens_per_round": 2.242570281124498,
+   "agg_tps_all": [
+    82.9266824107305,
+    84.51160436968075
+   ]
+  }
+ ]
+}

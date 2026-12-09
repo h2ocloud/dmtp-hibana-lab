@@ -1,0 +1,100 @@
+{
+ "cfg": "M-n4",
+ "base": "http://127.0.0.1:39321",
+ "model": "qwen4-35b-a3b-uncensored-nvfp4",
+ "thinking": false,
+ "prompts_sha256": "ab08e8b4f877d46b1e7e7083075ad70d564746a3b78d48b0d7c91146e25c4913",
+ "cells": [
+  {
+   "conc": 4,
+   "passes": [
+    {
+     "pass_idx": 0,
+     "warmup": true,
+     "wall_s": 62.73937536892481,
+     "t_start": 1796789792.778706,
+     "t_end": 1796789855.518083,
+     "total_completion_tokens": 11720,
+     "agg_tps": 186.80453751863436,
+     "spec_delta": {
+      "rounds": 1310,
+      "proposed": 20300,
+      "accepted": 6635,
+      "emitted": 11692
+     },
+     "acceptance": 0.3268472906403941,
+     "tokens_per_round": 8.925190839694656,
+     "errors": [],
+     "min_avail_gib": 29.415184020996094,
+     "max_temp": 64.0,
+     "min_sm_clock": 2398.0,
+     "per_user_tps_median": 45.247213282030586,
+     "ttft_median_s": 0.10347630456089973,
+     "ttft_long_s": {},
+     "prompt_tokens_long": {},
+     "needle_ok": {}
+    },
+    {
+     "pass_idx": 1,
+     "warmup": false,
+     "wall_s": 63.120985958958045,
+     "t_start": 1796789855.521327,
+     "t_end": 1796789918.6423142,
+     "total_completion_tokens": 11768,
+     "agg_tps": 186.43561758765432,
+     "spec_delta": {
+      "rounds": 1318,
+      "proposed": 20448,
+      "accepted": 6644,
+      "emitted": 11740
+     },
+     "acceptance": 0.32492175273865415,
+     "tokens_per_round": 8.907435508345978,
+     "errors": [],
+     "min_avail_gib": 29.638797760009766,
+     "max_temp": 65.0,
+     "min_sm_clock": 2398.0,
+     "per_user_tps_median": 44.90931981938848,
+     "ttft_median_s": 0.10300667048431933,
+     "ttft_long_s": {},
+     "prompt_tokens_long": {},
+     "needle_ok": {}
+    },
+    {
+     "pass_idx": 2,
+     "warmup": false,
+     "wall_s": 65.24126131390221,
+     "t_start": 1796789918.6453748,
+     "t_end": 1796789983.8866374,
+     "total_completion_tokens": 11815,
+     "agg_tps": 181.09705057897693,
+     "spec_delta": {
+      "rounds": 1290,
+      "proposed": 20224,
+      "accepted": 6748,
+      "emitted": 11787
+     },
+     "acceptance": 0.3336629746835443,
+     "tokens_per_round": 9.137209302325582,
+     "errors": [],
+     "min_avail_gib": 27.01346206665039,
+     "max_temp": 65.0,
+     "min_sm_clock": 2398.0,
+     "per_user_tps_median": 44.723520598261366,
+     "ttft_median_s": 0.10509200359228998,
+     "ttft_long_s": {},
+     "prompt_tokens_long": {},
+     "needle_ok": {}
+    }
+   ],
+   "median_agg_tps": 183.76633408331563,
+   "median_per_user_tps": 44.81642020882492,
+   "median_acceptance": 0.3292923637110992,
+   "median_tokens_per_round": 9.02232240533578,
+   "agg_tps_all": [
+    186.43561758765432,
+    181.09705057897693
+   ]
+  }
+ ]
+}

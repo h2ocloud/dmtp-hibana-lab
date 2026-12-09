@@ -79,4 +79,9 @@ with tempfile.TemporaryDirectory() as tmp:
     json.dump({"warmup": True, "t_start": 1.0, "t_end": 2.0}, open(os.path.join(bd, "c1_pass0.json"), "w"))
     json.dump({"warmup": False, "t_start": 3.0, "t_end": 4.0}, open(os.path.join(bd, "c1_pass1.json"), "w"))
     assert trace_stats.bench_windows(bd, 1) == [(3.0, 4.0)] and trace_stats.bench_windows(bd, 4) == []
+    import gzip, shutil                                                                       # a gzip-compressed trace file reads the same
+    for f in [f for f in os.listdir(tmp) if f.endswith(".jsonl")]:
+        with open(os.path.join(tmp, f), "rb") as src, gzip.open(os.path.join(tmp, f + ".gz"), "wb") as dst: shutil.copyfileobj(src, dst)
+        os.remove(os.path.join(tmp, f))
+    assert trace_stats.analyse(tmp, 0, cats)["rounds"] == 8
     print("trace_stats self-test ok; traces written by", how)

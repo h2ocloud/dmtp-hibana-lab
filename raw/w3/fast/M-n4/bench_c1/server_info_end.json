@@ -1,0 +1,230 @@
+{
+ "engine": "hibana",
+ "target": "qwen4",
+ "model_path": "qwen4-35b-a3b-uncensored-nvfp4",
+ "revision": "7d83fac3c8f038eebf69d6373e332853fb5001a7",
+ "w3_target_identity": null,
+ "w3_warning": null,
+ "context_length": 262144,
+ "tp_size": 1,
+ "max_running_requests": 8,
+ "max_queued_requests": 16,
+ "chunked_prefill_size": 4096,
+ "prefill_budget": 4096,
+ "solo_prefill_chunk": 8192,
+ "kv_pages": 2547724,
+ "state_slots": 166,
+ "ledger_gib": {
+  "weights": 21.38,
+  "kv_pool": 25.82,
+  "state_pool": 9.98,
+  "workspaces": 0.52,
+  "proposer_and_verify": 6.26,
+  "cuda_graphs": 0.78
+ },
+ "memory_gib": {
+  "allocated": 64.74,
+  "reserved": 64.98,
+  "max_allocated": 64.8,
+  "max_reserved": 64.98,
+  "rss": 3.16
+ },
+ "after_plan_gib": {
+  "workspaces": 0.5,
+  "graphs": 0.5,
+  "first_use": 2.25,
+  "activations": 1.0
+ },
+ "speculative": {
+  "algorithm": "mtp",
+  "num_draft_tokens": 4,
+  "depths_by_batch": null,
+  "adaptive_step_cost": null,
+  "draft_precision": "bf16",
+  "draft": null,
+  "accept_default": {
+   "accept_top_k": 1,
+   "accept_margin": 0.0,
+   "accept_soft": 0.5,
+   "accept_soft_gate": null
+  }
+ },
+ "attention_backend": "flashinfer",
+ "gdn_backend": "cute",
+ "kv_cache_dtype": "float8_e4m3fn",
+ "mamba_ssm_dtype": "float32",
+ "traces": {
+  "dir": "/home/user/dmtp-hibana-test/results/w3/traces/M-n4",
+  "max_mib": 32768
+ },
+ "vision": true,
+ "config": {
+  "profile": "fast",
+  "target": "qwen4",
+  "model_alias": "",
+  "snapshot": "/home/user/hibana-qwen4-20261206/snap/qwen4-35b-a3b-uncensored-nvfp4",
+  "hf_cache": "/home/user/dmtp-hibana-test/hf",
+  "flashnext_cache": null,
+  "results": "/home/user/dmtp-hibana-test/results",
+  "max_context": 262144,
+  "max_batch": 8,
+  "max_queued": 0,
+  "reasoning_effort": "",
+  "cuda_arch": "12.1a",
+  "tp_allreduce": "rdma",
+  "w3_decode": false,
+  "w3_checkpoint": null,
+  "w3_warning": null,
+  "stable_numerics": false,
+  "gdn_prefill": "auto",
+  "ssm_state": "fp32",
+  "ssm_window": 16,
+  "ssm_compensators": null,
+  "flashnext_trunk": "fp8",
+  "trunk_keep_bf16": null,
+  "inkling_trunk": "bf16",
+  "flashnext_experts": "w3",
+  "bolt_experts": "b12x",
+  "vision": true,
+  "vision_max_pixels": 16777216,
+  "spec": "4",
+  "proposer": "mtp",
+  "spec_depths": "2:4,4:4,8:4",
+  "spec_step_cost": 0.0,
+  "spec_policy": "fixed",
+  "draft_dir": null,
+  "draft_pages": null,
+  "draft_budget": 0,
+  "draft_recent": 512,
+  "draft_queries": 8,
+  "draft_pick_layer": -1,
+  "draft_pool_gib": 0.0,
+  "draft_ssd_gib": 32.0,
+  "draft_pick_early": true,
+  "draft_pages_wait": false,
+  "host_floor_gib": 22.0,
+  "draft_vocab": 0,
+  "draft_head": "w2",
+  "draft_head_rescore": 16,
+  "device_accept": true,
+  "mtp_sample": true,
+  "accept_default": "1:0.0",
+  "accept_soft": 0.5,
+  "accept_soft_gate": "1:0.0",
+  "qsa_sparse_graphs": true,
+  "qsa_prefill_backend": "auto",
+  "ple_resident": "auto",
+  "ssd": false,
+  "ssd_gib": 200.0,
+  "ssd_dir": "/home/user/.local/share/hibana/ssd",
+  "ssd_block_tokens": 256,
+  "ssd_trace": false,
+  "ssd_writers": 4,
+  "ssd_staging_mib": 512,
+  "ssd_chunk_mib": 256,
+  "verify_attention": "auto",
+  "kv_format": "nvfp4",
+  "kv_pool_tokens": null,
+  "traces": "/home/user/dmtp-hibana-test/results/w3/traces/M-n4",
+  "traces_max_mib": 32768,
+  "trace_confidence": false,
+  "debug_sync": false,
+  "exit_on_failure": false,
+  "bench_verify_state": "snapshots",
+  "moe_keep": 4,
+  "moe_budget": 64,
+  "moe_budget_per_request": 12
+ },
+ "scheduler": {
+  "admitted": 42,
+  "finished": 42,
+  "cancelled": 0,
+  "retractions": 0,
+  "rejected": 0,
+  "prefill_chunks": 42,
+  "prefill_tokens": 1996,
+  "decode_steps": 7470,
+  "decode_tokens": 16920,
+  "steps": 7470,
+  "avg_step_ms": 30.602123288137257,
+  "queued": 0,
+  "prefilling": 0,
+  "running": 0,
+  "floor_holds": 0,
+  "cache": {
+   "hits": 14,
+   "misses": 40,
+   "evictions": 19,
+   "snapshot_evictions": 0,
+   "cached_tokens": 8931,
+   "flush_pending": false,
+   "locks": {
+    "total": 0
+   },
+   "snapshots": {
+    "spare": 21,
+    "not_spare": 7
+   },
+   "evicted": {
+    "flush": {
+     "not_spare": 7,
+     "spare": 12
+    }
+   },
+   "pruned": 0,
+   "full_reprefills": 0,
+   "branching_resumes": 0,
+   "evictable": {
+    "kv_tokens": 8931,
+    "kv_tokens_protected": 0,
+    "snapshots": 28,
+    "snapshots_protected": 0
+   },
+   "draft_resumes": {
+    "hits": 14,
+    "fallbacks": 0
+   }
+  },
+  "traces": {
+   "dir": "/home/user/dmtp-hibana-test/results/w3/traces/M-n4",
+   "records": 41,
+   "dropped": 0,
+   "bytes_written": 677735,
+   "files": 1,
+   "bytes": 677735,
+   "max_bytes": 34359738368
+  },
+  "ttft_p50": 0.06713380105793476,
+  "ttft_p95": 0.08240799908526242,
+  "ttft_window_count": 42,
+  "ttft_window_capacity": 2048
+ },
+ "spec_stats": {
+  "rounds": 7470,
+  "proposed": 29880,
+  "accepted": 9488,
+  "emitted": 16920,
+  "accept_rate": 0.3175368139223561,
+  "tokens_per_round": 2.2650602409638556,
+  "state_strategy": "reconstruct",
+  "verify_buffer_bytes": 79933440,
+  "verify_depth": 4,
+  "verify_depths": [
+   4
+  ],
+  "round_ms": 30.169462167297603,
+  "relaxed_accepts": 0
+ },
+ "messages_api": {
+  "server_tools_ignored": 0
+ },
+ "constrained": {
+  "json_schema": 0,
+  "json_object": 0,
+  "tool_call": 0
+ },
+ "refusal_guard": {
+  "refusal_reminders": 0,
+  "refusal_stops": 0
+ }
+}

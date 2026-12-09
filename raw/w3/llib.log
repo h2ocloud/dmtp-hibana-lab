@@ -1,0 +1,9 @@
+2026-12-09 11:34:08 [stop] STOP begin: guard pid=3110733 main pid=3109456 memavail=28.0 gpu=45
+2026-12-09 11:34:08 [stop] SIGNAL guard pid 3110733 cmdline[bash ~/hibana-qwen4-20261206/live/現役守衛腳本 ]: SIGTERM via stop_hguard at 2026-12-09 11:34:08
+2026-12-09 11:34:08 [stop] TERM hibana guard 3110733
+2026-12-09 11:34:18 [stop] guard 3110733 gone
+2026-12-09 11:34:18 [stop] STOP production unit via hlive_down (DryRun check, then systemctl --user stop): MainPID 3109456 at 2026-12-09 11:34:18
+2026-12-09 11:34:18 [stop] DryRun hlive_down: unit=現役 unit.service state=active pid=3109456 procs=1 cmd=/home/user/hibana-qwen4-20261206/src/.venv/bin/python -m hibana serve qwen4 --port 39301 --no-fetch --fast --max-batch
+2026-12-09 11:34:20 [stop] systemctl stop 現役 unit.service
+2026-12-09 11:34:20 [stop] hlive_down rc=0; unit=inactive; port 39301 listening=no; memavail=96.9
+2026-12-09 11:34:20 [stop] STOP done

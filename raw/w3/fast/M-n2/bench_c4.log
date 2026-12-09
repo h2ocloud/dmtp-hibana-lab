@@ -1,0 +1,3 @@
+M-n2 c4 pass0 (warm-up) {"agg_tps": 190.48445940423235, "per_user_tps_median": 47.253231174520394, "acceptance": 0.5758494031221304, "tokens_per_round": 8.36168691922802, "min_avail_gib": 29.68062973022461, "max_temp": 66.0}
+M-n2 c4 pass1 {"agg_tps": 191.97482011188583, "per_user_tps_median": 47.34045804228872, "acceptance": 0.583192010552101, "tokens_per_round": 8.387874360847334, "min_avail_gib": 29.692516326904297, "max_temp": 65.0}
+M-n2 c4 pass2 {"agg_tps": 189.0496039258331, "per_user_tps_median": 48.65456370796346, "acceptance": 0.5698344801934164, "tokens_per_round": 8.311866859623734, "min_avail_gib": 29.665008544921875, "max_temp": 65.0}

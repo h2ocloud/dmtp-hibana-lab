@@ -1,0 +1,3 @@
+M-auto c8 pass0 (warm-up) {"agg_tps": 233.53693967979842, "per_user_tps_median": 29.077762014257615, "acceptance": 0.16854360066960888, "tokens_per_round": 16.230344827586208, "min_avail_gib": 26.044307708740234, "max_temp": 67.0}
+M-auto c8 pass1 {"agg_tps": 233.7610290730662, "per_user_tps_median": 28.69228324415968, "acceptance": 0.1647214381976759, "tokens_per_round": 16.527220630372494, "min_avail_gib": 26.063812255859375, "max_temp": 67.0}
+M-auto c8 pass2 {"agg_tps": 236.43839262206333, "per_user_tps_median": 28.9919377998161, "acceptance": 0.1647214381976759, "tokens_per_round": 16.527220630372494, "min_avail_gib": 26.005496978759766, "max_temp": 68.0}

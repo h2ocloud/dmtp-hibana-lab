@@ -1,0 +1,3 @@
+M-n3 c8 pass0 (warm-up) {"agg_tps": 278.65310470392706, "per_user_tps_median": 35.86632268126604, "acceptance": 0.4175321706185904, "tokens_per_round": 16.00697350069735, "min_avail_gib": 31.210552215576172, "max_temp": 66.0}
+M-n3 c8 pass1 {"agg_tps": 281.69347286739793, "per_user_tps_median": 36.61516925849349, "acceptance": 0.427026677026677, "tokens_per_round": 16.150137741046834, "min_avail_gib": 31.973346710205078, "max_temp": 66.0}
+M-n3 c8 pass2 {"agg_tps": 280.4110281271471, "per_user_tps_median": 35.05383577777564, "acceptance": 0.41622001020929045, "tokens_per_round": 16.249307479224377, "min_avail_gib": 32.044151306152344, "max_temp": 66.0}

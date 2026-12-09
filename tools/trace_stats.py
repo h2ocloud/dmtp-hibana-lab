@@ -19,13 +19,13 @@ Per configuration it reports (all over rounds of requests that have speculation)
                         prefix, even after a miss. For DMTP, m_1.. measures the block drafter independent of T1 errors.
   accept-length histogram, relaxed accepts, tokens/round by prompt category when --l2 maps the prompts, requests by finish reason.
 Records of non-speculative requests (spec = null) are counted but have no rounds."""
-import argparse, collections, glob, json, os, statistics, sys
+import argparse, collections, glob, gzip, json, os, statistics, sys
 
 FILE_PREFIX, FILE_SUFFIX, VERSIONS = "traces-", ".jsonl", (1, 2, 3, 4)
 
 def iter_records(directory):
-    for path in sorted(glob.glob(os.path.join(directory, f"{FILE_PREFIX}*{FILE_SUFFIX}"))):
-        with open(path, "rb") as handle:
+    for path in sorted(glob.glob(os.path.join(directory, f"{FILE_PREFIX}*{FILE_SUFFIX}")) + glob.glob(os.path.join(directory, f"{FILE_PREFIX}*{FILE_SUFFIX}.gz"))):
+        with (gzip.open(path, "rb") if path.endswith(".gz") else open(path, "rb")) as handle:
             for raw in handle:
                 if not raw.endswith(b"\n"): break          # a trailing partial line is skipped, as hibana's reader does
                 try: doc = json.loads(raw)
