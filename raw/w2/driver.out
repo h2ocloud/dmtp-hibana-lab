@@ -1,0 +1,30 @@
+2026-12-09 10:16:58 [w2] === W2 begin
+2026-12-09 10:16:58 [w2] source: commit=b95c6c7039e97e9ba713df20311df33c8fdd2774 source_tree_sha256=09680c1f543dfda3def14985ba50e4a7b9052eb302ce48e9d029b0879bcd7f94 
+baseline ok {'active': 'active', 'main_pid': '3034887', 'guard_pid': '3035602', 'guard_is_live_guard': True, 'listen_39301': True, 'memavailable_gib': '27.2', 'gpu_temp_c': '47', 'baseline_prompt_identical_twice': True, 'spark_nano_backend_direct': {'status': 200, 'has_message': True}, 'triggered_files': [], 'current_cfg': '現役 unit'}
+2026-12-09 10:17:03 [boot] === boot-restore-script begin (dry=1; uptime 1422558s; MemAvailable=27.2GiB MemFree=5.8GiB SwapFree=9.4GiB; soc/gpu 46 43)
+2026-12-09 10:17:03 [boot] 已有線上服務（現役 unit active, port 39301 listening），不動
+2026-12-09 10:17:04 [stop] STOP begin: guard pid=3035602 main pid=3034887 memavail=27.2 gpu=43
+2026-12-09 10:17:04 [stop] SIGNAL guard pid 3035602 cmdline[bash ~/hibana-qwen4-20261206/live/現役守衛腳本 ]: SIGTERM via stop_hguard at 2026-12-09 10:17:04
+2026-12-09 10:17:04 [stop] TERM hibana guard 3035602
+2026-12-09 10:17:14 [stop] guard 3035602 gone
+2026-12-09 10:17:14 [stop] STOP production unit via hlive_down (DryRun check, then systemctl --user stop): MainPID 3034887 at 2026-12-09 10:17:14
+2026-12-09 10:17:14 [stop] DryRun hlive_down: unit=現役 unit.service state=active pid=3034887 procs=1 cmd=/home/user/hibana-qwen4-20261206/src/.venv/bin/python -m hibana serve qwen4 --port 39301 --no-fetch --fast --max-batch
+2026-12-09 10:17:16 [stop] systemctl stop 現役 unit.service
+2026-12-09 10:17:16 [stop] hlive_down rc=0; unit=inactive; port 39301 listening=no; memavail=95.5
+2026-12-09 10:17:16 [stop] STOP done
+2026-12-09 10:17:16 [w2] production stopped at 2026-12-09 10:17:16: memavail=95.5 gpu=43
+2026-12-09 10:17:16 [w2] A. GPU tests (W1 selection)
+2026-12-09 10:18:20 [w2] A done: 5 failed, 28 passed, 7 skipped, 1664 deselected, 1 warning, 50 errors in 61.95s (0:01:01)
+2026-12-09 10:18:20 [w2] A taps (qwen4):  (no line = passed)
+2026-12-09 10:18:20 [w2] B. near-tie exact attempt 1
+2026-12-09 10:19:22 [w2] near-tie exact: 48 points
+2026-12-09 10:19:22 [w2] B. near-tie fast attempt 1
+2026-12-09 10:20:20 [w2] near-tie fast: 48 points
+2026-12-09 10:20:20 [w2] GATE: suspect divergences (clear margin): stopping measurement, restoring (DECISIONS-P3 3)
+2026-12-09 10:20:23 [w2] === restoring production + guard (window elapsed 187 s)
+2026-12-09 10:20:24 [restore] RESTORE begin: memavail=97.6 gpu=56 gpu apps: 300531, 4774 MiB;3977255, 6057 MiB;1459598, 5706 MiB;3101180, 2152 MiB;
+2026-12-09 10:21:03 [restore] boot script rc=0
+restore verified {'active': 'active', 'main_pid_before': '3034887', 'main_pid': '3109456', 'guard_pid_before': '3035602', 'guard_pid': '3110733', 'guard_back': True, 'cmdline_same': True, 'models_same': True, 'baseline_prompt_same': True, 'memavailable_gib': '30.0', 'port_39321_listening': False}
+2026-12-09 10:21:04 [w2] restore verified (try 1)
+2026-12-09 10:21:04 [w2] TERM watcher 3105427
+2026-12-09 10:21:04 [w2] W2 end rc=6 failed=[] elapsed 228 s at 2026-12-09 10:21:04

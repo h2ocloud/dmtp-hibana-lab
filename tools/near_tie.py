@@ -15,7 +15,8 @@ def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--profile", required=True, choices=("exact", "fast"))
     ap.add_argument("src"); ap.add_argument("dst"); a = ap.parse_args()
     items = json.load(open(a.src))
-    os.environ.update(HIBANA_PROFILE=a.profile, HIBANA_SPEC="0", HIBANA_TARGET="qwen4", HIBANA_MAX_BATCH="8", HIBANA_VISION="1")
+    os.environ.update(HIBANA_PROFILE=a.profile, HIBANA_SPEC="0", HIBANA_TARGET="qwen4", HIBANA_MAX_BATCH="8", HIBANA_VISION="1",
+                      HIBANA_HOST_FLOOR_GIB="22")   # as the serve cells: without it the pool planner leaves only 6 GiB (W2: MemAvailable fell to 2.0 GiB)
     if a.profile == "exact": os.environ["HIBANA_STABLE_NUMERICS"] = "1"
     from hibana.cli import resolved_engine_env
     args = types.SimpleNamespace(target="qwen4", tp=1, verify_state=None, host=None, port=None, proposer=None, spec=None, draft_precision=None,

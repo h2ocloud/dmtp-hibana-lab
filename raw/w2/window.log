@@ -1,0 +1,61 @@
+2026-12-09 10:16:58 [w2] === W2 begin
+2026-12-09 10:16:58 [w2] source: commit=b95c6c7039e97e9ba713df20311df33c8fdd2774 source_tree_sha256=09680c1f543dfda3def14985ba50e4a7b9052eb302ce48e9d029b0879bcd7f94 
+2026-12-09 10:17:04 [stop] STOP begin: guard pid=3035602 main pid=3034887 memavail=27.2 gpu=43
+2026-12-09 10:17:04 [stop] SIGNAL guard pid 3035602 cmdline[bash ~/hibana-qwen4-20261206/live/現役守衛腳本 ]: SIGTERM via stop_hguard at 2026-12-09 10:17:04
+2026-12-09 10:17:04 [stop] TERM hibana guard 3035602
+2026-12-09 10:17:14 [stop] guard 3035602 gone
+2026-12-09 10:17:14 [stop] STOP production unit via hlive_down (DryRun check, then systemctl --user stop): MainPID 3034887 at 2026-12-09 10:17:14
+2026-12-09 10:17:14 [stop] DryRun hlive_down: unit=現役 unit.service state=active pid=3034887 procs=1 cmd=/home/user/hibana-qwen4-20261206/src/.venv/bin/python -m hibana serve qwen4 --port 39301 --no-fetch --fast --max-batch
+2026-12-09 10:17:16 [stop] systemctl stop 現役 unit.service
+2026-12-09 10:17:16 [stop] hlive_down rc=0; unit=inactive; port 39301 listening=no; memavail=95.5
+2026-12-09 10:17:16 [stop] STOP done
+2026-12-09 10:17:16 [w2] production stopped at 2026-12-09 10:17:16: memavail=95.5 gpu=43
+2026-12-09 10:17:16 [w2] A. GPU tests (W1 selection)
+2026-12-09 10:18:20 [w2] A done: 5 failed, 28 passed, 7 skipped, 1664 deselected, 1 warning, 50 errors in 61.95s (0:01:01)
+2026-12-09 10:18:20 [w2] A taps (qwen4):  (no line = passed)
+2026-12-09 10:18:20 [w2] cool ok gpu=49 (<70)
+2026-12-09 10:18:20 [w2] B. near-tie exact attempt 1
+2026-12-09 10:19:22 [w2] near-tie exact: 48 points
+2026-12-09 10:19:22 [w2] cool ok gpu=55 (<70)
+2026-12-09 10:19:22 [w2] B. near-tie fast attempt 1
+2026-12-09 10:20:20 [w2] near-tie fast: 48 points
+| profile | cfg | divergence points | near-tie | suspect | near-tie ratio | token index 1: points | index 1 near-tie | index 0 divergences |
+|---|---|---|---|---|---|---|---|---|
+| exact | C0 | 16 | 13 | 3 | 0.81 | 4 | 2 | 0 |
+| exact | C1 | 16 | 14 | 2 | 0.88 | 4 | 4 | 0 |
+| exact | D1 | 16 | 14 | 2 | 0.88 | 4 | 2 | 0 |
+| fast | C0 | 16 | 13 | 3 | 0.81 | 3 | 2 | 0 |
+| fast | C1 | 16 | 12 | 4 | 0.75 | 2 | 1 | 0 |
+| fast | D1 | 16 | 13 | 3 | 0.81 | 0 | 0 | 0 |
+SUSPECT exact C0 zh01 index 10 gap12 1.562 rank_cfg 3 rank_ref 2 [[96970, -0.4852, '阿'], [112303, -2.0477, '想像'], [96347, -2.7977, '您']]
+SUSPECT exact C0 zh03 index 1 gap12 1.750 rank_cfg 3 rank_ref 2 [[110412, -0.2863, '針對'], [98048, -2.0363, '將'], [96792, -2.7238, '為']]
+SUSPECT exact C0 zh04 index 1 gap12 1.688 rank_cfg 4 rank_ref 3 [[98144, -0.931, '核心'], [101860, -2.6185, '台北'], [141456, -2.806, '結論']]
+SUSPECT exact C1 zh01 index 10 gap12 1.562 rank_cfg 3 rank_ref 2 [[96970, -0.4852, '阿'], [112303, -2.0477, '想像'], [96347, -2.7977, '您']]
+SUSPECT exact C1 code03 index 12 gap12 1.125 rank_cfg 3 rank_ref 2 [[436, -0.4406, ' L'], [5829, -1.5656, ' Node'], [43072, -2.5656, ' LR']]
+SUSPECT exact D1 zh03 index 1 gap12 1.750 rank_cfg 3 rank_ref 2 [[110412, -0.2863, '針對'], [98048, -2.0363, '將'], [96792, -2.7238, '為']]
+SUSPECT exact D1 zh04 index 1 gap12 1.688 rank_cfg 5 rank_ref 3 [[98144, -0.931, '核心'], [101860, -2.6185, '台北'], [141456, -2.806, '結論']]
+SUSPECT fast C0 zh01 index 1 gap12 0.750 rank_cfg 3 rank_ref 2 [[98492, -1.036, '從'], [96218, -1.786, '先'], [96307, -1.911, '推']]
+SUSPECT fast C0 zh06 index 3 gap12 2.312 rank_cfg 3 rank_ref 1 [[3709, -0.3053, '，'], [100903, -2.6178, '十七'], [96569, -2.8053, '半']]
+SUSPECT fast C0 long08k index 7 gap12 0.625 rank_cfg 3 rank_ref 1 [[653, -0.5969, ' #'], [271, -1.2219, '\n\n'], [104061, -1.9719, '內容']]
+SUSPECT fast C1 zh01 index 1 gap12 0.750 rank_cfg 3 rank_ref 2 [[98492, -1.036, '從'], [96218, -1.786, '先'], [96307, -1.911, '推']]
+SUSPECT fast C1 zh02 index 3 gap12 0.500 rank_cfg 8 rank_ref 1 [[141614, -0.7282, '草稿'], [4960, -1.2282, '：'], [3709, -3.3532, '，']]
+SUSPECT fast C1 zh04 index 3 gap12 2.250 rank_cfg 3 rank_ref 1 [[101914, -0.2112, '精心'], [128376, -2.4612, '量身定制'], [138737, -2.7112, '定制的']]
+SUSPECT fast C1 zh06 index 3 gap12 2.312 rank_cfg 3 rank_ref 1 [[3709, -0.3053, '，'], [100903, -2.6178, '十七'], [96569, -2.8053, '半']]
+SUSPECT fast D1 zh03 index 10 gap12 0.875 rank_cfg 3 rank_ref 1 [[13, -0.6162, '.'], [12512, -1.4912, '「'], [43053, -1.4912, ' 「']]
+SUSPECT fast D1 zh06 index 3 gap12 2.312 rank_cfg 3 rank_ref 1 [[3709, -0.3053, '，'], [100903, -2.6178, '十七'], [96569, -2.8053, '半']]
+SUSPECT fast D1 zh08 index 26 gap12 0.750 rank_cfg 3 rank_ref 1 [[114094, -0.8798, '各自的'], [96282, -1.6298, '每'], [96041, -2.5048, '其']]
+suspects: 17
+2026-12-09 10:20:20 [w2] GATE: suspect divergences (clear margin): stopping measurement, restoring (DECISIONS-P3 3)
+2026-12-09 10:20:23 [w2] instance down: port free, memavail=97.6, gpu apps: 300531, 4774 MiB;3977255, 6057 MiB;1459598, 5706 MiB;3101180, 2152 MiB;
+2026-12-09 10:20:23 [w2] === restoring production + guard (window elapsed 187 s)
+2026-12-09 10:20:24 [restore] RESTORE begin: memavail=97.6 gpu=56 gpu apps: 300531, 4774 MiB;3977255, 6057 MiB;1459598, 5706 MiB;3101180, 2152 MiB;
+2026-12-09 10:21:03 [restore] boot script rc=0
+alias_map_ok
+backend=hibana-uncensored-ok
+direct_chat 台北
+soc=59 MemAvailable=30.1GiB
+CHECK_LIVE_HIBANA PASS
+2026-12-09 10:21:03 [boot] === boot done: hibana live, check_live_hibana PASS
+2026-12-09 10:21:04 [w2] restore verified (try 1)
+2026-12-09 10:21:04 [w2] TERM watcher 3105427
+2026-12-09 10:21:04 [w2] W2 end rc=6 failed=[] elapsed 228 s at 2026-12-09 10:21:04

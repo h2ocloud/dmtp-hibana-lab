@@ -1,0 +1,60 @@
+loading RadixArk/Qwen4-35B-A3B-NVFP4@7d83fac3 (qwen4)
+  loaded 8/40 layers (3s, 5.2 GiB)
+  loaded 16/40 layers (6s, 8.9 GiB)
+  loaded 24/40 layers (8s, 12.6 GiB)
+  loaded 32/40 layers (11s, 16.4 GiB)
+  loaded 40/40 layers (13s, 20.1 GiB)
+  vision: Qwen ViT and merger (0.83 GiB), images up to 16,777,216 pixels
+  weights loaded in 14s, 21.4 GiB allocated (fp8 trunk, 2.93 GB per decode token)
+  counted after the pools: workspaces 0.50, graphs 0.50, first use 2.25, activations 1.00 GiB; floor 6 GiB
+  pools: 4008931 KV pages (40.62 GiB), 256 state slots (15.35 GiB, fp32 recurrent state)
+  warmup 5.3s
+C0 zh01 1 suspect gap12=0.750 gap_xy=0.125 rank_cfg=3
+C0 zh02 3 near-tie gap12=0.500 gap_xy=0.500 rank_cfg=2
+C0 zh03 11 near-tie gap12=0.875 gap_xy=0.875 rank_cfg=2
+C0 zh04 3 near-tie gap12=2.250 gap_xy=2.250 rank_cfg=2
+C0 zh05 8 near-tie gap12=0.875 gap_xy=0.875 rank_cfg=1
+C0 zh06 3 suspect gap12=2.312 gap_xy=2.500 rank_cfg=3
+C0 zh07 5 near-tie gap12=0.250 gap_xy=0.250 rank_cfg=1
+C0 zh08 1 near-tie gap12=0.500 gap_xy=0.500 rank_cfg=2
+C0 code01 15 near-tie gap12=0.625 gap_xy=0.625 rank_cfg=2
+C0 code02 1 near-tie gap12=0.125 gap_xy=0.125 rank_cfg=1
+C0 code03 10 near-tie gap12=0.875 gap_xy=0.875 rank_cfg=1
+C0 code04 3 near-tie gap12=0.125 gap_xy=1.625 rank_cfg=2
+C0 code05 6 near-tie gap12=1.625 gap_xy=1.625 rank_cfg=1
+C0 code06 18 near-tie gap12=0.125 gap_xy=0.125 rank_cfg=2
+C0 long08k 7 suspect gap12=0.625 gap_xy=1.375 rank_cfg=3
+C0 long32k 6 near-tie gap12=1.250 gap_xy=1.250 rank_cfg=2
+C1 zh01 1 suspect gap12=0.750 gap_xy=0.125 rank_cfg=3
+C1 zh02 3 suspect gap12=0.500 gap_xy=3.438 rank_cfg=8
+C1 zh03 1 near-tie gap12=0.375 gap_xy=0.375 rank_cfg=2
+C1 zh04 3 suspect gap12=2.250 gap_xy=2.500 rank_cfg=3
+C1 zh05 8 near-tie gap12=0.875 gap_xy=0.875 rank_cfg=1
+C1 zh06 3 suspect gap12=2.312 gap_xy=2.500 rank_cfg=3
+C1 zh07 19 near-tie gap12=1.000 gap_xy=1.000 rank_cfg=2
+C1 zh08 21 near-tie gap12=2.125 gap_xy=2.125 rank_cfg=2
+C1 code01 3 near-tie gap12=2.500 gap_xy=2.500 rank_cfg=2
+C1 code02 6 near-tie gap12=1.125 gap_xy=1.125 rank_cfg=2
+C1 code03 10 near-tie gap12=0.875 gap_xy=0.875 rank_cfg=1
+C1 code04 3 near-tie gap12=0.125 gap_xy=1.750 rank_cfg=1
+C1 code05 6 near-tie gap12=1.625 gap_xy=1.625 rank_cfg=1
+C1 code06 5 near-tie gap12=0.250 gap_xy=0.375 rank_cfg=3
+C1 long08k 52 near-tie gap12=0.250 gap_xy=0.250 rank_cfg=1
+C1 long32k 9 near-tie gap12=1.625 gap_xy=1.625 rank_cfg=2
+D1 zh01 4 near-tie gap12=1.000 gap_xy=2.562 rank_cfg=1
+D1 zh02 16 near-tie gap12=0.000 gap_xy=0.000 rank_cfg=2
+D1 zh03 10 suspect gap12=0.875 gap_xy=0.875 rank_cfg=3
+D1 zh04 6 near-tie gap12=0.125 gap_xy=0.125 rank_cfg=2
+D1 zh05 21 near-tie gap12=1.250 gap_xy=1.250 rank_cfg=2
+D1 zh06 3 suspect gap12=2.312 gap_xy=2.500 rank_cfg=3
+D1 zh07 5 near-tie gap12=0.250 gap_xy=0.250 rank_cfg=1
+D1 zh08 26 suspect gap12=0.750 gap_xy=1.625 rank_cfg=3
+D1 code01 11 near-tie gap12=0.625 gap_xy=0.625 rank_cfg=1
+D1 code02 40 near-tie gap12=1.125 gap_xy=1.125 rank_cfg=1
+D1 code03 10 near-tie gap12=0.875 gap_xy=0.875 rank_cfg=1
+D1 code04 3 near-tie gap12=0.125 gap_xy=1.750 rank_cfg=1
+D1 code05 6 near-tie gap12=1.625 gap_xy=1.625 rank_cfg=1
+D1 code06 5 near-tie gap12=0.250 gap_xy=0.375 rank_cfg=3
+D1 long08k 10 near-tie gap12=1.500 gap_xy=1.500 rank_cfg=2
+D1 long32k 15 near-tie gap12=0.500 gap_xy=0.500 rank_cfg=2
+SUMMARY fast {'C0': {'suspect': 3, 'index<=1': 3, 'index1_suspect': 1, 'near-tie': 13, 'index>1': 13, 'index1_near-tie': 2}, 'C1': {'suspect': 4, 'index<=1': 2, 'index1_suspect': 1, 'index>1': 14, 'near-tie': 12, 'index1_near-tie': 1}, 'D1': {'near-tie': 13, 'index>1': 16, 'suspect': 3}}

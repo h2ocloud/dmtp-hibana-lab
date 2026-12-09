@@ -9,7 +9,8 @@ English: plan, logs, notes, tools and raw results for implementing and measuring
 P2（實作）完成、正確性窗口 W1 已跑：`HIBANA_PROPOSER=dmtp`（含每個 batch 區間一張的 CUDA graph 版）在 fork 上，Mac CPU
 單元測試、真 FlashInfer／真 CUDA graph 的 GPU 測試通過，在真目標上能啟動並生成；L2 一致性（`notes/w1.md`）：DMTP、DFlash2、
 MTP 對「不開推測」都是 0/16 逐字相同（這個引擎的已知數值性質），DMTP 的分歧位置分佈與另兩者相近；**teacher-forced 近平手
-檢查尚未完成**（排在量測窗口 W2 的第一步）。**還沒有正式的速度／接受率量測**（P3）；報告（`REPORT.md`）在量測完成後才會出現，
+檢查已在 W2 第一步做了**（`notes/w2.md`）：D1 的近平手比例不低於 C0／C1，但有「分歧但 margin 大」的點（C0／C1 也有，常在同一位置），
+依規則閘門停下、W2 在 4 分鐘後還原，**等決定怎麼處理這個閘門**。**還沒有正式的速度／接受率量測**（P3）；報告（`REPORT.md`）在量測完成後才會出現，
 沒有正式數字之前，這裡不宣稱任何加速。已知成本：DMTP 草稿器常駐記憶體 9.5–10 GiB（DFlash2 約 2.3、MTP 約 5.7）。
 
 ## 內容
@@ -17,6 +18,7 @@ MTP 對「不開推測」都是 0/16 逐字相同（這個引擎的已知數值�
 | 路徑 | 內容 |
 |---|---|
 | `notes/w1.md` | W1 窗口：停／起紀錄、GPU 單元測試、L2 一致性、沒做成的項目 |
+| `notes/w2.md` | W2 窗口（被閘門攔下）：停／起紀錄、GPU 測試重跑、近平手檢查結果與解讀、需要決定的事 |
 | `PLAN.md` | 規劃（可行性、架構、正確性三層定義、記憶體預算、窗口程序、量測矩陣）。公開版已去識別 |
 | `PROGRESS.md`, `MODEL_LOG.md` | 進度與每階段使用的模型（含時間，Asia/Taipei） |
 | `notes/` | 我們的實測與對照筆記（例如 `mtp-vintage.md`：服務中的 MTP 頭是哪一版） |

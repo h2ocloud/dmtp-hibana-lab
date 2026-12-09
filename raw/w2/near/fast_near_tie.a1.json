@@ -1,0 +1,2018 @@
+[
+ {
+  "profile": "fast",
+  "cfg": "C0",
+  "id": "zh01",
+  "index": 1,
+  "cfg_token": 96307,
+  "ref_token": 96218,
+  "rank_cfg": 3,
+  "rank_ref": 2,
+  "gap_top12": 0.75,
+  "gap_cfg_ref": 0.125,
+  "top5": [
+   [
+    98492,
+    -1.036,
+    "從"
+   ],
+   [
+    96218,
+    -1.786,
+    "先"
+   ],
+   [
+    96307,
+    -1.911,
+    "推"
+   ],
+   [
+    12512,
+    -2.911,
+    "「"
+   ],
+   [
+    95826,
+    -3.0985,
+    "用"
+   ]
+  ],
+  "cfg_text": "推",
+  "ref_text": "先",
+  "verdict": "suspect"
+ },
+ {
+  "profile": "fast",
+  "cfg": "C0",
+  "id": "zh02",
+  "index": 3,
+  "cfg_token": 4960,
+  "ref_token": 141614,
+  "rank_cfg": 2,
+  "rank_ref": 1,
+  "gap_top12": 0.5000000596046448,
+  "gap_cfg_ref": 0.5000000596046448,
+  "top5": [
+   [
+    141614,
+    -0.7282,
+    "草稿"
+   ],
+   [
+    4960,
+    -1.2282,
+    "："
+   ],
+   [
+    3709,
+    -3.3532,
+    "，"
+   ],
+   [
+    104061,
+    -3.4782,
+    "內容"
+   ],
+   [
+    96677,
+    -3.7282,
+    "初"
+   ]
+  ],
+  "cfg_text": "：",
+  "ref_text": "草稿",
+  "verdict": "near-tie"
+ },
+ {
+  "profile": "fast",
+  "cfg": "C0",
+  "id": "zh03",
+  "index": 11,
+  "cfg_token": 43053,
+  "ref_token": 12512,
+  "rank_cfg": 2,
+  "rank_ref": 1,
+  "gap_top12": 0.875,
+  "gap_cfg_ref": 0.875,
+  "top5": [
+   [
+    12512,
+    -0.3495,
+    "「"
+   ],
+   [
+    43053,
+    -1.2245,
+    " 「"
+   ],
+   [
+    220,
+    -8.037,
+    " "
+   ],
+   [
+    184929,
+    -9.3495,
+    " **「"
+   ],
+   [
+    34610,
+    -9.7245,
+    "、「"
+   ]
+  ],
+  "cfg_text": " 「",
+  "ref_text": "「",
+  "verdict": "near-tie"
+ },
+ {
+  "profile": "fast",
+  "cfg": "C0",
+  "id": "zh04",
+  "index": 3,
+  "cfg_token": 128376,
+  "ref_token": 101914,
+  "rank_cfg": 2,
+  "rank_ref": 1,
+  "gap_top12": 2.25,
+  "gap_cfg_ref": 2.25,
+  "top5": [
+   [
+    101914,
+    -0.2112,
+    "精心"
+   ],
+   [
+    128376,
+    -2.4612,
+    "量身定制"
+   ],
+   [
+    138737,
+    -2.7112,
+    "定制的"
+   ],
+   [
+    109248,
+    -4.9612,
+    "设计的"
+   ],
+   [
+    128024,
+    -5.0237,
+    "规划的"
+   ]
+  ],
+  "cfg_text": "量身定制",
+  "ref_text": "精心",
+  "verdict": "near-tie"
+ },
+ {
+  "profile": "fast",
+  "cfg": "C0",
+  "id": "zh05",
+  "index": 8,
+  "cfg_token": 98129,
+  "ref_token": 102909,
+  "rank_cfg": 1,
+  "rank_ref": 2,
+  "gap_top12": 0.875,
+  "gap_cfg_ref": 0.875,
+  "top5": [
+   [
+    98129,
+    -0.5793,
+    "通知"
+   ],
+   [
+    102909,
+    -1.4543,
+    "暨"
+   ],
+   [
+    96128,
+    -1.9543,
+    "及"
+   ],
+   [
+    112293,
+    -4.2668,
+    "測試"
+   ],
+   [
+    106464,
+    -5.5793,
+    "事項"
+   ]
+  ],
+  "cfg_text": "通知",
+  "ref_text": "暨",
+  "verdict": "near-tie"
+ },
+ {
+  "profile": "fast",
+  "cfg": "C0",
+  "id": "zh06",
+  "index": 3,
+  "cfg_token": 96569,
+  "ref_token": 3709,
+  "rank_cfg": 3,
+  "rank_ref": 1,
+  "gap_top12": 2.3125,
+  "gap_cfg_ref": 2.5,
+  "top5": [
+   [
+    3709,
+    -0.3053,
+    "，"
+   ],
+   [
+    100903,
+    -2.6178,
+    "十七"
+   ],
+   [
+    96569,
+    -2.8053,
+    "半"
+   ],
+   [
+    96301,
+    -2.9303,
+    "四"
+   ],
+   [
+    100784,
+    -4.4303,
+    "十四"
+   ]
+  ],
+  "cfg_text": "半",
+  "ref_text": "，",
+  "verdict": "suspect"
+ },
+ {
+  "profile": "fast",
+  "cfg": "C0",
+  "id": "zh07",
+  "index": 5,
+  "cfg_token": 12512,
+  "ref_token": 95761,
+  "rank_cfg": 1,
+  "rank_ref": 2,
+  "gap_top12": 0.25,
+  "gap_cfg_ref": 0.25,
+  "top5": [
+   [
+    12512,
+    -1.2932,
+    "「"
+   ],
+   [
+    95761,
+    -1.5432,
+    "是"
+   ],
+   [
+    97773,
+    -1.7932,
+    "瓶"
+   ],
+   [
+    97860,
+    -1.8557,
+    "單"
+   ],
+   [
+    16401,
+    -3.6682,
+    " decode"
+   ]
+  ],
+  "cfg_text": "「",
+  "ref_text": "是",
+  "verdict": "near-tie"
+ },
+ {
+  "profile": "fast",
+  "cfg": "C0",
+  "id": "zh08",
+  "index": 1,
+  "cfg_token": 112627,
+  "ref_token": 8435,
+  "rank_cfg": 2,
+  "rank_ref": 1,
+  "gap_top12": 0.5000000596046448,
+  "gap_cfg_ref": 0.5000000596046448,
+  "top5": [
+   [
+    8435,
+    -0.7113,
+    " IT"
+   ],
+   [
+    112627,
+    -1.2113,
+    "辦理"
+   ],
+   [
+    99461,
+    -2.4613,
+    "办理"
+   ],
+   [
+    103873,
+    -2.7113,
+    "企業"
+   ],
+   [
+    922,
+    -3.0863,
+    "IT"
+   ]
+  ],
+  "cfg_text": "辦理",
+  "ref_text": " IT",
+  "verdict": "near-tie"
+ },
+ {
+  "profile": "fast",
+  "cfg": "C0",
+  "id": "code01",
+  "index": 15,
+  "cfg_token": 18078,
+  "ref_token": 92085,
+  "rank_cfg": 2,
+  "rank_ref": 1,
+  "gap_top12": 0.625,
+  "gap_cfg_ref": 0.625,
+  "top5": [
+   [
+    92085,
+    -0.4298,
+    "[float"
+   ],
+   [
+    18078,
+    -1.0548,
+    "[int"
+   ],
+   [
+    58,
+    -6.9298,
+    "["
+   ],
+   [
+    8010,
+    -10.6798,
+    "(float"
+   ],
+   [
+    50246,
+    -10.8048,
+    "[List"
+   ]
+  ],
+  "cfg_text": "[int",
+  "ref_text": "[float",
+  "verdict": "near-tie"
+ },
+ {
+  "profile": "fast",
+  "cfg": "C0",
+  "id": "code02",
+  "index": 1,
+  "cfg_token": 7622,
+  "ref_token": 11033,
+  "rank_cfg": 1,
+  "rank_ref": 2,
+  "gap_top12": 0.125,
+  "gap_cfg_ref": 0.125,
+  "top5": [
+   [
+    7622,
+    -0.846,
+    " SQL"
+   ],
+   [
+    11033,
+    -0.971,
+    " Query"
+   ],
+   [
+    561,
+    -2.346,
+    " The"
+   ],
+   [
+    12121,
+    -2.721,
+    " Solution"
+   ],
+   [
+    71100,
+    -4.846,
+    " PostgreSQL"
+   ]
+  ],
+  "cfg_text": " SQL",
+  "ref_text": " Query",
+  "verdict": "near-tie"
+ },
+ {
+  "profile": "fast",
+  "cfg": "C0",
+  "id": "code03",
+  "index": 10,
+  "cfg_token": 271,
+  "ref_token": 198,
+  "rank_cfg": 1,
+  "rank_ref": 2,
+  "gap_top12": 0.875,
+  "gap_cfg_ref": 0.875,
+  "top5": [
+   [
+    271,
+    -0.3492,
+    "\n\n"
+   ],
+   [
+    198,
+    -1.2242,
+    "\n"
+   ],
+   [
+    1358,
+    -8.0992,
+    "\n\n\n"
+   ],
+   [
+    434,
+    -8.6617,
+    " //"
+   ],
+   [
+    987,
+    -10.7867,
+    "\n\n\n\n"
+   ]
+  ],
+  "cfg_text": "\n\n",
+  "ref_text": "\n",
+  "verdict": "near-tie"
+ },
+ {
+  "profile": "fast",
+  "cfg": "C0",
+  "id": "code04",
+  "index": 3,
+  "cfg_token": 4434,
+  "ref_token": 26156,
+  "rank_cfg": 2,
+  "rank_ref": 3,
+  "gap_top12": 0.125,
+  "gap_cfg_ref": 1.625,
+  "top5": [
+   [
+    21094,
+    -0.7684,
+    " robust"
+   ],
+   [
+    4434,
+    -0.8934,
+    " complete"
+   ],
+   [
+    26156,
+    -2.5184,
+    " bash"
+   ],
+   [
+    5492,
+    -4.5184,
+    " production"
+   ],
+   [
+    6999,
+    -5.1434,
+    " fully"
+   ]
+  ],
+  "cfg_text": " complete",
+  "ref_text": " bash",
+  "verdict": "near-tie"
+ },
+ {
+  "profile": "fast",
+  "cfg": "C0",
+  "id": "code05",
+  "index": 6,
+  "cfg_token": 271,
+  "ref_token": 198,
+  "rank_cfg": 1,
+  "rank_ref": 2,
+  "gap_top12": 1.625,
+  "gap_cfg_ref": 1.625,
+  "top5": [
+   [
+    271,
+    -0.1913,
+    "\n\n"
+   ],
+   [
+    198,
+    -1.8163,
+    "\n"
+   ],
+   [
+    1892,
+    -4.6913,
+    " —"
+   ],
+   [
+    17497,
+    -7.3163,
+    " ------------------------------------------------"
+   ],
+   [
+    21910,
+    -7.4413,
+    " �"
+   ]
+  ],
+  "cfg_text": "\n\n",
+  "ref_text": "\n",
+  "verdict": "near-tie"
+ },
+ {
+  "profile": "fast",
+  "cfg": "C0",
+  "id": "code06",
+  "index": 18,
+  "cfg_token": 424,
+  "ref_token": 279,
+  "rank_cfg": 2,
+  "rank_ref": 1,
+  "gap_top12": 0.125,
+  "gap_cfg_ref": 0.125,
+  "top5": [
+   [
+    279,
+    -0.7715,
+    " the"
+   ],
+   [
+    424,
+    -0.8965,
+    " it"
+   ],
+   [
+    1510,
+    -2.3965,
+    " `"
+   ],
+   [
+    2972,
+    -3.2715,
+    " **"
+   ],
+   [
+    1396,
+    -8.7715,
+    " every"
+   ]
+  ],
+  "cfg_text": " it",
+  "ref_text": " the",
+  "verdict": "near-tie"
+ },
+ {
+  "profile": "fast",
+  "cfg": "C0",
+  "id": "long08k",
+  "index": 7,
+  "cfg_token": 104061,
+  "ref_token": 653,
+  "rank_cfg": 3,
+  "rank_ref": 1,
+  "gap_top12": 0.6249999403953552,
+  "gap_cfg_ref": 1.375,
+  "top5": [
+   [
+    653,
+    -0.5969,
+    " #"
+   ],
+   [
+    271,
+    -1.2219,
+    "\n\n"
+   ],
+   [
+    104061,
+    -1.9719,
+    "內容"
+   ],
+   [
+    96621,
+    -5.9719,
+    "内容"
+   ],
+   [
+    131665,
+    -6.2844,
+    "的內容"
+   ]
+  ],
+  "cfg_text": "內容",
+  "ref_text": " #",
+  "verdict": "suspect"
+ },
+ {
+  "profile": "fast",
+  "cfg": "C0",
+  "id": "long32k",
+  "index": 6,
+  "cfg_token": 104061,
+  "ref_token": 653,
+  "rank_cfg": 2,
+  "rank_ref": 1,
+  "gap_top12": 1.25,
+  "gap_cfg_ref": 1.25,
+  "top5": [
+   [
+    653,
+    -0.3125,
+    " #"
+   ],
+   [
+    104061,
+    -1.5625,
+    "內容"
+   ],
+   [
+    95726,
+    -4.875,
+    "的"
+   ],
+   [
+    108929,
+    -4.9375,
+    "資訊"
+   ],
+   [
+    96621,
+    -5.0625,
+    "内容"
+   ]
+  ],
+  "cfg_text": "內容",
+  "ref_text": " #",
+  "verdict": "near-tie"
+ },
+ {
+  "profile": "fast",
+  "cfg": "C1",
+  "id": "zh01",
+  "index": 1,
+  "cfg_token": 96307,
+  "ref_token": 96218,
+  "rank_cfg": 3,
+  "rank_ref": 2,
+  "gap_top12": 0.75,
+  "gap_cfg_ref": 0.125,
+  "top5": [
+   [
+    98492,
+    -1.036,
+    "從"
+   ],
+   [
+    96218,
+    -1.786,
+    "先"
+   ],
+   [
+    96307,
+    -1.911,
+    "推"
+   ],
+   [
+    12512,
+    -2.911,
+    "「"
+   ],
+   [
+    95826,
+    -3.0985,
+    "用"
+   ]
+  ],
+  "cfg_text": "推",
+  "ref_text": "先",
+  "verdict": "suspect"
+ },
+ {
+  "profile": "fast",
+  "cfg": "C1",
+  "id": "zh02",
+  "index": 3,
+  "cfg_token": 131665,
+  "ref_token": 141614,
+  "rank_cfg": 8,
+  "rank_ref": 1,
+  "gap_top12": 0.5000000596046448,
+  "gap_cfg_ref": 3.4375,
+  "top5": [
+   [
+    141614,
+    -0.7282,
+    "草稿"
+   ],
+   [
+    4960,
+    -1.2282,
+    "："
+   ],
+   [
+    3709,
+    -3.3532,
+    "，"
+   ],
+   [
+    104061,
+    -3.4782,
+    "內容"
+   ],
+   [
+    96677,
+    -3.7282,
+    "初"
+   ]
+  ],
+  "cfg_text": "的內容",
+  "ref_text": "草稿",
+  "verdict": "suspect"
+ },
+ {
+  "profile": "fast",
+  "cfg": "C1",
+  "id": "zh03",
+  "index": 1,
+  "cfg_token": 220,
+  "ref_token": 43053,
+  "rank_cfg": 2,
+  "rank_ref": 1,
+  "gap_top12": 0.375,
+  "gap_cfg_ref": 0.375,
+  "top5": [
+   [
+    43053,
+    -0.6068,
+    " 「"
+   ],
+   [
+    220,
+    -0.9818,
+    " "
+   ],
+   [
+    380,
+    -3.6068,
+    " M"
+   ],
+   [
+    12512,
+    -5.1068,
+    "「"
+   ],
+   [
+    271,
+    -6.2943,
+    "\n\n"
+   ]
+  ],
+  "cfg_text": " ",
+  "ref_text": " 「",
+  "verdict": "near-tie"
+ },
+ {
+  "profile": "fast",
+  "cfg": "C1",
+  "id": "zh04",
+  "index": 3,
+  "cfg_token": 138737,
+  "ref_token": 101914,
+  "rank_cfg": 3,
+  "rank_ref": 1,
+  "gap_top12": 2.25,
+  "gap_cfg_ref": 2.5,
+  "top5": [
+   [
+    101914,
+    -0.2112,
+    "精心"
+   ],
+   [
+    128376,
+    -2.4612,
+    "量身定制"
+   ],
+   [
+    138737,
+    -2.7112,
+    "定制的"
+   ],
+   [
+    109248,
+    -4.9612,
+    "设计的"
+   ],
+   [
+    128024,
+    -5.0237,
+    "规划的"
+   ]
+  ],
+  "cfg_text": "定制的",
+  "ref_text": "精心",
+  "verdict": "suspect"
+ },
+ {
+  "profile": "fast",
+  "cfg": "C1",
+  "id": "zh05",
+  "index": 8,
+  "cfg_token": 98129,
+  "ref_token": 102909,
+  "rank_cfg": 1,
+  "rank_ref": 2,
+  "gap_top12": 0.875,
+  "gap_cfg_ref": 0.875,
+  "top5": [
+   [
+    98129,
+    -0.5793,
+    "通知"
+   ],
+   [
+    102909,
+    -1.4543,
+    "暨"
+   ],
+   [
+    96128,
+    -1.9543,
+    "及"
+   ],
+   [
+    112293,
+    -4.2668,
+    "測試"
+   ],
+   [
+    106464,
+    -5.5793,
+    "事項"
+   ]
+  ],
+  "cfg_text": "通知",
+  "ref_text": "暨",
+  "verdict": "near-tie"
+ },
+ {
+  "profile": "fast",
+  "cfg": "C1",
+  "id": "zh06",
+  "index": 3,
+  "cfg_token": 96569,
+  "ref_token": 3709,
+  "rank_cfg": 3,
+  "rank_ref": 1,
+  "gap_top12": 2.3125,
+  "gap_cfg_ref": 2.5,
+  "top5": [
+   [
+    3709,
+    -0.3053,
+    "，"
+   ],
+   [
+    100903,
+    -2.6178,
+    "十七"
+   ],
+   [
+    96569,
+    -2.8053,
+    "半"
+   ],
+   [
+    96301,
+    -2.9303,
+    "四"
+   ],
+   [
+    100784,
+    -4.4303,
+    "十四"
+   ]
+  ],
+  "cfg_text": "半",
+  "ref_text": "，",
+  "verdict": "suspect"
+ },
+ {
+  "profile": "fast",
+  "cfg": "C1",
+  "id": "zh07",
+  "index": 19,
+  "cfg_token": 96092,
+  "ref_token": 103043,
+  "rank_cfg": 2,
+  "rank_ref": 1,
+  "gap_top12": 1.0,
+  "gap_cfg_ref": 1.0,
+  "top5": [
+   [
+    103043,
+    -0.3198,
+    "歸"
+   ],
+   [
+    96092,
+    -1.3198,
+    "解"
+   ],
+   [
+    104603,
+    -6.6948,
+    "解決"
+   ],
+   [
+    97107,
+    -7.1948,
+    "归"
+   ],
+   [
+    101776,
+    -7.8198,
+    "解答"
+   ]
+  ],
+  "cfg_text": "解",
+  "ref_text": "歸",
+  "verdict": "near-tie"
+ },
+ {
+  "profile": "fast",
+  "cfg": "C1",
+  "id": "zh08",
+  "index": 21,
+  "cfg_token": 141817,
+  "ref_token": 102453,
+  "rank_cfg": 2,
+  "rank_ref": 1,
+  "gap_top12": 2.125,
+  "gap_cfg_ref": 2.125,
+  "top5": [
+   [
+    102453,
+    -0.1389,
+    "關鍵"
+   ],
+   [
+    141817,
+    -2.2639,
+    "文件或"
+   ],
+   [
+    97380,
+    -4.3889,
+    "文件"
+   ],
+   [
+    97707,
+    -5.3889,
+    "关键"
+   ],
+   [
+    106143,
+    -5.3889,
+    "常見"
+   ]
+  ],
+  "cfg_text": "文件或",
+  "ref_text": "關鍵",
+  "verdict": "near-tie"
+ },
+ {
+  "profile": "fast",
+  "cfg": "C1",
+  "id": "code01",
+  "index": 3,
+  "cfg_token": 12237,
+  "ref_token": 1445,
+  "rank_cfg": 2,
+  "rank_ref": 1,
+  "gap_top12": 2.5,
+  "gap_cfg_ref": 2.5,
+  "top5": [
+   [
+    1445,
+    -0.1741,
+    "from"
+   ],
+   [
+    12237,
+    -2.6741,
+    "\"\"\""
+   ],
+   [
+    464,
+    -2.9241,
+    "import"
+   ],
+   [
+    727,
+    -3.4241,
+    "def"
+   ],
+   [
+    2,
+    -5.5491,
+    "#"
+   ]
+  ],
+  "cfg_text": "\"\"\"",
+  "ref_text": "from",
+  "verdict": "near-tie"
+ },
+ {
+  "profile": "fast",
+  "cfg": "C1",
+  "id": "code02",
+  "index": 6,
+  "cfg_token": 43189,
+  "ref_token": 4703,
+  "rank_cfg": 2,
+  "rank_ref": 1,
+  "gap_top12": 1.125,
+  "gap_cfg_ref": 1.125,
+  "top5": [
+   [
+    4703,
+    -0.3013,
+    "SELECT"
+   ],
+   [
+    43189,
+    -1.4263,
+    "WITH"
+   ],
+   [
+    312,
+    -4.0513,
+    "--"
+   ],
+   [
+    1681,
+    -7.3638,
+    "select"
+   ],
+   [
+    21898,
+    -7.4888,
+    "CREATE"
+   ]
+  ],
+  "cfg_text": "WITH",
+  "ref_text": "SELECT",
+  "verdict": "near-tie"
+ },
+ {
+  "profile": "fast",
+  "cfg": "C1",
+  "id": "code03",
+  "index": 10,
+  "cfg_token": 271,
+  "ref_token": 198,
+  "rank_cfg": 1,
+  "rank_ref": 2,
+  "gap_top12": 0.875,
+  "gap_cfg_ref": 0.875,
+  "top5": [
+   [
+    271,
+    -0.3492,
+    "\n\n"
+   ],
+   [
+    198,
+    -1.2242,
+    "\n"
+   ],
+   [
+    1358,
+    -8.0992,
+    "\n\n\n"
+   ],
+   [
+    434,
+    -8.6617,
+    " //"
+   ],
+   [
+    987,
+    -10.7867,
+    "\n\n\n\n"
+   ]
+  ],
+  "cfg_text": "\n\n",
+  "ref_text": "\n",
+  "verdict": "near-tie"
+ },
+ {
+  "profile": "fast",
+  "cfg": "C1",
+  "id": "code04",
+  "index": 3,
+  "cfg_token": 21094,
+  "ref_token": 26156,
+  "rank_cfg": 1,
+  "rank_ref": 3,
+  "gap_top12": 0.125,
+  "gap_cfg_ref": 1.75,
+  "top5": [
+   [
+    21094,
+    -0.7684,
+    " robust"
+   ],
+   [
+    4434,
+    -0.8934,
+    " complete"
+   ],
+   [
+    26156,
+    -2.5184,
+    " bash"
+   ],
+   [
+    5492,
+    -4.5184,
+    " production"
+   ],
+   [
+    6999,
+    -5.1434,
+    " fully"
+   ]
+  ],
+  "cfg_text": " robust",
+  "ref_text": " bash",
+  "verdict": "near-tie"
+ },
+ {
+  "profile": "fast",
+  "cfg": "C1",
+  "id": "code05",
+  "index": 6,
+  "cfg_token": 271,
+  "ref_token": 198,
+  "rank_cfg": 1,
+  "rank_ref": 2,
+  "gap_top12": 1.625,
+  "gap_cfg_ref": 1.625,
+  "top5": [
+   [
+    271,
+    -0.1913,
+    "\n\n"
+   ],
+   [
+    198,
+    -1.8163,
+    "\n"
+   ],
+   [
+    1892,
+    -4.6913,
+    " —"
+   ],
+   [
+    17497,
+    -7.3163,
+    " ------------------------------------------------"
+   ],
+   [
+    21910,
+    -7.4413,
+    " �"
+   ]
+  ],
+  "cfg_text": "\n\n",
+  "ref_text": "\n",
+  "verdict": "near-tie"
+ },
+ {
+  "profile": "fast",
+  "cfg": "C1",
+  "id": "code06",
+  "index": 5,
+  "cfg_token": 709,
+  "ref_token": 6136,
+  "rank_cfg": 3,
+  "rank_ref": 1,
+  "gap_top12": 0.25,
+  "gap_cfg_ref": 0.375,
+  "top5": [
+   [
+    6136,
+    -1.1685,
+    " loop"
+   ],
+   [
+    1510,
+    -1.4185,
+    " `"
+   ],
+   [
+    709,
+    -1.5435,
+    " function"
+   ],
+   [
+    9584,
+    -2.1685,
+    " bug"
+   ],
+   [
+    4125,
+    -2.5435,
+    " issue"
+   ]
+  ],
+  "cfg_text": " function",
+  "ref_text": " loop",
+  "verdict": "near-tie"
+ },
+ {
+  "profile": "fast",
+  "cfg": "C1",
+  "id": "long08k",
+  "index": 52,
+  "cfg_token": 198,
+  "ref_token": 271,
+  "rank_cfg": 1,
+  "rank_ref": 2,
+  "gap_top12": 0.25,
+  "gap_cfg_ref": 0.25,
+  "top5": [
+   [
+    198,
+    -0.576,
+    "\n"
+   ],
+   [
+    271,
+    -0.826,
+    "\n\n"
+   ],
+   [
+    24178,
+    -12.1385,
+    "；"
+   ],
+   [
+    8283,
+    -12.1385,
+    "——"
+   ],
+   [
+    5205,
+    -12.7635,
+    "、"
+   ]
+  ],
+  "cfg_text": "\n",
+  "ref_text": "\n\n",
+  "verdict": "near-tie"
+ },
+ {
+  "profile": "fast",
+  "cfg": "C1",
+  "id": "long32k",
+  "index": 9,
+  "cfg_token": 332,
+  "ref_token": 220,
+  "rank_cfg": 2,
+  "rank_ref": 1,
+  "gap_top12": 1.625,
+  "gap_cfg_ref": 1.625,
+  "top5": [
+   [
+    220,
+    -0.1957,
+    " "
+   ],
+   [
+    332,
+    -1.8207,
+    "**"
+   ],
+   [
+    9616,
+    -4.8207,
+    "（"
+   ],
+   [
+    245342,
+    -5.8832,
+    "：**"
+   ],
+   [
+    4960,
+    -7.3832,
+    "："
+   ]
+  ],
+  "cfg_text": "**",
+  "ref_text": " ",
+  "verdict": "near-tie"
+ },
+ {
+  "profile": "fast",
+  "cfg": "D1",
+  "id": "zh01",
+  "index": 4,
+  "cfg_token": 96571,
+  "ref_token": 96347,
+  "rank_cfg": 1,
+  "rank_ref": 5,
+  "gap_top12": 1.0,
+  "gap_cfg_ref": 2.5625,
+  "top5": [
+   [
+    96571,
+    -0.7512,
+    "生活"
+   ],
+   [
+    98264,
+    -1.7512,
+    "我們"
+   ],
+   [
+    101961,
+    -2.8762,
+    "大家都"
+   ],
+   [
+    114711,
+    -3.2512,
+    "畫面"
+   ],
+   [
+    96347,
+    -3.3137,
+    "您"
+   ]
+  ],
+  "cfg_text": "生活",
+  "ref_text": "您",
+  "verdict": "near-tie"
+ },
+ {
+  "profile": "fast",
+  "cfg": "D1",
+  "id": "zh02",
+  "index": 16,
+  "cfg_token": 98129,
+  "ref_token": 110133,
+  "rank_cfg": 2,
+  "rank_ref": 1,
+  "gap_top12": 0.0,
+  "gap_cfg_ref": 0.0,
+  "top5": [
+   [
+    110133,
+    -0.9103,
+    "說明"
+   ],
+   [
+    98129,
+    -0.9103,
+    "通知"
+   ],
+   [
+    96461,
+    -2.7853,
+    "致"
+   ],
+   [
+    99935,
+    -4.1603,
+    "事件"
+   ],
+   [
+    102017,
+    -4.2853,
+    "告知"
+   ]
+  ],
+  "cfg_text": "通知",
+  "ref_text": "說明",
+  "verdict": "near-tie"
+ },
+ {
+  "profile": "fast",
+  "cfg": "D1",
+  "id": "zh03",
+  "index": 10,
+  "cfg_token": 43053,
+  "ref_token": 13,
+  "rank_cfg": 3,
+  "rank_ref": 1,
+  "gap_top12": 0.8749999403953552,
+  "gap_cfg_ref": 0.8749999403953552,
+  "top5": [
+   [
+    13,
+    -0.6162,
+    "."
+   ],
+   [
+    12512,
+    -1.4912,
+    "「"
+   ],
+   [
+    43053,
+    -1.4912,
+    " 「"
+   ],
+   [
+    220,
+    -4.9287,
+    " "
+   ],
+   [
+    63024,
+    -7.4287,
+    "。「"
+   ]
+  ],
+  "cfg_text": " 「",
+  "ref_text": ".",
+  "verdict": "suspect"
+ },
+ {
+  "profile": "fast",
+  "cfg": "D1",
+  "id": "zh04",
+  "index": 6,
+  "cfg_token": 101860,
+  "ref_token": 332,
+  "rank_cfg": 2,
+  "rank_ref": 1,
+  "gap_top12": 0.12500005960464478,
+  "gap_cfg_ref": 0.12500005960464478,
+  "top5": [
+   [
+    332,
+    -0.9633,
+    "**"
+   ],
+   [
+    101860,
+    -1.0883,
+    "台北"
+   ],
+   [
+    113578,
+    -1.9633,
+    "台北市"
+   ],
+   [
+    2972,
+    -2.5883,
+    " **"
+   ],
+   [
+    12512,
+    -3.0883,
+    "「"
+   ]
+  ],
+  "cfg_text": "台北",
+  "ref_text": "**",
+  "verdict": "near-tie"
+ },
+ {
+  "profile": "fast",
+  "cfg": "D1",
+  "id": "zh05",
+  "index": 21,
+  "cfg_token": 153089,
+  "ref_token": 55,
+  "rank_cfg": 2,
+  "rank_ref": 1,
+  "gap_top12": 1.25,
+  "gap_cfg_ref": 1.25,
+  "top5": [
+   [
+    55,
+    -0.4911,
+    "X"
+   ],
+   [
+    153089,
+    -1.7411,
+    "○"
+   ],
+   [
+    58,
+    -2.5536,
+    "["
+   ],
+   [
+    99270,
+    -4.2411,
+    "請"
+   ],
+   [
+    14,
+    -4.4911,
+    "/"
+   ]
+  ],
+  "cfg_text": "○",
+  "ref_text": "X",
+  "verdict": "near-tie"
+ },
+ {
+  "profile": "fast",
+  "cfg": "D1",
+  "id": "zh06",
+  "index": 3,
+  "cfg_token": 96569,
+  "ref_token": 3709,
+  "rank_cfg": 3,
+  "rank_ref": 1,
+  "gap_top12": 2.3125,
+  "gap_cfg_ref": 2.5,
+  "top5": [
+   [
+    3709,
+    -0.3053,
+    "，"
+   ],
+   [
+    100903,
+    -2.6178,
+    "十七"
+   ],
+   [
+    96569,
+    -2.8053,
+    "半"
+   ],
+   [
+    96301,
+    -2.9303,
+    "四"
+   ],
+   [
+    100784,
+    -4.4303,
+    "十四"
+   ]
+  ],
+  "cfg_text": "半",
+  "ref_text": "，",
+  "verdict": "suspect"
+ },
+ {
+  "profile": "fast",
+  "cfg": "D1",
+  "id": "zh07",
+  "index": 5,
+  "cfg_token": 12512,
+  "ref_token": 95761,
+  "rank_cfg": 1,
+  "rank_ref": 2,
+  "gap_top12": 0.25,
+  "gap_cfg_ref": 0.25,
+  "top5": [
+   [
+    12512,
+    -1.2932,
+    "「"
+   ],
+   [
+    95761,
+    -1.5432,
+    "是"
+   ],
+   [
+    97773,
+    -1.7932,
+    "瓶"
+   ],
+   [
+    97860,
+    -1.8557,
+    "單"
+   ],
+   [
+    16401,
+    -3.6682,
+    " decode"
+   ]
+  ],
+  "cfg_text": "「",
+  "ref_text": "是",
+  "verdict": "near-tie"
+ },
+ {
+  "profile": "fast",
+  "cfg": "D1",
+  "id": "zh08",
+  "index": 26,
+  "cfg_token": 96041,
+  "ref_token": 114094,
+  "rank_cfg": 3,
+  "rank_ref": 1,
+  "gap_top12": 0.7499999403953552,
+  "gap_cfg_ref": 1.625,
+  "top5": [
+   [
+    114094,
+    -0.8798,
+    "各自的"
+   ],
+   [
+    96282,
+    -1.6298,
+    "每"
+   ],
+   [
+    96041,
+    -2.5048,
+    "其"
+   ],
+   [
+    98443,
+    -2.8798,
+    "每一"
+   ],
+   [
+    119783,
+    -3.0048,
+    "各項"
+   ]
+  ],
+  "cfg_text": "其",
+  "ref_text": "各自的",
+  "verdict": "suspect"
+ },
+ {
+  "profile": "fast",
+  "cfg": "D1",
+  "id": "code01",
+  "index": 11,
+  "cfg_token": 1358,
+  "ref_token": 271,
+  "rank_cfg": 1,
+  "rank_ref": 2,
+  "gap_top12": 0.625,
+  "gap_cfg_ref": 0.625,
+  "top5": [
+   [
+    1358,
+    -0.4338,
+    "\n\n\n"
+   ],
+   [
+    271,
+    -1.0588,
+    "\n\n"
+   ],
+   [
+    198,
+    -5.4338,
+    "\n"
+   ],
+   [
+    11,
+    -7.4338,
+    ","
+   ],
+   [
+    430,
+    -10.2463,
+    " as"
+   ]
+  ],
+  "cfg_text": "\n\n\n",
+  "ref_text": "\n\n",
+  "verdict": "near-tie"
+ },
+ {
+  "profile": "fast",
+  "cfg": "D1",
+  "id": "code02",
+  "index": 40,
+  "cfg_token": 3202,
+  "ref_token": 1906,
+  "rank_cfg": 1,
+  "rank_ref": 2,
+  "gap_top12": 1.125,
+  "gap_cfg_ref": 1.125,
+  "top5": [
+   [
+    3202,
+    -0.2812,
+    " amount"
+   ],
+   [
+    1906,
+    -1.4062,
+    " order"
+   ],
+   [
+    2702,
+    -10.1562,
+    " total"
+   ],
+   [
+    59106,
+    -12.5312,
+    " amt"
+   ],
+   [
+    328,
+    -12.9687,
+    " \""
+   ]
+  ],
+  "cfg_text": " amount",
+  "ref_text": " order",
+  "verdict": "near-tie"
+ },
+ {
+  "profile": "fast",
+  "cfg": "D1",
+  "id": "code03",
+  "index": 10,
+  "cfg_token": 271,
+  "ref_token": 198,
+  "rank_cfg": 1,
+  "rank_ref": 2,
+  "gap_top12": 0.875,
+  "gap_cfg_ref": 0.875,
+  "top5": [
+   [
+    271,
+    -0.3492,
+    "\n\n"
+   ],
+   [
+    198,
+    -1.2242,
+    "\n"
+   ],
+   [
+    1358,
+    -8.0992,
+    "\n\n\n"
+   ],
+   [
+    434,
+    -8.6617,
+    " //"
+   ],
+   [
+    987,
+    -10.7867,
+    "\n\n\n\n"
+   ]
+  ],
+  "cfg_text": "\n\n",
+  "ref_text": "\n",
+  "verdict": "near-tie"
+ },
+ {
+  "profile": "fast",
+  "cfg": "D1",
+  "id": "code04",
+  "index": 3,
+  "cfg_token": 21094,
+  "ref_token": 26156,
+  "rank_cfg": 1,
+  "rank_ref": 3,
+  "gap_top12": 0.125,
+  "gap_cfg_ref": 1.75,
+  "top5": [
+   [
+    21094,
+    -0.7684,
+    " robust"
+   ],
+   [
+    4434,
+    -0.8934,
+    " complete"
+   ],
+   [
+    26156,
+    -2.5184,
+    " bash"
+   ],
+   [
+    5492,
+    -4.5184,
+    " production"
+   ],
+   [
+    6999,
+    -5.1434,
+    " fully"
+   ]
+  ],
+  "cfg_text": " robust",
+  "ref_text": " bash",
+  "verdict": "near-tie"
+ },
+ {
+  "profile": "fast",
+  "cfg": "D1",
+  "id": "code05",
+  "index": 6,
+  "cfg_token": 271,
+  "ref_token": 198,
+  "rank_cfg": 1,
+  "rank_ref": 2,
+  "gap_top12": 1.625,
+  "gap_cfg_ref": 1.625,
+  "top5": [
+   [
+    271,
+    -0.1913,
+    "\n\n"
+   ],
+   [
+    198,
+    -1.8163,
+    "\n"
+   ],
+   [
+    1892,
+    -4.6913,
+    " —"
+   ],
+   [
+    17497,
+    -7.3163,
+    " ------------------------------------------------"
+   ],
+   [
+    21910,
+    -7.4413,
+    " �"
+   ]
+  ],
+  "cfg_text": "\n\n",
+  "ref_text": "\n",
+  "verdict": "near-tie"
+ },
+ {
+  "profile": "fast",
+  "cfg": "D1",
+  "id": "code06",
+  "index": 5,
+  "cfg_token": 709,
+  "ref_token": 6136,
+  "rank_cfg": 3,
+  "rank_ref": 1,
+  "gap_top12": 0.25,
+  "gap_cfg_ref": 0.375,
+  "top5": [
+   [
+    6136,
+    -1.1685,
+    " loop"
+   ],
+   [
+    1510,
+    -1.4185,
+    " `"
+   ],
+   [
+    709,
+    -1.5435,
+    " function"
+   ],
+   [
+    9584,
+    -2.1685,
+    " bug"
+   ],
+   [
+    4125,
+    -2.5435,
+    " issue"
+   ]
+  ],
+  "cfg_text": " function",
+  "ref_text": " loop",
+  "verdict": "near-tie"
+ },
+ {
+  "profile": "fast",
+  "cfg": "D1",
+  "id": "long08k",
+  "index": 10,
+  "cfg_token": 220,
+  "ref_token": 271,
+  "rank_cfg": 2,
+  "rank_ref": 1,
+  "gap_top12": 1.5,
+  "gap_cfg_ref": 1.5,
+  "top5": [
+   [
+    271,
+    -0.2018,
+    "\n\n"
+   ],
+   [
+    220,
+    -1.7018,
+    " "
+   ],
+   [
+    9616,
+    -8.4518,
+    "（"
+   ],
+   [
+    198,
+    -9.3893,
+    "\n"
+   ],
+   [
+    1892,
+    -10.5768,
+    " —"
+   ]
+  ],
+  "cfg_text": " ",
+  "ref_text": "\n\n",
+  "verdict": "near-tie"
+ },
+ {
+  "profile": "fast",
+  "cfg": "D1",
+  "id": "long32k",
+  "index": 15,
+  "cfg_token": 220,
+  "ref_token": 2972,
+  "rank_cfg": 2,
+  "rank_ref": 1,
+  "gap_top12": 0.4999999701976776,
+  "gap_cfg_ref": 0.4999999701976776,
+  "top5": [
+   [
+    2972,
+    -0.4746,
+    " **"
+   ],
+   [
+    220,
+    -0.9746,
+    " "
+   ],
+   [
+    43053,
+    -8.0371,
+    " 「"
+   ],
+   [
+    256,
+    -9.8496,
+    "  "
+   ],
+   [
+    184929,
+    -9.9746,
+    " **「"
+   ]
+  ],
+  "cfg_text": " ",
+  "ref_text": " **",
+  "verdict": "near-tie"
+ }
+]

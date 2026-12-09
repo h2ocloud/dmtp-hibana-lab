@@ -1,0 +1,7 @@
+2026-12-09 10:20:24 [boot] === boot-restore-script begin (dry=0; uptime 1422759s; MemAvailable=97.6GiB MemFree=89.9GiB SwapFree=8.0GiB; soc/gpu 59 56)
+2026-12-09 10:20:24 [boot] 重開機前的線上設定 current.cfg=現役 unit → 走 hibana
+2026-12-09 10:20:24 [boot] cool ok soc=59 gpu=56 (<65)
+2026-12-09 10:20:24 [boot] hlive_up env=[HIBANA_PROPOSER=dflash2 HIBANA_VISION=1 HIBANA_HOST_FLOOR_GIB=22 HIBANA_MODEL_ALIAS=qwen4-35b-a3b-ud-q4_k_xl] args=[--fast --max-batch 8 --context-length 262144]
+2026-12-09 10:20:57 [boot] 現役 unit healthy in 33s; MemAvailable=30.2GiB MemFree=5.8GiB SwapFree=8.0GiB
+2026-12-09 10:20:59 [boot] hguard pid=3110733
+2026-12-09 10:21:03 [boot] === boot done: hibana live, check_live_hibana PASS

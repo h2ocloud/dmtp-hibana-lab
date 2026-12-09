@@ -1,0 +1,108 @@
+{
+ "time_taipei": "2026-12-09 10:16:58",
+ "unit": "現役 unit.service",
+ "active": "active",
+ "main_pid": "3034887",
+ "exec_start_ts": "Wed 2026-12-09 09:53:07 CST",
+ "cmdline": "/home/user/hibana-qwen4-20261206/src/.venv/bin/python -m hibana serve qwen4 --port 39301 --no-fetch --fast --max-batch 8 --context-length 262144",
+ "unit_env_keys": [
+  "HF_HOME",
+  "HF_HUB_DISABLE_IMPLICIT_TOKEN",
+  "HF_HUB_DISABLE_PROGRESS_BARS",
+  "HF_HUB_DISABLE_TELEMETRY",
+  "HIBANA_CONFIG_FILE",
+  "HIBANA_HF_CACHE",
+  "HIBANA_HOST",
+  "HIBANA_HOST_FLOOR_GIB",
+  "HIBANA_MODEL_ALIAS",
+  "HIBANA_PROPOSER",
+  "HIBANA_RESULTS",
+  "HIBANA_SNAPSHOT",
+  "HIBANA_SSD",
+  "HIBANA_VISION"
+ ],
+ "unit_env_hibana_values": {
+  "HIBANA_HF_CACHE": "/home/user/hibana-qwen4-20261206/hf",
+  "HIBANA_RESULTS": "/home/user/hibana-qwen4-20261206/results",
+  "HIBANA_SSD": "0",
+  "HIBANA_HOST": "127.0.0.1",
+  "HIBANA_PROPOSER": "dflash2",
+  "HIBANA_VISION": "1",
+  "HIBANA_HOST_FLOOR_GIB": "22",
+  "HIBANA_MODEL_ALIAS": "qwen4-35b-a3b-ud-q4_k_xl",
+  "HIBANA_SNAPSHOT": "/home/user/hibana-qwen4-20261206/snap/qwen4-35b-a3b-uncensored-nvfp4",
+  "HIBANA_CONFIG_FILE": "/home/user/hibana-qwen4-20261206/ctl/none.env"
+ },
+ "guard_pid": "3035602",
+ "guard_cmdline": "bash /home/user/hibana-qwen4-20261206/live/現役守衛腳本",
+ "guard_is_live_guard": true,
+ "listen_39301": true,
+ "v1_models": {
+  "object": "list",
+  "data": [
+   {
+    "id": "qwen4-35b-a3b-ud-q4_k_xl",
+    "object": "model",
+    "owned_by": "hibana",
+    "root": "qwen4-35b-a3b-uncensored-nvfp4",
+    "max_model_len": 262144
+   }
+  ]
+ },
+ "baseline_prompt_responses": [
+  "**推測解碼（Speculative Decoding）**是一種加速大型語言模型推理的技術：它先用一個較小的「草稿模型」快速生成多個候選詞元（token），再交由較大的「目標模型」一次驗證接受或拒絕，從而以少量平行計算換取接近目標模型品質",
+  "**推測解碼（Speculative Decoding）**是一種加速大型語言模型推理的技術：它先用一個較小的「草稿模型」快速生成多個候選詞元（token），再交由較大的「目標模型」一次驗證接受或拒絕，從而以少量平行計算換取接近目標模型品質"
+ ],
+ "baseline_prompt_identical_twice": true,
+ "baseline_prompt_sha256": "c902221f1e4083a1db0eed1f80d9e5753649e31a5eec7444cdb721d011a1cb60",
+ "server_info_speculative": {
+  "algorithm": "dflash2",
+  "num_draft_tokens": 9,
+  "depths_by_batch": {
+   "1": 9,
+   "2": 7,
+   "4": 7,
+   "8": 9
+  },
+  "adaptive_step_cost": null,
+  "draft_precision": "fp8",
+  "draft": "/home/user/hibana-qwen4-20261206/hf/hub/models--RadixArk--Qwen4-35B-A3B-Dflash2/snapshots/cb9d9b21871526620506c9a6fb4d3f5ffff1bdc7",
+  "accept_default": {
+   "accept_top_k": 1,
+   "accept_margin": 0.0,
+   "accept_soft": 0.5,
+   "accept_soft_gate": null
+  }
+ },
+ "memavailable_gib": "27.2",
+ "gpu_temp_c": "47",
+ "gpu_apps_pre_probe": [
+  "300531, 4774 MiB",
+  "3977255, 6057 MiB",
+  "1459598, 5706 MiB",
+  "3034887, 64683 MiB",
+  "3101180, 2152 MiB"
+ ],
+ "triggered_files": [],
+ "current_cfg": "現役 unit",
+ "gateway_liveliness": "\"I'm alive!\"",
+ "spark_nano_backend_direct": {
+  "status": 200,
+  "has_message": true
+ },
+ "gpu_apps": [
+  "300531, 4774 MiB",
+  "3977255, 6057 MiB",
+  "1459598, 5706 MiB",
+  "3034887, 64683 MiB",
+  "3101180, 2152 MiB"
+ ],
+ "gpu_app_cmdlines": {
+  "300531": "other service (not part of this work)",
+  "3977255": "other service (not part of this work)",
+  "1459598": "local model service runner (llama-server)",
+  "3034887": "production serve process",
+  "3101180": "local model service runner (llama-server)"
+ },
+ "boot_script_dry_run": "2026-12-09 10:17:03 [boot] === boot-restore-script begin (dry=1; uptime 1422558s; MemAvailable=27.2GiB MemFree=5.8GiB SwapFree=9.4GiB; soc/gpu 46 43)\n2026-12-09 10:17:03 [boot] 已有線上服務（現役 unit active, port 39301 listening），不動"
+}
