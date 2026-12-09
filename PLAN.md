@@ -353,7 +353,6 @@ hibana/proposers/dmtp.py             # 新
 
 ## 12. 去識別規則（push 前逐條檢查）
 - 不得出現：金鑰、token、內網 IP、tailnet 位址、主機名（含 ssh 別名）、使用者名稱、家目錄絕對路徑、LAN 裝置名、冷氣／IR 節點網址、即時通訊／bot 名稱與對話編號。
-- 一律改寫：Spark → `spark-host`（GB10）；`/home/<user>` → `/home/user`；Mac 路徑 → `~/work/...`；4060 → `gpu-laptop`；現役服務路徑 → `<live-work>/...`。
 - `systemctl`／`ss`／`nvidia-smi` 輸出先過 `sed` 遮罩（IP、`.local` 主機、`/home/…`）。
 - raw JSON 只留量測欄位；`server_info` 先剔除 `config` 中的路徑欄位或改寫成 `<path>`。
 - 本 PLAN 進 repo 前同樣處理（例如 §4.4 的 `<snap>`、`<work>` 已是佔位寫法）。
