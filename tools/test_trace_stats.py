@@ -65,4 +65,18 @@ with tempfile.TemporaryDirectory() as tmp:
     assert r["reasons"] == {"length": 2, "stop": 1}
     r2 = trace_stats.analyse(tmp, 1, None)                                                  # skip the first request (a warm-up)
     assert r2["requests"] == 2 and r2["rounds"] == 4 and close(r2["tokens_per_round"], 11 / 4)
+    # windows: only requests that finished inside a measured pass count (hand-stamped records, 10 s apart)
+    with tempfile.TemporaryDirectory() as wd:
+        with open(os.path.join(wd, "traces-20261209-000000-0001.jsonl"), "w") as f:
+            for i, fin in enumerate((100.0, 110.0, 120.0)):
+                f.write(json.dumps({"v": 4, "id": i, "reason": "length", "finish": fin, "prompt_ids": [i], "output_ids": [1],
+                                    "spec": {"k": 3, "rounds": rounds_for([i, 1])}}) + "\n")
+        assert trace_stats.analyse(wd, 0, None, windows=[(105.0, 115.0)])["requests"] == 1
+        assert trace_stats.analyse(wd, 0, None, windows=[(95.0, 101.0), (119.0, 125.0)])["requests"] == 2
+        assert trace_stats.analyse(wd, 0, None, windows=[(0.0, 1.0)])["requests"] == 0
+        assert trace_stats.analyse(wd, 0, None)["requests"] == 3
+    bd = os.path.join(tmp, "bench"); os.makedirs(bd)
+    json.dump({"warmup": True, "t_start": 1.0, "t_end": 2.0}, open(os.path.join(bd, "c1_pass0.json"), "w"))
+    json.dump({"warmup": False, "t_start": 3.0, "t_end": 4.0}, open(os.path.join(bd, "c1_pass1.json"), "w"))
+    assert trace_stats.bench_windows(bd, 1) == [(3.0, 4.0)] and trace_stats.bench_windows(bd, 4) == []
     print("trace_stats self-test ok; traces written by", how)

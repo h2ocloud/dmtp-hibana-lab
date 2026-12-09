@@ -32,8 +32,18 @@ def iter_records(directory):
                 except ValueError: continue
                 if isinstance(doc, dict) and doc.get("v") in VERSIONS: yield doc
 
-def analyse(directory, skip_first=0, categories=None):
+def bench_windows(bench_dir, conc):
+    """(t_start, t_end) of the measured passes (not the warm-up) that bench.py wrote for one concurrency (needs its t_start/t_end)."""
+    out = []
+    for path in sorted(glob.glob(os.path.join(bench_dir, f"c{conc}_pass*.json"))):
+        d = json.load(open(path))
+        if not d.get("warmup") and d.get("t_start") is not None: out.append((d["t_start"], d["t_end"]))
+    return out
+
+def analyse(directory, skip_first=0, categories=None, windows=None):
+    """windows: [(t0, t1), ...] epoch seconds; only requests that finished inside one of them are used (the passes of one concurrency)."""
     docs = list(iter_records(directory))[skip_first:]
+    if windows is not None: docs = [d for d in docs if any(t0 <= d.get("finish", -1) <= t1 + 0.5 for t0, t1 in windows)]
     rounds = []; per_cat = collections.defaultdict(lambda: [0, 0]); reasons = collections.Counter()
     for d in docs:
         reasons[d.get("reason")] += 1

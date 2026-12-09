@@ -98,6 +98,7 @@ def main():
     ap.add_argument("--cats", default="zh,code,long", help="comma list; use zh,code for a quick run")
     ap.add_argument("--thinking", action="store_true"); ap.add_argument("--abort-temp", type=float, default=82.0)
     ap.add_argument("--min-avail-gib", type=float, default=8.0)
+    ap.add_argument("--warmups", type=int, default=1, help="leading passes flagged as warm-up and left out of the summary (0 for an extra measured pass on a warm server)")
     a = ap.parse_args()
     if ":39301" in a.base: sys.exit("refusing to benchmark the production port 39301 from this script")
     os.makedirs(a.out, exist_ok=True)
@@ -117,7 +118,7 @@ def main():
             wall = time.perf_counter() - w0; t1 = time.time(); s1, _ = spec_stats(a.base)
             toks = sum(r.get("completion_tokens") or 0 for r in results if "error" not in r)
             d = {k: (s1.get(k) or 0) - (s0.get(k) or 0) for k in ("rounds", "proposed", "accepted", "emitted") if k in s1 and "_error" not in s1}
-            rec = dict(pass_idx=ps, warmup=(ps == 0), wall_s=wall, total_completion_tokens=toks, agg_tps=toks / wall if wall else None,
+            rec = dict(pass_idx=ps, warmup=(ps < a.warmups), wall_s=wall, t_start=t0, t_end=t1, total_completion_tokens=toks, agg_tps=toks / wall if wall else None,
                        spec_delta=d, acceptance=(d["accepted"] / d["proposed"]) if d.get("proposed") else None,
                        tokens_per_round=(d["emitted"] / d["rounds"]) if d.get("rounds") else None,
                        errors=[r for r in results if "error" in r], **mon.window(t0, t1))
@@ -127,7 +128,7 @@ def main():
             rec["ttft_long_s"] = {r["id"]: r.get("ttft_s") for r in results if r.get("cat") == "long"}
             rec["prompt_tokens_long"] = {r["id"]: r.get("prompt_tokens") for r in results if r.get("cat") == "long"}
             rec["needle_ok"] = {r["id"]: r.get("needle_found") for r in results if r.get("cat") == "long"}
-            cell["passes"].append(rec); print(a.cfg, f"c{conc} pass{ps}" + (" (warm-up)" if ps == 0 else ""), json.dumps({k: rec[k] for k in ("agg_tps", "per_user_tps_median", "acceptance", "tokens_per_round", "min_avail_gib", "max_temp")}), flush=True)
+            cell["passes"].append(rec); print(a.cfg, f"c{conc} pass{ps}" + (" (warm-up)" if ps < a.warmups else ""), json.dumps({k: rec[k] for k in ("agg_tps", "per_user_tps_median", "acceptance", "tokens_per_round", "min_avail_gib", "max_temp")}), flush=True)
             if mon.abort or rec["errors"]:
                 summary["abort"] = mon.abort or f"{len(rec['errors'])} request errors"; summary["cells"].append(cell)
                 json.dump(summary, open(f"{a.out}/summary.json", "w"), indent=1); print("ABORT:", summary["abort"]); mon.stop_ev.set(); sys.exit(3)
