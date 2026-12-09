@@ -273,7 +273,7 @@ hibana/proposers/dmtp.py             # 新
 ### 8.3 停機窗口程序（W1、W2 共用；附錄條件逐條對應）
 **窗口前（不停機）**
 1. 唯讀記錄：`systemctl --user show <現役 unit> -p MainPID`、`/proc/<PID>/cmdline`、unit 的 `HIBANA_*` 鍵、`/v1/models`、固定基線 prompt（T0、思考關、max_tokens 64）→ `w*/baseline-chat.json`、MemAvailable、溫度、守衛 PID（`live/guard.pid`）、`TRIGGERED` 檔不存在。全部寫 `PROGRESS.md`（附錄 7）。
-2. 閘道 備援（附錄 2）：**不碰金鑰、不改設定**。優先直接對 spark-nano 後端送 `/health` 或 `/v1/models`（後端埠從既有文件唯讀查）；若只能經 閘道 且需要金鑰 → 不做，改 notify-done question。
+2. 閘道 備援（附錄 2）：**不碰金鑰、不改設定**。優先直接對 fallback-model 後端送 `/health` 或 `/v1/models`（後端埠從既有文件唯讀查）；若只能經 閘道 且需要金鑰 → 不做，改 notify-done question。
 3. 既有開機還原腳本的 DryRun 模式：確認還原路徑會走 hibana（`current.cfg` 不是 strata-live、沒有 TRIGGERED）。
 4. 溫度 ≤ 65°C、非尖峰時段。
 

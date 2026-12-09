@@ -27,6 +27,9 @@ def main():
     ap.add_argument("--prompts", default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "prompts.jsonl"))
     ap.add_argument("--cats", default="zh,code,long"); ap.add_argument("--reps", type=int, default=2)
     ap.add_argument("--max-tokens", type=int, default=256)
+    ap.add_argument("--conc", type=int, default=1, help="requests in flight together (groups of up to this many, never two long prompts in a group; "
+                    "the cache is flushed before each group)")
+    ap.add_argument("--out-name", default="l2.json", help="file name inside --out (never overwritten: an existing file stops the run)")
     a = ap.parse_args()
     if ":39301" in a.base: sys.exit("refusing to talk to the production port 39301")
     os.makedirs(a.out, exist_ok=True)
@@ -35,20 +38,31 @@ def main():
     model = get(a.base + "/v1/models")["data"][0]["id"]
     info0 = get(a.base + "/get_server_info")
     runs = []
+    out_path = os.path.join(a.out, a.out_name)
+    if os.path.exists(out_path): sys.exit(f"{out_path} exists: raw results are never overwritten")
+    groups, cur = [], []
+    for p in prompts:   # groups of up to --conc, no two long prompts together (they share a prefix that the cache would reuse)
+        if len(cur) >= a.conc or (p["cat"] == "long" and any(q["cat"] == "long" for q in cur)): groups.append(cur); cur = []
+        cur.append(p)
+    if cur: groups.append(cur)
+    def one(rep, p):
+        t0 = time.perf_counter()
+        r = post(a.base + "/v1/completions", dict(model=model, prompt=render(p["prompt"]), max_tokens=a.max_tokens, temperature=0,
+                                                  accept_top_k=1, return_token_ids=True))
+        c = r["choices"][0]
+        return dict(rep=rep, id=p["id"], cat=p["cat"], conc=a.conc, prompt_token_ids=c["prompt_token_ids"], token_ids=c["token_ids"],
+                    finish_reason=c.get("finish_reason"), text=c.get("text"), usage=r.get("usage"), seconds=time.perf_counter() - t0,
+                    out_sha256=hashlib.sha256(json.dumps(c["token_ids"]).encode()).hexdigest())
+    from concurrent.futures import ThreadPoolExecutor
     for rep in range(a.reps):
-        for p in prompts:
-            flush(a.base)   # every request starts cold: a cached prefix takes another prefill path (docs/operations.md#numerical-limits)
-            t0 = time.perf_counter()
-            r = post(a.base + "/v1/completions", dict(model=model, prompt=render(p["prompt"]), max_tokens=a.max_tokens, temperature=0,
-                                                      accept_top_k=1, return_token_ids=True))
-            c = r["choices"][0]
-            runs.append(dict(rep=rep, id=p["id"], cat=p["cat"], prompt_token_ids=c["prompt_token_ids"], token_ids=c["token_ids"],
-                             finish_reason=c.get("finish_reason"), text=c.get("text"), usage=r.get("usage"), seconds=time.perf_counter() - t0,
-                             out_sha256=hashlib.sha256(json.dumps(c["token_ids"]).encode()).hexdigest()))
-            print(a.cfg, rep, p["id"], len(c["token_ids"]), "tokens", f"{runs[-1]['seconds']:.1f}s", flush=True)
+        for g in groups:
+            flush(a.base)   # every group starts cold: a cached prefix takes another prefill path (docs/operations.md#numerical-limits)
+            with ThreadPoolExecutor(len(g)) as ex: res = list(ex.map(lambda p: one(rep, p), g))
+            for r in res: print(a.cfg, rep, r["id"], len(r["token_ids"]), "tokens", f"{r['seconds']:.1f}s", f"conc={a.conc}", flush=True)
+            runs += res
     info1 = get(a.base + "/get_server_info")
     json.dump(dict(cfg=a.cfg, base=a.base, model=model, max_tokens=a.max_tokens, prompts_sha256=hashlib.sha256(open(a.prompts, "rb").read()).hexdigest(),
-                   server_info_start=info0, server_info_end=info1, runs=runs), open(os.path.join(a.out, "l2.json"), "w"), ensure_ascii=False)
+                   server_info_start=info0, server_info_end=info1, runs=runs), open(out_path, "w"), ensure_ascii=False)
 
 if __name__ == "__main__":
     main()
