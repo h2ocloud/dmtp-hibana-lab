@@ -1,0 +1,62 @@
+Hibana qwen4 (one Spark) on http://127.0.0.1:39321, profile fast
+  GPU: NVIDIA GB10 (SM 12.1), driver 580.178.04; memory: 121 GiB total, 98 GiB available
+  speculation: mtp, 8 drafts, draft the model's own MTP head
+  acceptance: greedy off, sampled s=0.5
+  3-bit copies: off; device-resident acceptance: on
+  context 262144 tokens, up to 8 requests, verify depth by batch 2:7,4:6
+  traces: off; SSD tier: off
+loading qwen4: local checkpoint /home/user/hibana-qwen4-20261206/snap/qwen4-35b-a3b-uncensored-nvfp4 (HIBANA_SNAPSHOT)
+  loaded 8/40 layers (3s, 5.2 GiB)
+  loaded 16/40 layers (5s, 8.9 GiB)
+  loaded 24/40 layers (7s, 12.6 GiB)
+  loaded 32/40 layers (9s, 16.4 GiB)
+  loaded 40/40 layers (10s, 20.1 GiB)
+  vision: Qwen ViT and merger (0.83 GiB), images up to 16,777,216 pixels
+  weights loaded in 11s, 21.4 GiB allocated (fp8 trunk, 2.93 GB per decode token)
+  counted after the pools: workspaces 0.50, graphs 0.50, first use 2.25, activations 1.00 GiB; floor 22 GiB
+  pools: 2484662 KV pages (25.18 GiB), 161 state slots (9.65 GiB, fp32 recurrent state)
+  proposer: mtp, persistent 5.67 GiB, verify buffers 0.13 GiB, k=8
+  captured decode graph for batch 1
+  captured selecting decode graph for batch 1
+  captured decode graph for batch 2
+  captured selecting decode graph for batch 2
+  captured decode graph for batch 4
+  captured selecting decode graph for batch 4
+  captured decode graph for batch 8
+  captured selecting decode graph for batch 8
+  captured dense and selecting verify graph for batch 1
+  captured dense and selecting verify graph for batch 2
+  captured dense and selecting verify graph for batch 4
+  captured dense and selecting verify graph for batch 1
+  captured dense and selecting verify graph for batch 2
+  captured dense and selecting verify graph for batch 4
+  captured dense and selecting verify graph for batch 1
+  captured dense and selecting verify graph for batch 2
+  captured dense and selecting verify graph for batch 4
+  captured dense and selecting verify graph for batch 1
+  captured dense and selecting verify graph for batch 2
+  captured dense and selecting verify graph for batch 4
+  captured dense and selecting verify graph for batch 1
+  captured dense and selecting verify graph for batch 2
+  captured dense and selecting verify graph for batch 4
+  captured dense and selecting verify graph for batch 1
+  captured dense and selecting verify graph for batch 2
+  captured dense and selecting verify graph for batch 4
+  captured dense and selecting verify graph for batch 1
+  captured dense and selecting verify graph for batch 2
+  captured dense and selecting verify graph for batch 1
+  captured dense and selecting verify graph for batch 8
+  captured draft graph for batch 1
+  captured draft graph for batch 2
+  captured draft graph for batch 4
+  captured draft graph for batch 8
+  captured device accept graphs: 3 (+3 sampled)
+  captured device accept graphs: 3 (+3 sampled)
+  captured device accept graphs: 3 (+3 sampled)
+  captured device accept graphs: 3 (+3 sampled)
+  captured device accept graphs: 3 (+3 sampled)
+  captured device accept graphs: 3 (+3 sampled)
+  captured device accept graphs: 2 (+2 sampled)
+  captured device accept graphs: 2 (+2 sampled)
+  warmup done
+serving on http://127.0.0.1:39321

@@ -1,0 +1,26 @@
+Running as unit: dmtp-gputest.service; invocation ID: 6b8664bf4521424ea5c75c6cb6194160
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=1
+Service runtime: 50.208s
+CPU time consumed: 2min 49.947s
+Memory peak: 256.0K
+Memory swap peak: 0B
+Running as unit: hibana-dmtptest.service; invocation ID: 85437f3190fa4826bf79ff310469fd23
+Running as unit: hibana-dmtptest.service; invocation ID: a1a570da2fc64f35ba7c9378e989b36c
+Running as unit: hibana-dmtptest.service; invocation ID: 6aff62fc67b9430682480113bc93ef54
+Running as unit: hibana-dmtptest.service; invocation ID: 708ff45b10824433b078365885c6cdcb
+Running as unit: hibana-dmtptest.service; invocation ID: da0168b8e00d4d24b87125042f172acb
+Running as unit: hibana-dmtptest.service; invocation ID: bc5c83b2b63645098bcf6680111be464
+Running as unit: hibana-dmtptest.service; invocation ID: 71db4b6f44134ea6a2d9061af768b759
+Running as unit: hibana-dmtptest.service; invocation ID: 35a0c61f71224bebacd312d25f4f7706
+Running as unit: hibana-dmtptest.service; invocation ID: 8fe22f3834494128893a6777cee6d8e1
+Running as unit: hibana-dmtptest.service; invocation ID: 22e467d9731d425fb5683b9c306dddc3
+Running as unit: hibana-dmtptest.service; invocation ID: 7a23faaa6a8643a69e94634a7203e472
+Running as unit: hibana-dmtptest.service; invocation ID: b543283b8f9f42a6829f3145b6ac7e9a
+Running as unit: hibana-dmtptest.service; invocation ID: 87c0bfa8c8194a929f18505eb2ed39bd
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=1
+Service runtime: 20.826s
+CPU time consumed: 38.858s
+Memory peak: 256.0K
+Memory swap peak: 0B

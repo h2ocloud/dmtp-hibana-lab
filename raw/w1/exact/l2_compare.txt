@@ -1,0 +1,52 @@
+C3 {'cfg': 'C3', 'repeatable': 16, 'of': 16}
+C0 {'cfg': 'C0', 'repeatable': 15, 'of': 16, 'identical': 0, 'of_ref': 16}
+    {'id': 'zh01', 'first_diff_token': 10, 'len': 256, 'ref_len': 256}
+    {'id': 'zh02', 'first_diff_token': 16, 'len': 256, 'ref_len': 256}
+    {'id': 'zh03', 'first_diff_token': 1, 'len': 256, 'ref_len': 256}
+    {'id': 'zh04', 'first_diff_token': 1, 'len': 256, 'ref_len': 256}
+    {'id': 'zh05', 'first_diff_token': 1, 'len': 256, 'ref_len': 256}
+    {'id': 'zh06', 'first_diff_token': 14, 'len': 256, 'ref_len': 256}
+    {'id': 'zh07', 'first_diff_token': 19, 'len': 256, 'ref_len': 256}
+    {'id': 'zh08', 'first_diff_token': 1, 'len': 256, 'ref_len': 256}
+    {'id': 'code01', 'first_diff_token': 9, 'len': 256, 'ref_len': 256}
+    {'id': 'code02', 'first_diff_token': 4, 'len': 256, 'ref_len': 256}
+    {'id': 'code03', 'first_diff_token': 12, 'len': 256, 'ref_len': 256}
+    {'id': 'code04', 'first_diff_token': 13, 'len': 256, 'ref_len': 256}
+    {'id': 'code05', 'first_diff_token': 6, 'len': 256, 'ref_len': 256}
+    {'id': 'code06', 'first_diff_token': 5, 'len': 256, 'ref_len': 256}
+    {'id': 'long08k', 'first_diff_token': 9, 'len': 256, 'ref_len': 256}
+    {'id': 'long32k', 'first_diff_token': 13, 'len': 256, 'ref_len': 256}
+C1 {'cfg': 'C1', 'repeatable': 16, 'of': 16, 'identical': 0, 'of_ref': 16}
+    {'id': 'zh01', 'first_diff_token': 10, 'len': 256, 'ref_len': 256}
+    {'id': 'zh02', 'first_diff_token': 1, 'len': 256, 'ref_len': 256}
+    {'id': 'zh03', 'first_diff_token': 1, 'len': 256, 'ref_len': 256}
+    {'id': 'zh04', 'first_diff_token': 1, 'len': 256, 'ref_len': 256}
+    {'id': 'zh05', 'first_diff_token': 8, 'len': 256, 'ref_len': 256}
+    {'id': 'zh06', 'first_diff_token': 4, 'len': 256, 'ref_len': 256}
+    {'id': 'zh07', 'first_diff_token': 5, 'len': 256, 'ref_len': 256}
+    {'id': 'zh08', 'first_diff_token': 1, 'len': 256, 'ref_len': 256}
+    {'id': 'code01', 'first_diff_token': 11, 'len': 256, 'ref_len': 256}
+    {'id': 'code02', 'first_diff_token': 48, 'len': 256, 'ref_len': 256}
+    {'id': 'code03', 'first_diff_token': 12, 'len': 256, 'ref_len': 256}
+    {'id': 'code04', 'first_diff_token': 89, 'len': 256, 'ref_len': 256}
+    {'id': 'code05', 'first_diff_token': 6, 'len': 256, 'ref_len': 256}
+    {'id': 'code06', 'first_diff_token': 5, 'len': 256, 'ref_len': 256}
+    {'id': 'long08k', 'first_diff_token': 10, 'len': 256, 'ref_len': 256}
+    {'id': 'long32k', 'first_diff_token': 63, 'len': 256, 'ref_len': 256}
+D1 {'cfg': 'D1', 'repeatable': 16, 'of': 16, 'identical': 0, 'of_ref': 16}
+    {'id': 'zh01', 'first_diff_token': 1, 'len': 256, 'ref_len': 256}
+    {'id': 'zh02', 'first_diff_token': 20, 'len': 256, 'ref_len': 256}
+    {'id': 'zh03', 'first_diff_token': 1, 'len': 256, 'ref_len': 256}
+    {'id': 'zh04', 'first_diff_token': 1, 'len': 256, 'ref_len': 256}
+    {'id': 'zh05', 'first_diff_token': 8, 'len': 244, 'ref_len': 256}
+    {'id': 'zh06', 'first_diff_token': 5, 'len': 256, 'ref_len': 256}
+    {'id': 'zh07', 'first_diff_token': 19, 'len': 256, 'ref_len': 256}
+    {'id': 'zh08', 'first_diff_token': 1, 'len': 256, 'ref_len': 256}
+    {'id': 'code01', 'first_diff_token': 11, 'len': 256, 'ref_len': 256}
+    {'id': 'code02', 'first_diff_token': 4, 'len': 256, 'ref_len': 256}
+    {'id': 'code03', 'first_diff_token': 12, 'len': 256, 'ref_len': 256}
+    {'id': 'code04', 'first_diff_token': 16, 'len': 256, 'ref_len': 256}
+    {'id': 'code05', 'first_diff_token': 10, 'len': 256, 'ref_len': 256}
+    {'id': 'code06', 'first_diff_token': 44, 'len': 256, 'ref_len': 256}
+    {'id': 'long08k', 'first_diff_token': 9, 'len': 256, 'ref_len': 256}
+    {'id': 'long32k', 'first_diff_token': 13, 'len': 256, 'ref_len': 256}

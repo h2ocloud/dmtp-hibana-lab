@@ -1,0 +1,56 @@
+loading RadixArk/Qwen4-35B-A3B-NVFP4@7d83fac3 (qwen4)
+  loaded 8/40 layers (3s, 5.2 GiB)
+  loaded 16/40 layers (5s, 8.9 GiB)
+  loaded 24/40 layers (7s, 12.6 GiB)
+  loaded 32/40 layers (9s, 16.3 GiB)
+  loaded 40/40 layers (11s, 20.1 GiB)
+  weights loaded in 12s, 20.5 GiB allocated (fp8 trunk, 2.93 GB per decode token)
+  counted after the pools: workspaces 0.50, graphs 0.50, first use 2.25, activations 1.00 GiB; floor 6 GiB
+  pools: 2973141 KV pages (42.53 GiB), 268 state slots (16.07 GiB, fp32 recurrent state)
+Traceback (most recent call last):
+  File "/home/user/dmtp-hibana-test/tools/near_tie.py", line 43, in <module>
+    main()
+  File "/home/user/dmtp-hibana-test/tools/near_tie.py", line 18, in main
+    model, ex, tok = _load(graphs=False, spec=0)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/dmtp-hibana-test/src/hibana/engine/run.py", line 34, in _load
+    ex.warmup()
+  File "/home/user/dmtp-hibana-test/src/hibana/engine/executor.py", line 818, in warmup
+    self.prefill(a, max_tokens=256)  # chunk 1
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/dmtp-hibana-test/src/hibana/engine/executor.py", line 586, in prefill
+    out = self.model.forward(batch.ids, batch.context)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/dmtp-hibana-test/src/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/dmtp-hibana-test/src/hibana/model/flashnext/model.py", line 269, in forward
+    hyper, normed = layer.forward(hyper, input_ids, ctx, self.eos, normed, then, tap)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/dmtp-hibana-test/src/hibana/model/flashnext/model.py", line 68, in forward
+    hyper = hyper + self.ple.forward(hyper, input_ids, ctx, eos)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/dmtp-hibana-test/src/hibana/model/flashnext/ple.py", line 352, in forward
+    rows = side.ple_rows if side is not None and side.ple_rows is not None else self.rows_for(input_ids.cpu(), seqs, histories, eos)
+                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/dmtp-hibana-test/src/hibana/model/flashnext/ple.py", line 297, in rows_for
+    return self.device_rows(torch.cat(parts))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/dmtp-hibana-test/src/hibana/model/flashnext/ple.py", line 312, in device_rows
+    self.table.gather(ids.numpy(), out=self._pinned[:n].numpy())
+  File "/home/user/dmtp-hibana-test/src/hibana/model/flashnext/ple.py", line 103, in gather
+    hits, misses, errors = _native().gather(self._fds_t, self._offsets_t, torch.from_numpy(shard.astype(np.int64)),
+                           ^^^^^^^^^
+  File "/home/user/dmtp-hibana-test/src/hibana/model/flashnext/ple.py", line 41, in _native
+    _native_module = load(name=f"hibana_ple_gather_{revision}", sources=[str(_NATIVE_SRC)], extra_cflags=["-O3"], verbose=False)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/dmtp-hibana-test/src/.venv/lib/python3.12/site-packages/torch/utils/cpp_extension.py", line 1927, in load
+    return _jit_compile(
+           ^^^^^^^^^^^^^
+  File "/home/user/dmtp-hibana-test/src/.venv/lib/python3.12/site-packages/torch/utils/cpp_extension.py", line 2382, in _jit_compile
+    _write_ninja_file_and_build_library(
+  File "/home/user/dmtp-hibana-test/src/.venv/lib/python3.12/site-packages/torch/utils/cpp_extension.py", line 2496, in _write_ninja_file_and_build_library
+    verify_ninja_availability()
+  File "/home/user/dmtp-hibana-test/src/.venv/lib/python3.12/site-packages/torch/utils/cpp_extension.py", line 2562, in verify_ninja_availability
+    raise RuntimeError("Ninja is required to load C++ extensions (pip install ninja to get it)")
+RuntimeError: Ninja is required to load C++ extensions (pip install ninja to get it)

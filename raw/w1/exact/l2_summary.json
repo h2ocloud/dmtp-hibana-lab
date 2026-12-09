@@ -1,0 +1,371 @@
+{
+ "C3": {
+  "cfg": "C3",
+  "repeatable": 16,
+  "of": 16,
+  "spec_stats_end": null
+ },
+ "C0": {
+  "cfg": "C0",
+  "repeatable": 15,
+  "of": 16,
+  "spec_stats_end": {
+   "rounds": 3373,
+   "proposed": 23611,
+   "accepted": 4841,
+   "emitted": 8160,
+   "accept_rate": 0.2050315530896616,
+   "tokens_per_round": 2.4192113845241625,
+   "state_strategy": "reconstruct",
+   "verify_buffer_bytes": 127893504,
+   "verify_depth": 7,
+   "verify_depths": [
+    7
+   ],
+   "round_ms": 41.639281897906415,
+   "relaxed_accepts": 0
+  },
+  "identical": 0,
+  "of_ref": 16,
+  "mismatches": [
+   {
+    "id": "zh01",
+    "first_diff_token": 10,
+    "len": 256,
+    "ref_len": 256
+   },
+   {
+    "id": "zh02",
+    "first_diff_token": 16,
+    "len": 256,
+    "ref_len": 256
+   },
+   {
+    "id": "zh03",
+    "first_diff_token": 1,
+    "len": 256,
+    "ref_len": 256
+   },
+   {
+    "id": "zh04",
+    "first_diff_token": 1,
+    "len": 256,
+    "ref_len": 256
+   },
+   {
+    "id": "zh05",
+    "first_diff_token": 1,
+    "len": 256,
+    "ref_len": 256
+   },
+   {
+    "id": "zh06",
+    "first_diff_token": 14,
+    "len": 256,
+    "ref_len": 256
+   },
+   {
+    "id": "zh07",
+    "first_diff_token": 19,
+    "len": 256,
+    "ref_len": 256
+   },
+   {
+    "id": "zh08",
+    "first_diff_token": 1,
+    "len": 256,
+    "ref_len": 256
+   },
+   {
+    "id": "code01",
+    "first_diff_token": 9,
+    "len": 256,
+    "ref_len": 256
+   },
+   {
+    "id": "code02",
+    "first_diff_token": 4,
+    "len": 256,
+    "ref_len": 256
+   },
+   {
+    "id": "code03",
+    "first_diff_token": 12,
+    "len": 256,
+    "ref_len": 256
+   },
+   {
+    "id": "code04",
+    "first_diff_token": 13,
+    "len": 256,
+    "ref_len": 256
+   },
+   {
+    "id": "code05",
+    "first_diff_token": 6,
+    "len": 256,
+    "ref_len": 256
+   },
+   {
+    "id": "code06",
+    "first_diff_token": 5,
+    "len": 256,
+    "ref_len": 256
+   },
+   {
+    "id": "long08k",
+    "first_diff_token": 9,
+    "len": 256,
+    "ref_len": 256
+   },
+   {
+    "id": "long32k",
+    "first_diff_token": 13,
+    "len": 256,
+    "ref_len": 256
+   }
+  ]
+ },
+ "C1": {
+  "cfg": "C1",
+  "repeatable": 16,
+  "of": 16,
+  "spec_stats_end": {
+   "rounds": 3716,
+   "proposed": 14864,
+   "accepted": 4476,
+   "emitted": 8160,
+   "accept_rate": 0.3011302475780409,
+   "tokens_per_round": 2.195909580193757,
+   "state_strategy": "reconstruct",
+   "verify_buffer_bytes": 79933440,
+   "verify_depth": 4,
+   "verify_depths": [
+    4
+   ],
+   "round_ms": 41.57532340942444,
+   "relaxed_accepts": 0
+  },
+  "identical": 0,
+  "of_ref": 16,
+  "mismatches": [
+   {
+    "id": "zh01",
+    "first_diff_token": 10,
+    "len": 256,
+    "ref_len": 256
+   },
+   {
+    "id": "zh02",
+    "first_diff_token": 1,
+    "len": 256,
+    "ref_len": 256
+   },
+   {
+    "id": "zh03",
+    "first_diff_token": 1,
+    "len": 256,
+    "ref_len": 256
+   },
+   {
+    "id": "zh04",
+    "first_diff_token": 1,
+    "len": 256,
+    "ref_len": 256
+   },
+   {
+    "id": "zh05",
+    "first_diff_token": 8,
+    "len": 256,
+    "ref_len": 256
+   },
+   {
+    "id": "zh06",
+    "first_diff_token": 4,
+    "len": 256,
+    "ref_len": 256
+   },
+   {
+    "id": "zh07",
+    "first_diff_token": 5,
+    "len": 256,
+    "ref_len": 256
+   },
+   {
+    "id": "zh08",
+    "first_diff_token": 1,
+    "len": 256,
+    "ref_len": 256
+   },
+   {
+    "id": "code01",
+    "first_diff_token": 11,
+    "len": 256,
+    "ref_len": 256
+   },
+   {
+    "id": "code02",
+    "first_diff_token": 48,
+    "len": 256,
+    "ref_len": 256
+   },
+   {
+    "id": "code03",
+    "first_diff_token": 12,
+    "len": 256,
+    "ref_len": 256
+   },
+   {
+    "id": "code04",
+    "first_diff_token": 89,
+    "len": 256,
+    "ref_len": 256
+   },
+   {
+    "id": "code05",
+    "first_diff_token": 6,
+    "len": 256,
+    "ref_len": 256
+   },
+   {
+    "id": "code06",
+    "first_diff_token": 5,
+    "len": 256,
+    "ref_len": 256
+   },
+   {
+    "id": "long08k",
+    "first_diff_token": 10,
+    "len": 256,
+    "ref_len": 256
+   },
+   {
+    "id": "long32k",
+    "first_diff_token": 63,
+    "len": 256,
+    "ref_len": 256
+   }
+  ]
+ },
+ "D1": {
+  "cfg": "D1",
+  "repeatable": 16,
+  "of": 16,
+  "spec_stats_end": {
+   "rounds": 3112,
+   "proposed": 21784,
+   "accepted": 5064,
+   "emitted": 8136,
+   "accept_rate": 0.2324641939037826,
+   "tokens_per_round": 2.61439588688946,
+   "state_strategy": "reconstruct",
+   "verify_buffer_bytes": 127893504,
+   "verify_depth": 7,
+   "verify_depths": [
+    7
+   ],
+   "round_ms": 46.20557192624439,
+   "relaxed_accepts": 0
+  },
+  "identical": 0,
+  "of_ref": 16,
+  "mismatches": [
+   {
+    "id": "zh01",
+    "first_diff_token": 1,
+    "len": 256,
+    "ref_len": 256
+   },
+   {
+    "id": "zh02",
+    "first_diff_token": 20,
+    "len": 256,
+    "ref_len": 256
+   },
+   {
+    "id": "zh03",
+    "first_diff_token": 1,
+    "len": 256,
+    "ref_len": 256
+   },
+   {
+    "id": "zh04",
+    "first_diff_token": 1,
+    "len": 256,
+    "ref_len": 256
+   },
+   {
+    "id": "zh05",
+    "first_diff_token": 8,
+    "len": 244,
+    "ref_len": 256
+   },
+   {
+    "id": "zh06",
+    "first_diff_token": 5,
+    "len": 256,
+    "ref_len": 256
+   },
+   {
+    "id": "zh07",
+    "first_diff_token": 19,
+    "len": 256,
+    "ref_len": 256
+   },
+   {
+    "id": "zh08",
+    "first_diff_token": 1,
+    "len": 256,
+    "ref_len": 256
+   },
+   {
+    "id": "code01",
+    "first_diff_token": 11,
+    "len": 256,
+    "ref_len": 256
+   },
+   {
+    "id": "code02",
+    "first_diff_token": 4,
+    "len": 256,
+    "ref_len": 256
+   },
+   {
+    "id": "code03",
+    "first_diff_token": 12,
+    "len": 256,
+    "ref_len": 256
+   },
+   {
+    "id": "code04",
+    "first_diff_token": 16,
+    "len": 256,
+    "ref_len": 256
+   },
+   {
+    "id": "code05",
+    "first_diff_token": 10,
+    "len": 256,
+    "ref_len": 256
+   },
+   {
+    "id": "code06",
+    "first_diff_token": 44,
+    "len": 256,
+    "ref_len": 256
+   },
+   {
+    "id": "long08k",
+    "first_diff_token": 9,
+    "len": 256,
+    "ref_len": 256
+   },
+   {
+    "id": "long32k",
+    "first_diff_token": 13,
+    "len": 256,
+    "ref_len": 256
+   }
+  ]
+ }
+}

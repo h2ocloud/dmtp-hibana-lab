@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""L2 run for ONE running Hibana test server: every prompt of prompts.jsonl (zh+code+long), greedy, thinking off (the chat
+"""L2 run for ONE running Hibana test server (the prefix cache is flushed before every request): every prompt of prompts.jsonl (zh+code+long), greedy, thinking off (the chat
 template's empty think block is part of the rendered prompt), `max_tokens` 256, one request at a time, `--reps` repetitions.
 Uses /v1/completions with `return_token_ids` so the comparison is on token ids, not on text. Stdlib only; refuses port 39301.
 
@@ -10,6 +10,10 @@ import argparse, hashlib, json, os, sys, time, urllib.request
 def post(url, body, timeout=1800):
     req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={"Content-Type": "application/json"})
     with urllib.request.urlopen(req, timeout=timeout) as r: return json.load(r)
+
+def flush(base):  # the reply body is not necessarily JSON
+    req = urllib.request.Request(base + "/flush_cache", data=b"{}", headers={"Content-Type": "application/json"}, method="POST")
+    with urllib.request.urlopen(req, timeout=120) as r: r.read()
 
 def get(url, timeout=30):
     with urllib.request.urlopen(url, timeout=timeout) as r: return json.load(r)
@@ -33,6 +37,7 @@ def main():
     runs = []
     for rep in range(a.reps):
         for p in prompts:
+            flush(a.base)   # every request starts cold: a cached prefix takes another prefill path (docs/operations.md#numerical-limits)
             t0 = time.perf_counter()
             r = post(a.base + "/v1/completions", dict(model=model, prompt=render(p["prompt"]), max_tokens=a.max_tokens, temperature=0,
                                                       accept_top_k=1, return_token_ids=True))

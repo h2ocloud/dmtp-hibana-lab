@@ -1,0 +1,36 @@
+{
+ "time_taipei": "2026-12-09 09:53:45",
+ "active": "active",
+ "main_pid": "3034887",
+ "cmdline": "/home/user/hibana-qwen4-20261206/src/.venv/bin/python -m hibana serve qwen4 --port 39301 --no-fetch --fast --max-batch 8 --context-length 262144",
+ "guard_pid": "3035602",
+ "guard_cmdline": "bash /home/user/hibana-qwen4-20261206/live/現役守衛腳本",
+ "guard_back": true,
+ "v1_models": {
+  "object": "list",
+  "data": [
+   {
+    "id": "qwen4-35b-a3b-ud-q4_k_xl",
+    "object": "model",
+    "owned_by": "hibana",
+    "root": "qwen4-35b-a3b-uncensored-nvfp4",
+    "max_model_len": 262144
+   }
+  ]
+ },
+ "baseline_prompt_response": "**推測解碼（Speculative Decoding）**是一種加速大型語言模型推理的技術：它先用一個較小的「草稿模型」快速生成多個候選詞元（token），再交由較大的「目標模型」一次驗證接受或拒絕，從而以少量平行計算換取接近目標模型品質",
+ "memavailable_gib": "30.1",
+ "cmdline_same": true,
+ "models_same": true,
+ "baseline_prompt_same": true,
+ "new_main_pid": true,
+ "guard_pid_before": "1451968",
+ "main_pid_before": "1436156",
+ "port_39321_listening": false,
+ "gpu_apps": [
+  "300531, 4774 MiB",
+  "3977255, 6057 MiB",
+  "1459598, 5706 MiB",
+  "3034887, 64683 MiB"
+ ]
+}

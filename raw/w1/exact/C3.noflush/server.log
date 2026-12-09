@@ -1,0 +1,27 @@
+Hibana qwen4 (one Spark) on http://127.0.0.1:39321, profile exact
+  GPU: NVIDIA GB10 (SM 12.1), driver 580.178.04; memory: 121 GiB total, 96 GiB available
+  speculation: dflash2, 0 drafts, draft none
+  acceptance: greedy off, sampled exact
+  3-bit copies: off; device-resident acceptance: off
+  context 262144 tokens, up to 8 requests
+  traces: off; SSD tier: off
+loading qwen4: local checkpoint /home/user/hibana-qwen4-20261206/snap/qwen4-35b-a3b-uncensored-nvfp4 (HIBANA_SNAPSHOT)
+  loaded 8/40 layers (3s, 5.5 GiB)
+  loaded 16/40 layers (6s, 9.5 GiB)
+  loaded 24/40 layers (8s, 13.4 GiB)
+  loaded 32/40 layers (10s, 17.4 GiB)
+  loaded 40/40 layers (12s, 21.4 GiB)
+  vision: Qwen ViT and merger (0.83 GiB), images up to 16,777,216 pixels
+  weights loaded in 13s, 23.2 GiB allocated (bf16 trunk, 4.86 GB per decode token)
+  counted after the pools: workspaces 0.50, graphs 0.50, first use 2.25, activations 1.00 GiB; floor 22 GiB
+  pools: 2930784 KV pages (29.70 GiB), 182 state slots (10.91 GiB, fp32 recurrent state)
+  captured decode graph for batch 1
+  captured selecting decode graph for batch 1
+  captured decode graph for batch 2
+  captured selecting decode graph for batch 2
+  captured decode graph for batch 4
+  captured selecting decode graph for batch 4
+  captured decode graph for batch 8
+  captured selecting decode graph for batch 8
+  warmup done
+serving on http://127.0.0.1:39321

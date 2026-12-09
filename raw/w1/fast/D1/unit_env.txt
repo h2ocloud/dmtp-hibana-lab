@@ -1,0 +1,11 @@
+HF_HUB_OFFLINE=1
+HIBANA_CONFIG_FILE=/home/user/dmtp-hibana-test/none.env
+HIBANA_HF_CACHE=/home/user/dmtp-hibana-test/hf
+HIBANA_HOST=127.0.0.1
+HIBANA_HOST_FLOOR_GIB=22
+HIBANA_PROPOSER=dmtp
+HIBANA_RESULTS=/home/user/dmtp-hibana-test/results
+HIBANA_SERVICE=hibana-dmtptest
+HIBANA_SNAPSHOT=/home/user/hibana-qwen4-20261206/snap/qwen4-35b-a3b-uncensored-nvfp4
+HIBANA_SSD=0
+HIBANA_VISION=1

@@ -1,0 +1,193 @@
+2026-12-09 09:13:25 [w1] === W1 begin
+2026-12-09 09:13:29 [stop] STOP begin: guard pid=1451968 main pid=1436156 memavail=24.4 gpu=47
+2026-12-09 09:13:29 [stop] TERM hibana guard 1451968
+2026-12-09 09:13:31 [stop] guard 1451968 gone
+2026-12-09 09:13:31 [stop] DryRun hlive_down: unit=現役 unit.service state=active pid=1436156 procs=1 cmd=/home/user/hibana-qwen4-20261206/src/.venv/bin/python -m hibana serve qwen4 --port 39301 --no-fetch --fast --max-batch
+2026-12-09 09:13:33 [stop] systemctl stop 現役 unit.service
+2026-12-09 09:13:33 [stop] hlive_down rc=0; unit=inactive; port 39301 listening=no; memavail=95.1
+2026-12-09 09:13:33 [stop] STOP done
+2026-12-09 09:13:33 [w1] production stopped at 2026-12-09 09:13:33: memavail=95.1 gpu=47
+2026-12-09 09:13:33 [w1] GPU unit tests
+2026-12-09 09:14:24 [w1] GPU unit tests finished (rc=1): 10 failed, 19 passed, 7 skipped, 1664 deselected, 1 warning, 54 errors in 48.66s
+2026-12-09 09:14:24 [w1-exact-D1] cool ok gpu=49 (<70)
+2026-12-09 09:14:24 [w1-exact-D1] inst_up D1/exact: proposer=dmtp snapshot=qwen4-35b-a3b-uncensored-nvfp4 extra=[] memavail=95.4 gpu=49
+2026-12-09 09:16:21 [w1-exact-D1] healthy after 117s; memavail=25.8 gpu=50
+2026-12-09 09:19:30 [w1-exact-D1] stopping hibana-dmtptest (MainPID 3005832)
+2026-12-09 09:19:36 [w1-exact-D1] instance down: port free, memavail=96.2, gpu apps: 300531, 4774 MiB;3977255, 6057 MiB;1459598, 5706 MiB;2998448, 2152 MiB;
+2026-12-09 09:19:36 [w1-exact-C3] cool ok gpu=56 (<70)
+2026-12-09 09:19:36 [w1-exact-C3] inst_up C3/exact: proposer=dflash2 snapshot=qwen4-35b-a3b-uncensored-nvfp4 extra=[] memavail=96.1 gpu=56
+2026-12-09 09:20:00 [w1-exact-C3] healthy after 24s; memavail=27.4 gpu=54
+2026-12-09 09:24:42 [w1-exact-C3] stopping hibana-dmtptest (MainPID 3010864)
+2026-12-09 09:24:47 [w1-exact-C3] instance down: port free, memavail=96.1, gpu apps: 300531, 4774 MiB;3977255, 6057 MiB;1459598, 5706 MiB;2998448, 2152 MiB;
+2026-12-09 09:24:47 [w1-exact-C0] cool ok gpu=58 (<70)
+2026-12-09 09:24:47 [w1-exact-C0] inst_up C0/exact: proposer=dflash2 snapshot=qwen4-35b-a3b-uncensored-nvfp4 extra=[] memavail=96.1 gpu=58
+2026-12-09 09:25:33 [w1-exact-C0] healthy after 46s; memavail=26.8 gpu=56
+2026-12-09 09:25:33 [w1-exact-C0] l2_run failed for exact:C0
+2026-12-09 09:25:33 [w1-exact-C0] stopping hibana-dmtptest (MainPID 3013897)
+2026-12-09 09:25:38 [w1-exact-C0] instance down: port free, memavail=95.8, gpu apps: 300531, 4774 MiB;3977255, 6057 MiB;1459598, 5706 MiB;2998448, 2152 MiB;
+2026-12-09 09:25:38 [w1-exact-C1] cool ok gpu=55 (<70)
+2026-12-09 09:25:38 [w1-exact-C1] inst_up C1/exact: proposer=mtp snapshot=qwen4-35b-a3b-uncensored-nvfp4 extra=[] memavail=95.8 gpu=55
+2026-12-09 09:26:02 [manual] old driver killed (verified cmdline) to resume with the flush protocol; production still stopped; test unit stopped
+2026-12-09 09:26:17 [w1] === W1 RESUME (production stays stopped; steps: exact:D1 exact:C3 exact:C0 exact:C1 fast:D1 fast:C3 fast:C0 fast:C1)
+2026-12-09 09:26:17 [w1-exact-D1] cool ok gpu=52 (<70)
+2026-12-09 09:26:17 [w1-exact-D1] inst_up D1/exact: proposer=dmtp snapshot=qwen4-35b-a3b-uncensored-nvfp4 extra=[] memavail=96.1 gpu=52
+2026-12-09 09:26:47 [w1-exact-D1] healthy after 30s; memavail=25.5 gpu=52
+2026-12-09 09:29:29 [w1-exact-D1] stopping hibana-dmtptest (MainPID 3016747)
+2026-12-09 09:29:34 [w1-exact-D1] instance down: port free, memavail=96.1, gpu apps: 300531, 4774 MiB;3977255, 6057 MiB;1459598, 5706 MiB;2998448, 2152 MiB;
+2026-12-09 09:29:34 [w1-exact-C3] cool ok gpu=59 (<70)
+2026-12-09 09:29:34 [w1-exact-C3] inst_up C3/exact: proposer=dflash2 snapshot=qwen4-35b-a3b-uncensored-nvfp4 extra=[] memavail=96.1 gpu=59
+2026-12-09 09:29:59 [w1-exact-C3] healthy after 25s; memavail=27.4 gpu=56
+2026-12-09 09:34:50 [w1-exact-C3] stopping hibana-dmtptest (MainPID 3018946)
+2026-12-09 09:34:55 [w1-exact-C3] instance down: port free, memavail=96.1, gpu apps: 300531, 4774 MiB;3977255, 6057 MiB;1459598, 5706 MiB;2998448, 2152 MiB;
+2026-12-09 09:34:55 [w1-exact-C0] cool ok gpu=60 (<70)
+2026-12-09 09:34:55 [w1-exact-C0] inst_up C0/exact: proposer=dflash2 snapshot=qwen4-35b-a3b-uncensored-nvfp4 extra=[] memavail=96.1 gpu=60
+2026-12-09 09:35:22 [w1-exact-C0] healthy after 27s; memavail=26.8 gpu=57
+2026-12-09 09:38:00 [w1-exact-C0] stopping hibana-dmtptest (MainPID 3021921)
+2026-12-09 09:38:05 [w1-exact-C0] instance down: port free, memavail=96.1, gpu apps: 300531, 4774 MiB;3977255, 6057 MiB;1459598, 5706 MiB;2998448, 2152 MiB;
+2026-12-09 09:38:05 [w1-exact-C1] cool ok gpu=61 (<70)
+2026-12-09 09:38:05 [w1-exact-C1] inst_up C1/exact: proposer=mtp snapshot=qwen4-35b-a3b-uncensored-nvfp4 extra=[] memavail=96.1 gpu=60
+2026-12-09 09:38:36 [w1-exact-C1] healthy after 31s; memavail=25.7 gpu=57
+2026-12-09 09:41:28 [w1-exact-C1] stopping hibana-dmtptest (MainPID 3023830)
+2026-12-09 09:41:33 [w1-exact-C1] instance down: port free, memavail=96.1, gpu apps: 300531, 4774 MiB;3977255, 6057 MiB;1459598, 5706 MiB;2998448, 2152 MiB;
+2026-12-09 09:41:33 [w1-fast-D1] cool ok gpu=61 (<70)
+2026-12-09 09:41:33 [w1-fast-D1] inst_up D1/fast: proposer=dmtp snapshot=qwen4-35b-a3b-uncensored-nvfp4 extra=[] memavail=96.1 gpu=61
+2026-12-09 09:42:06 [w1-fast-D1] healthy after 33s; memavail=29.5 gpu=57
+2026-12-09 09:44:18 [w1-fast-D1] stopping hibana-dmtptest (MainPID 3025910)
+2026-12-09 09:44:23 [w1-fast-D1] instance down: port free, memavail=98.3, gpu apps: 300531, 4774 MiB;3977255, 6057 MiB;1459598, 5706 MiB;
+2026-12-09 09:44:23 [w1-fast-C3] cool ok gpu=59 (<70)
+2026-12-09 09:44:23 [w1-fast-C3] inst_up C3/fast: proposer=dflash2 snapshot=qwen4-35b-a3b-uncensored-nvfp4 extra=[] memavail=98.3 gpu=59
+2026-12-09 09:44:47 [w1-fast-C3] healthy after 24s; memavail=31.2 gpu=56
+2026-12-09 09:47:28 [w1-fast-C3] stopping hibana-dmtptest (MainPID 3028878)
+2026-12-09 09:47:34 [w1-fast-C3] instance down: port free, memavail=98.3, gpu apps: 300531, 4774 MiB;3977255, 6057 MiB;1459598, 5706 MiB;
+2026-12-09 09:47:34 [w1-fast-C0] cool ok gpu=58 (<70)
+2026-12-09 09:47:34 [w1-fast-C0] inst_up C0/fast: proposer=dflash2 snapshot=qwen4-35b-a3b-uncensored-nvfp4 extra=[] memavail=98.3 gpu=58
+2026-12-09 09:48:01 [w1-fast-C0] healthy after 27s; memavail=30.8 gpu=55
+2026-12-09 09:50:04 [w1-fast-C0] stopping hibana-dmtptest (MainPID 3030642)
+2026-12-09 09:50:10 [w1-fast-C0] instance down: port free, memavail=98.3, gpu apps: 300531, 4774 MiB;3977255, 6057 MiB;1459598, 5706 MiB;
+2026-12-09 09:50:10 [w1-fast-C1] cool ok gpu=58 (<70)
+2026-12-09 09:50:10 [w1-fast-C1] inst_up C1/fast: proposer=mtp snapshot=qwen4-35b-a3b-uncensored-nvfp4 extra=[] memavail=98.3 gpu=58
+2026-12-09 09:50:46 [w1-fast-C1] healthy after 36s; memavail=26.1 gpu=54
+2026-12-09 09:52:37 [w1-fast-C1] stopping hibana-dmtptest (MainPID 3032360)
+2026-12-09 09:52:42 [w1-fast-C1] instance down: port free, memavail=98.3, gpu apps: 300531, 4774 MiB;3977255, 6057 MiB;1459598, 5706 MiB;
+2026-12-09 09:52:43 [w1] L2 exact:
+C3 {'cfg': 'C3', 'repeatable': 16, 'of': 16}
+C0 {'cfg': 'C0', 'repeatable': 15, 'of': 16, 'identical': 0, 'of_ref': 16}
+    {'id': 'zh01', 'first_diff_token': 10, 'len': 256, 'ref_len': 256}
+    {'id': 'zh02', 'first_diff_token': 16, 'len': 256, 'ref_len': 256}
+    {'id': 'zh03', 'first_diff_token': 1, 'len': 256, 'ref_len': 256}
+    {'id': 'zh04', 'first_diff_token': 1, 'len': 256, 'ref_len': 256}
+    {'id': 'zh05', 'first_diff_token': 1, 'len': 256, 'ref_len': 256}
+    {'id': 'zh06', 'first_diff_token': 14, 'len': 256, 'ref_len': 256}
+    {'id': 'zh07', 'first_diff_token': 19, 'len': 256, 'ref_len': 256}
+    {'id': 'zh08', 'first_diff_token': 1, 'len': 256, 'ref_len': 256}
+    {'id': 'code01', 'first_diff_token': 9, 'len': 256, 'ref_len': 256}
+    {'id': 'code02', 'first_diff_token': 4, 'len': 256, 'ref_len': 256}
+    {'id': 'code03', 'first_diff_token': 12, 'len': 256, 'ref_len': 256}
+    {'id': 'code04', 'first_diff_token': 13, 'len': 256, 'ref_len': 256}
+    {'id': 'code05', 'first_diff_token': 6, 'len': 256, 'ref_len': 256}
+    {'id': 'code06', 'first_diff_token': 5, 'len': 256, 'ref_len': 256}
+    {'id': 'long08k', 'first_diff_token': 9, 'len': 256, 'ref_len': 256}
+    {'id': 'long32k', 'first_diff_token': 13, 'len': 256, 'ref_len': 256}
+C1 {'cfg': 'C1', 'repeatable': 16, 'of': 16, 'identical': 0, 'of_ref': 16}
+    {'id': 'zh01', 'first_diff_token': 10, 'len': 256, 'ref_len': 256}
+    {'id': 'zh02', 'first_diff_token': 1, 'len': 256, 'ref_len': 256}
+    {'id': 'zh03', 'first_diff_token': 1, 'len': 256, 'ref_len': 256}
+    {'id': 'zh04', 'first_diff_token': 1, 'len': 256, 'ref_len': 256}
+    {'id': 'zh05', 'first_diff_token': 8, 'len': 256, 'ref_len': 256}
+    {'id': 'zh06', 'first_diff_token': 4, 'len': 256, 'ref_len': 256}
+    {'id': 'zh07', 'first_diff_token': 5, 'len': 256, 'ref_len': 256}
+    {'id': 'zh08', 'first_diff_token': 1, 'len': 256, 'ref_len': 256}
+    {'id': 'code01', 'first_diff_token': 11, 'len': 256, 'ref_len': 256}
+    {'id': 'code02', 'first_diff_token': 48, 'len': 256, 'ref_len': 256}
+    {'id': 'code03', 'first_diff_token': 12, 'len': 256, 'ref_len': 256}
+    {'id': 'code04', 'first_diff_token': 89, 'len': 256, 'ref_len': 256}
+    {'id': 'code05', 'first_diff_token': 6, 'len': 256, 'ref_len': 256}
+    {'id': 'code06', 'first_diff_token': 5, 'len': 256, 'ref_len': 256}
+    {'id': 'long08k', 'first_diff_token': 10, 'len': 256, 'ref_len': 256}
+    {'id': 'long32k', 'first_diff_token': 63, 'len': 256, 'ref_len': 256}
+D1 {'cfg': 'D1', 'repeatable': 16, 'of': 16, 'identical': 0, 'of_ref': 16}
+    {'id': 'zh01', 'first_diff_token': 1, 'len': 256, 'ref_len': 256}
+    {'id': 'zh02', 'first_diff_token': 20, 'len': 256, 'ref_len': 256}
+    {'id': 'zh03', 'first_diff_token': 1, 'len': 256, 'ref_len': 256}
+    {'id': 'zh04', 'first_diff_token': 1, 'len': 256, 'ref_len': 256}
+    {'id': 'zh05', 'first_diff_token': 8, 'len': 244, 'ref_len': 256}
+    {'id': 'zh06', 'first_diff_token': 5, 'len': 256, 'ref_len': 256}
+    {'id': 'zh07', 'first_diff_token': 19, 'len': 256, 'ref_len': 256}
+    {'id': 'zh08', 'first_diff_token': 1, 'len': 256, 'ref_len': 256}
+    {'id': 'code01', 'first_diff_token': 11, 'len': 256, 'ref_len': 256}
+    {'id': 'code02', 'first_diff_token': 4, 'len': 256, 'ref_len': 256}
+    {'id': 'code03', 'first_diff_token': 12, 'len': 256, 'ref_len': 256}
+    {'id': 'code04', 'first_diff_token': 16, 'len': 256, 'ref_len': 256}
+    {'id': 'code05', 'first_diff_token': 10, 'len': 256, 'ref_len': 256}
+    {'id': 'code06', 'first_diff_token': 44, 'len': 256, 'ref_len': 256}
+    {'id': 'long08k', 'first_diff_token': 9, 'len': 256, 'ref_len': 256}
+    {'id': 'long32k', 'first_diff_token': 13, 'len': 256, 'ref_len': 256}
+2026-12-09 09:52:43 [w1] L2 fast:
+C3 {'cfg': 'C3', 'repeatable': 16, 'of': 16}
+C0 {'cfg': 'C0', 'repeatable': 16, 'of': 16, 'identical': 0, 'of_ref': 16}
+    {'id': 'zh01', 'first_diff_token': 1, 'len': 256, 'ref_len': 256}
+    {'id': 'zh02', 'first_diff_token': 3, 'len': 256, 'ref_len': 256}
+    {'id': 'zh03', 'first_diff_token': 11, 'len': 256, 'ref_len': 256}
+    {'id': 'zh04', 'first_diff_token': 3, 'len': 256, 'ref_len': 256}
+    {'id': 'zh05', 'first_diff_token': 8, 'len': 232, 'ref_len': 204}
+    {'id': 'zh06', 'first_diff_token': 3, 'len': 256, 'ref_len': 256}
+    {'id': 'zh07', 'first_diff_token': 5, 'len': 256, 'ref_len': 256}
+    {'id': 'zh08', 'first_diff_token': 1, 'len': 256, 'ref_len': 256}
+    {'id': 'code01', 'first_diff_token': 15, 'len': 256, 'ref_len': 256}
+    {'id': 'code02', 'first_diff_token': 1, 'len': 256, 'ref_len': 256}
+    {'id': 'code03', 'first_diff_token': 10, 'len': 256, 'ref_len': 256}
+    {'id': 'code04', 'first_diff_token': 3, 'len': 256, 'ref_len': 256}
+    {'id': 'code05', 'first_diff_token': 6, 'len': 256, 'ref_len': 256}
+    {'id': 'code06', 'first_diff_token': 18, 'len': 256, 'ref_len': 256}
+    {'id': 'long08k', 'first_diff_token': 7, 'len': 256, 'ref_len': 256}
+    {'id': 'long32k', 'first_diff_token': 6, 'len': 256, 'ref_len': 256}
+C1 {'cfg': 'C1', 'repeatable': 16, 'of': 16, 'identical': 0, 'of_ref': 16}
+    {'id': 'zh01', 'first_diff_token': 1, 'len': 256, 'ref_len': 256}
+    {'id': 'zh02', 'first_diff_token': 3, 'len': 256, 'ref_len': 256}
+    {'id': 'zh03', 'first_diff_token': 1, 'len': 256, 'ref_len': 256}
+    {'id': 'zh04', 'first_diff_token': 3, 'len': 256, 'ref_len': 256}
+    {'id': 'zh05', 'first_diff_token': 8, 'len': 83, 'ref_len': 204}
+    {'id': 'zh06', 'first_diff_token': 3, 'len': 256, 'ref_len': 256}
+    {'id': 'zh07', 'first_diff_token': 19, 'len': 256, 'ref_len': 256}
+    {'id': 'zh08', 'first_diff_token': 21, 'len': 256, 'ref_len': 256}
+    {'id': 'code01', 'first_diff_token': 3, 'len': 256, 'ref_len': 256}
+    {'id': 'code02', 'first_diff_token': 6, 'len': 256, 'ref_len': 256}
+    {'id': 'code03', 'first_diff_token': 10, 'len': 256, 'ref_len': 256}
+    {'id': 'code04', 'first_diff_token': 3, 'len': 256, 'ref_len': 256}
+    {'id': 'code05', 'first_diff_token': 6, 'len': 256, 'ref_len': 256}
+    {'id': 'code06', 'first_diff_token': 5, 'len': 256, 'ref_len': 256}
+    {'id': 'long08k', 'first_diff_token': 52, 'len': 256, 'ref_len': 256}
+    {'id': 'long32k', 'first_diff_token': 9, 'len': 216, 'ref_len': 256}
+D1 {'cfg': 'D1', 'repeatable': 16, 'of': 16, 'identical': 0, 'of_ref': 16}
+    {'id': 'zh01', 'first_diff_token': 4, 'len': 256, 'ref_len': 256}
+    {'id': 'zh02', 'first_diff_token': 16, 'len': 256, 'ref_len': 256}
+    {'id': 'zh03', 'first_diff_token': 10, 'len': 256, 'ref_len': 256}
+    {'id': 'zh04', 'first_diff_token': 6, 'len': 256, 'ref_len': 256}
+    {'id': 'zh05', 'first_diff_token': 21, 'len': 256, 'ref_len': 204}
+    {'id': 'zh06', 'first_diff_token': 3, 'len': 256, 'ref_len': 256}
+    {'id': 'zh07', 'first_diff_token': 5, 'len': 256, 'ref_len': 256}
+    {'id': 'zh08', 'first_diff_token': 26, 'len': 256, 'ref_len': 256}
+    {'id': 'code01', 'first_diff_token': 11, 'len': 256, 'ref_len': 256}
+    {'id': 'code02', 'first_diff_token': 40, 'len': 256, 'ref_len': 256}
+    {'id': 'code03', 'first_diff_token': 10, 'len': 256, 'ref_len': 256}
+    {'id': 'code04', 'first_diff_token': 3, 'len': 256, 'ref_len': 256}
+    {'id': 'code05', 'first_diff_token': 6, 'len': 256, 'ref_len': 256}
+    {'id': 'code06', 'first_diff_token': 5, 'len': 256, 'ref_len': 256}
+    {'id': 'long08k', 'first_diff_token': 10, 'len': 256, 'ref_len': 256}
+    {'id': 'long32k', 'first_diff_token': 15, 'len': 256, 'ref_len': 256}
+2026-12-09 09:52:43 [w1] near-tie check
+2026-12-09 09:52:43 [w1] cool ok gpu=59 (<70)
+2026-12-09 09:53:03 [w1] near-tie finished (rc=1): 56 log lines
+2026-12-09 09:53:03 [w1] work finished; restoring
+2026-12-09 09:53:07 [w1] instance down: port free, memavail=98.4, gpu apps: 300531, 4774 MiB;3977255, 6057 MiB;1459598, 5706 MiB;
+2026-12-09 09:53:07 [w1] === restoring production + guard
+2026-12-09 09:53:07 [restore] RESTORE begin: memavail=98.4 gpu=55 gpu apps: 300531, 4774 MiB;3977255, 6057 MiB;1459598, 5706 MiB;
+2026-12-09 09:53:45 [restore] boot script rc=0
+alias_map_ok
+backend=hibana-uncensored-ok
+direct_chat 台北
+soc=58 MemAvailable=30.2GiB
+CHECK_LIVE_HIBANA PASS
+2026-12-09 09:53:45 [boot] === boot done: hibana live, check_live_hibana PASS
+2026-12-09 09:53:46 [w1] restore verified (try 1)
+2026-12-09 09:53:46 [w1] W1 end rc=0 failed=[] at 2026-12-09 09:53:46

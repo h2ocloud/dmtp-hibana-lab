@@ -1,0 +1,44 @@
+2026-12-09 09:26:17 [w1] === W1 RESUME (production stays stopped; steps: exact:D1 exact:C3 exact:C0 exact:C1 fast:D1 fast:C3 fast:C0 fast:C1)
+2026-12-09 09:26:17 [w1-exact-D1] inst_up D1/exact: proposer=dmtp snapshot=qwen4-35b-a3b-uncensored-nvfp4 extra=[] memavail=96.1 gpu=52
+2026-12-09 09:26:47 [w1-exact-D1] healthy after 30s; memavail=25.5 gpu=52
+2026-12-09 09:29:29 [w1-exact-D1] stopping hibana-dmtptest (MainPID 3016747)
+2026-12-09 09:29:34 [w1-exact-D1] instance down: port free, memavail=96.1, gpu apps: 300531, 4774 MiB;3977255, 6057 MiB;1459598, 5706 MiB;2998448, 2152 MiB;
+2026-12-09 09:29:34 [w1-exact-C3] inst_up C3/exact: proposer=dflash2 snapshot=qwen4-35b-a3b-uncensored-nvfp4 extra=[] memavail=96.1 gpu=59
+2026-12-09 09:29:59 [w1-exact-C3] healthy after 25s; memavail=27.4 gpu=56
+2026-12-09 09:34:50 [w1-exact-C3] stopping hibana-dmtptest (MainPID 3018946)
+2026-12-09 09:34:55 [w1-exact-C3] instance down: port free, memavail=96.1, gpu apps: 300531, 4774 MiB;3977255, 6057 MiB;1459598, 5706 MiB;2998448, 2152 MiB;
+2026-12-09 09:34:55 [w1-exact-C0] inst_up C0/exact: proposer=dflash2 snapshot=qwen4-35b-a3b-uncensored-nvfp4 extra=[] memavail=96.1 gpu=60
+2026-12-09 09:35:22 [w1-exact-C0] healthy after 27s; memavail=26.8 gpu=57
+2026-12-09 09:38:00 [w1-exact-C0] stopping hibana-dmtptest (MainPID 3021921)
+2026-12-09 09:38:05 [w1-exact-C0] instance down: port free, memavail=96.1, gpu apps: 300531, 4774 MiB;3977255, 6057 MiB;1459598, 5706 MiB;2998448, 2152 MiB;
+2026-12-09 09:38:05 [w1-exact-C1] inst_up C1/exact: proposer=mtp snapshot=qwen4-35b-a3b-uncensored-nvfp4 extra=[] memavail=96.1 gpu=60
+2026-12-09 09:38:36 [w1-exact-C1] healthy after 31s; memavail=25.7 gpu=57
+2026-12-09 09:41:28 [w1-exact-C1] stopping hibana-dmtptest (MainPID 3023830)
+2026-12-09 09:41:33 [w1-exact-C1] instance down: port free, memavail=96.1, gpu apps: 300531, 4774 MiB;3977255, 6057 MiB;1459598, 5706 MiB;2998448, 2152 MiB;
+2026-12-09 09:41:33 [w1-fast-D1] inst_up D1/fast: proposer=dmtp snapshot=qwen4-35b-a3b-uncensored-nvfp4 extra=[] memavail=96.1 gpu=61
+2026-12-09 09:42:06 [w1-fast-D1] healthy after 33s; memavail=29.5 gpu=57
+2026-12-09 09:44:18 [w1-fast-D1] stopping hibana-dmtptest (MainPID 3025910)
+2026-12-09 09:44:23 [w1-fast-D1] instance down: port free, memavail=98.3, gpu apps: 300531, 4774 MiB;3977255, 6057 MiB;1459598, 5706 MiB;
+2026-12-09 09:44:23 [w1-fast-C3] inst_up C3/fast: proposer=dflash2 snapshot=qwen4-35b-a3b-uncensored-nvfp4 extra=[] memavail=98.3 gpu=59
+2026-12-09 09:44:47 [w1-fast-C3] healthy after 24s; memavail=31.2 gpu=56
+2026-12-09 09:47:28 [w1-fast-C3] stopping hibana-dmtptest (MainPID 3028878)
+2026-12-09 09:47:34 [w1-fast-C3] instance down: port free, memavail=98.3, gpu apps: 300531, 4774 MiB;3977255, 6057 MiB;1459598, 5706 MiB;
+2026-12-09 09:47:34 [w1-fast-C0] inst_up C0/fast: proposer=dflash2 snapshot=qwen4-35b-a3b-uncensored-nvfp4 extra=[] memavail=98.3 gpu=58
+2026-12-09 09:48:01 [w1-fast-C0] healthy after 27s; memavail=30.8 gpu=55
+2026-12-09 09:50:04 [w1-fast-C0] stopping hibana-dmtptest (MainPID 3030642)
+2026-12-09 09:50:10 [w1-fast-C0] instance down: port free, memavail=98.3, gpu apps: 300531, 4774 MiB;3977255, 6057 MiB;1459598, 5706 MiB;
+2026-12-09 09:50:10 [w1-fast-C1] inst_up C1/fast: proposer=mtp snapshot=qwen4-35b-a3b-uncensored-nvfp4 extra=[] memavail=98.3 gpu=58
+2026-12-09 09:50:46 [w1-fast-C1] healthy after 36s; memavail=26.1 gpu=54
+2026-12-09 09:52:37 [w1-fast-C1] stopping hibana-dmtptest (MainPID 3032360)
+2026-12-09 09:52:42 [w1-fast-C1] instance down: port free, memavail=98.3, gpu apps: 300531, 4774 MiB;3977255, 6057 MiB;1459598, 5706 MiB;
+2026-12-09 09:52:43 [w1] L2 exact:
+2026-12-09 09:52:43 [w1] L2 fast:
+2026-12-09 09:52:43 [w1] near-tie check
+2026-12-09 09:53:03 [w1] near-tie finished (rc=1): 56 log lines
+2026-12-09 09:53:03 [w1] work finished; restoring
+2026-12-09 09:53:07 [w1] === restoring production + guard
+2026-12-09 09:53:07 [restore] RESTORE begin: memavail=98.4 gpu=55 gpu apps: 300531, 4774 MiB;3977255, 6057 MiB;1459598, 5706 MiB;
+2026-12-09 09:53:45 [restore] boot script rc=0
+restore verified {'active': 'active', 'main_pid_before': '1436156', 'main_pid': '3034887', 'guard_pid_before': '1451968', 'guard_pid': '3035602', 'guard_back': True, 'cmdline_same': True, 'models_same': True, 'baseline_prompt_same': True, 'memavailable_gib': '30.1', 'port_39321_listening': False}
+2026-12-09 09:53:46 [w1] restore verified (try 1)
+2026-12-09 09:53:46 [w1] W1 end rc=0 failed=[] at 2026-12-09 09:53:46

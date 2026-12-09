@@ -1,0 +1,28 @@
+2026-12-09 09:13:25 [w1] === W1 begin
+baseline ok {'active': 'active', 'main_pid': '1436156', 'guard_pid': '1451968', 'guard_is_live_guard': True, 'listen_39301': True, 'memavailable_gib': '24.4', 'gpu_temp_c': '51', 'baseline_prompt_identical_twice': True, 'spark_nano_backend_direct': {'status': 200, 'has_message': True}, 'triggered_files': [], 'current_cfg': '現役 unit'}
+2026-12-09 09:13:28 [boot] === boot-restore-script begin (dry=1; uptime 1418743s; MemAvailable=24.4GiB MemFree=2.7GiB SwapFree=9.9GiB; soc/gpu 54 51)
+2026-12-09 09:13:28 [boot] 已有線上服務（現役 unit active, port 39301 listening），不動
+2026-12-09 09:13:29 [stop] STOP begin: guard pid=1451968 main pid=1436156 memavail=24.4 gpu=47
+2026-12-09 09:13:29 [stop] TERM hibana guard 1451968
+2026-12-09 09:13:31 [stop] guard 1451968 gone
+2026-12-09 09:13:31 [stop] DryRun hlive_down: unit=現役 unit.service state=active pid=1436156 procs=1 cmd=/home/user/hibana-qwen4-20261206/src/.venv/bin/python -m hibana serve qwen4 --port 39301 --no-fetch --fast --max-batch
+2026-12-09 09:13:33 [stop] systemctl stop 現役 unit.service
+2026-12-09 09:13:33 [stop] hlive_down rc=0; unit=inactive; port 39301 listening=no; memavail=95.1
+2026-12-09 09:13:33 [stop] STOP done
+2026-12-09 09:13:33 [w1] production stopped at 2026-12-09 09:13:33: memavail=95.1 gpu=47
+2026-12-09 09:13:33 [w1] GPU unit tests
+2026-12-09 09:14:24 [w1] GPU unit tests finished (rc=1): 10 failed, 19 passed, 7 skipped, 1664 deselected, 1 warning, 54 errors in 48.66s
+2026-12-09 09:14:24 [w1-exact-D1] inst_up D1/exact: proposer=dmtp snapshot=qwen4-35b-a3b-uncensored-nvfp4 extra=[] memavail=95.4 gpu=49
+2026-12-09 09:16:21 [w1-exact-D1] healthy after 117s; memavail=25.8 gpu=50
+2026-12-09 09:19:30 [w1-exact-D1] stopping hibana-dmtptest (MainPID 3005832)
+2026-12-09 09:19:36 [w1-exact-D1] instance down: port free, memavail=96.2, gpu apps: 300531, 4774 MiB;3977255, 6057 MiB;1459598, 5706 MiB;2998448, 2152 MiB;
+2026-12-09 09:19:36 [w1-exact-C3] inst_up C3/exact: proposer=dflash2 snapshot=qwen4-35b-a3b-uncensored-nvfp4 extra=[] memavail=96.1 gpu=56
+2026-12-09 09:20:00 [w1-exact-C3] healthy after 24s; memavail=27.4 gpu=54
+2026-12-09 09:24:42 [w1-exact-C3] stopping hibana-dmtptest (MainPID 3010864)
+2026-12-09 09:24:47 [w1-exact-C3] instance down: port free, memavail=96.1, gpu apps: 300531, 4774 MiB;3977255, 6057 MiB;1459598, 5706 MiB;2998448, 2152 MiB;
+2026-12-09 09:24:47 [w1-exact-C0] inst_up C0/exact: proposer=dflash2 snapshot=qwen4-35b-a3b-uncensored-nvfp4 extra=[] memavail=96.1 gpu=58
+2026-12-09 09:25:33 [w1-exact-C0] healthy after 46s; memavail=26.8 gpu=56
+2026-12-09 09:25:33 [w1-exact-C0] l2_run failed for exact:C0
+2026-12-09 09:25:33 [w1-exact-C0] stopping hibana-dmtptest (MainPID 3013897)
+2026-12-09 09:25:38 [w1-exact-C0] instance down: port free, memavail=95.8, gpu apps: 300531, 4774 MiB;3977255, 6057 MiB;1459598, 5706 MiB;2998448, 2152 MiB;
+2026-12-09 09:25:38 [w1-exact-C1] inst_up C1/exact: proposer=mtp snapshot=qwen4-35b-a3b-uncensored-nvfp4 extra=[] memavail=95.8 gpu=55

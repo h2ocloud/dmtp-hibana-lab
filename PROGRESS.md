@@ -3,7 +3,12 @@
 時間一律 Asia/Taipei。P2 起由 Claude Sonnet 5.5 執行；規則見 ACK.md、DECISIONS-P1.md。
 
 ## 停機／啟動紀錄（附錄第 7 條）
-（目前無：**至今未停守衛、未停正式 Hibana**，Spark 上只做唯讀查看、複製檔案、CPU 單元測試與下載到自己的測試目錄。窗口程序依 DECISIONS-P2.md。）
+| 窗口 | 事件 | 時間（Asia/Taipei） | 內容 |
+|---|---|---|---|
+| W1 | 停守衛 | 2026-12-09（三）09:13:29（TERM）→ 09:13:31 已結束 | 守衛 PID **1451968**（cmdline 含守衛腳本）；既有 `stop_hguard` |
+| W1 | 停現役 | 09:13:33 | MainPID **1436156**；既有 `hlive_down`（DryRun 比對命令列與行程數後只 `systemctl --user stop` 現役 unit）；現役埠無 listen；MemAvailable 95.1 GiB |
+| W1 | 還原（守衛＋現役一起） | 09:53:07 開始 → 09:53:45 | 既有開機還原腳本；新 MainPID **3034887**、守衛 PID **3035602**（cmdline 含守衛腳本）；`/v1/models`、命令列、固定基線 prompt 回應與停機前逐項相同；腳本內 `check_live` 通過；MemAvailable 30.1 GiB；測試埠 39321 無 listen；兩個測試 unit inactive；GPU 行程只剩原有的 |
+| W1 | 窗口長度 | 40 分鐘 | GPU 最高 74 °C，未觸發 82 °C 中止；細節 `notes/w1.md`、`raw/w1/window.log` |
 
 ## P2
 - 08:0x 建 fork `h2ocloud/hibana-dmtp`（公開）；本機 `hibana-dmtp/`，分支 `dmtp-proposer` 從現役 fork `a7a4a09` 起（3 個自家 commit 作者改為 h2ocloud noreply、移除一處產品名註解）；私人 `private/secret_scan.py`（file:line only）對新增行＋commit 訊息＝0 命中，已 push。
@@ -22,4 +27,7 @@
 - 09:0x 唯讀查備援：閘道 `/health/liveliness` 200；`spark-nano` 後端（從 閘道 設定只讀 model_name／api_base 三行，api_key 行未輸出）＝本機 Ollama 的 MiniCPM5‑1B F16，`/api/tags` 有此模型。窗口當天停機前還要再用該模型直打一個極短請求確認（不經 閘道、不用金鑰）。
 - 09:0x **選配的「只載草稿」GPU 小測試**（PLAN §8.2；現役開著、不停機）上限先寫在這裡：只載 Piggy12 草稿（約 0.7 GiB）＋假目標（隨機嵌入／lm_head）；自己的 systemd transient unit `dmtp-gputest`（`MemoryMax=12G`、`MemorySwapMax=0`）、`set_per_process_memory_fraction(0.05)`（≈6 GiB）、FlashInfer／Triton JIT 快取放測試目錄（`FLASHINFER_WORKSPACE_BASE`、`TRITON_CACHE_DIR`，不寫現役的快取）、`MAX_JOBS=2`；開跑前 MemAvailable ≥ 22 GiB，看門狗每秒檢查，**< 16 GiB 或 GPU ≥ 80 °C 就停這個 unit**（只停自己的 unit 名，不 kill 任何 PID）。每次跑完確認 GPU 行程清單裡沒有殘留。不碰 39301、不碰 39321（沒有起伺服器）。
 - 09:03–09:05 「只載草稿」GPU 小測試結果（現役全程開著；每次 6–7 秒、最低 MemAvailable 22.9 GiB、GPU 溫度 46 °C、結束後 GPU 行程清單只有原有的 4 個、`dmtp-gputest` unit 已不在）：`tests/gpu/test_dmtp_graphs.py` 在真 FlashInfer（page size 1、`window_left`、bf16）與真 CUDA graph 上**首次就過**（對參考注意力於 2047/2048/2049 邊界；graph 重播＝未捕捉的同一組 kernel，位元相同）。**突變檢查**：把 window 改小 5（隨機 K/V 版僅差 0.033，被 3e-2 容差漏掉）→ 新增「視窗邊緣」測試（把視窗能保留的最舊 10 列的 K 設成沿同一方向的大範數、V 設成不同值，query 只看得到這些，每個區塊列必須恰好看到 2048 內的那幾列）後，window −1 與 +3 都失敗（−1：3 個失敗；+3：4 個失敗）；原碼 5 個過。另加 `greedy_lattice`（CUDA）對 `greedy_walk`（參考）等價測試（fp32／bf16、含大量平手），連同既有 `test_draft_selection.py` 共 57 個過。這些測試用假目標（隨機嵌入／lm_head），**沒驗證的**：真目標特徵下的整輪、接受率、與目標逐字一致（W1／L2）。
+- 09:1x 窗口前檢查（唯讀）全過：現役 `scheduler.running/queued` 皆 0、8 秒內 `spec_stats.rounds` 不動（閒置）；MemAvailable 24.4 GiB、GPU 50 °C；守衛 PID 1451968 的 cmdline 含守衛腳本、MainPID 1436156；`/v1/models` 與固定基線 prompt（T0、思考關、64 tokens，連打兩次逐字相同）已記；閘道 `/health/liveliness` 200、備援 `spark-nano` 後端（本機 Ollama 的 MiniCPM5-1B F16）直打 4 tokens 回 200；`TRIGGERED` 無、`current.cfg`＝現役 unit；開機還原腳本 DryRun 因現役在線只走到第一關「已有線上服務，不動」（停機後的實跑才會走 hibana 路徑）。窗口腳本（基線／停／還原／W1 主流程／溫度看門狗）寫在私人目錄，已在不停機狀態下彩排：基線腳本、還原後驗證（對現役在線的狀態逐項比對基線，全部為真）、W1 的 DryRun 模式都過。
+- 09:13–09:53 **W1 窗口（PLAN 2.8）完成並還原**（上表）。內容：整包 GPU 單元測試（`-k "dmtp or dflash2 or mtp"` 90 個：19 過、7 略過、10 失敗＋54 錯誤；**沒有 DMTP 測試失敗**，其餘是別的 target 的測試檔對 Qwen4 snapshot 的設定不符／缺 checkpoint，另有 6 個是我的測試 unit 的 PATH 沒有 venv 的 `bin/`（ninja）造成，已修）；L2：exact（STABLE_NUMERICS）與 fast 各跑 C3／C0／C1／D1，greedy、思考關、256 tokens、16 題×2、每請求前清快取。結果：**D1、C0、C1 對 C3 都是 0/16 逐字相同**（三者兩兩也是 0/16），D1 的首個分歧位置分佈與 C0／C1 相近（中位數 9.5 對 9.0／7.0）；所以「D1 ≥ min(C0, C1)」形式上成立但沒有鑑別力，DMTP 的正確性證據只到「與現役推測器同分佈」，**teacher-forced 近平手檢查沒做成**（我的測試 unit PATH 沒 ninja，20 秒就死；已修，併進 W2 第一步）。D1 啟動 30 s、graph 擷取成功、256 token 生成無錯。D1 的 tokens/round 2.59–2.61（C0 2.42–2.45、C1 2.14–2.20）、round 時間較長，草稿器常駐 9.5–10 GiB（C0 2.3、C1 5.7）。詳見 `notes/w1.md`。
+- 09:2x 一個流程失誤與處置：第一個 driver 在 D1／C3 跑完後才發現 L2 沒在請求前清前綴快取（C3 自己 9/16 兩次相同），對自己啟動、核對過 cmdline 的 driver PID（3003370）送 SIGKILL（不跑它的還原 trap），停掉載入中的測試 unit（`hibana-dmtptest`），用修好的 runner 以 RESUME 模式在**同一個窗口**續跑；現役與守衛全程維持停止，結束時一起還原。無洗掉資料：舊結果留作 `exact/*.noflush`（證明前綴快取效應）。中間我誤刪了 C0 第一次（因 `/flush_cache` 回應不是 JSON 而立刻失敗）的 server log，沒有影響結果。
 
